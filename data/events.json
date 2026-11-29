@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T05:49:59+00:00",
+ "generated_at": "2026-11-29T05:50:11+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -779,153 +779,6 @@
    "lon": -1.584965
   },
   {
-   "n": "CHERS PARENTS",
-   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
-   "d": "28 novembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
-   "lat": 47.202277,
-   "lon": -1.572656
-  },
-  {
-   "n": "Conte, raconte",
-   "w": "Nantes · Bibliothèque Erdre-Batignolles",
-   "d": "16:30. Lectures d'albums à partir de 4 ans",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82380"
-  },
-  {
-   "n": "Conte, raconte",
-   "w": "Nantes · Médiathèque Floresca Guépin",
-   "d": "11:00. Lectures d'albums à partir de 4 ans",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82379"
-  },
-  {
-   "n": "Découverte instrumentale",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": "11:00. En partenariat avec le Conservatoire de NantesParticipez à un atelier animé par Armelle Alexandre, musicienne intervenante au Conservatoire, découvrez les instruments proposés au prêt, testez-les sur place et repartez avec !Pour les ",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ages": [
-    "3-6",
-    "6-12"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=atelier-de-decouverte-instrumentale-en-partenariat-avec-le-conservatoire"
-  },
-  {
-   "n": "Enfantines",
-   "w": "Nantes · Bibliothèque de la Manufacture",
-   "d": "11:00. Lectures d'albums à partir de 18 mois",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82354"
-  },
-  {
-   "n": "Enfantines",
-   "w": "Bibliothèque de la Manufacture - 6 Cour Jules Durand 44000 Nantes",
-   "d": "Samedi 28 novembre, 11h00 Lectures d'albums à partir de 18 mois Lectures d'albums à partir de 18 mois",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/bibliotheque-municipale-de-nantes/events/63910436_enfantines-9379973",
-   "lat": 47.21998,
-   "lon": -1.536201
-  },
-  {
-   "n": "FELDUP & THE SHOWERHEADS + PREMIÈRE PARTIE",
-   "w": "FERRAILLEUR - 21 quai des Antilles, 44200 Nantes",
-   "d": "Samedi 28 novembre, 20h30 dans le cadre du Festival Culture Bar-Bars Entre tension brute et fragilité à vif, Feldup transforme l’intime en onde de choc. L’enfant du rock, voix singulière de la scène alternative, promet un concert incandesce",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/festival-culture-bar-bars/events/79453559_feldup-and-the-showerheads-premiere-parie",
-   "lat": 47.202277,
-   "lon": -1.572656
-  },
-  {
-   "n": "Fjord",
-   "w": "Nantes · Médiathèque Floresca Guépin",
-   "d": "16:00 - 17:00. Conte musical en partenariat avec le Conservatoire de NantesAu cœur de l'hiver, suivez Catmarin, un oiseau curieux, à la découverte du langage des fjords. Inspiré de l'album jeunesse Fjord de Willy Wanggen, ce spectacle music",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82392"
-  },
-  {
-   "n": "Les Corsaires de Nantes reçoivent Épinal au Petit Port",
-   "w": "Patinoire Olympique du Petit Port - Boulevard du Petit Port, Nantes",
-   "d": "Samedi 28 novembre, 18h00 les Corsaires de Nantes reçoivent Épinal au Petit Port Samedi 28 novembre à 18h, les Corsaires de Nantes reçoivent les Wildcats d'Épinal à la patinoire du Petit Port, pour la 11e journée du championnat de France de",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "gratuit",
-   "url": "https://openagenda.com/sports-a-nantes/events/24123356_les-corsaires-de-nantes-recoivent-epinal-au-petit-port",
-   "lat": 47.242786,
-   "lon": -1.555551
-  },
-  {
    "n": "Les Journées polyglottes",
    "w": "Bibliothèque Emilienne Leroux - 21 Rue Charles Roger, Nantes",
    "d": "28 novembre - 5 décembre La bibliothèque associative Emilienne-Leroux met à l'honneur les langues et cultures du monde du 28 novembre au 5 décembre 2026. La bibliothèque associative Emilienne-Leroux, située dans le quartier des Dervallières",
@@ -942,38 +795,6 @@
    "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/88464730_les-journees-polyglottes-8332015",
    "lat": 47.22307,
    "lon": -1.597651
-  },
-  {
-   "n": "Match D1 Futsal - Nantes Métropole Futsal - Etoile Lavaloise",
-   "w": "Complexe Sportif Mangin Beaulieu - Rue des Boires, Nantes",
-   "d": "Samedi 28 novembre, 20h00 Rencontre de D1 Futsal opposant le Nantes Métropole Futsal à son adversaire du soir. Venez découvrir le spectacle du futsal de haut niveau à Mangin Beaulieu et encourager l'équipe nantaise ! Venez vivre l'intensité",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/45331886_match-d1-futsal-nantes-metropole-futsal-etoile-lavaloise",
-   "lat": 47.204869,
-   "lon": -1.542811
-  },
-  {
-   "n": "Présentation d'instruments anciens",
-   "w": "Nantes · Médiathèque Luce Courville",
-   "d": "11:00. Présentation par David Chevallier et Laure Vovard de la compagnie Le SonArtDans la continuité du spectacle The Time Machine, les musiciens dévoilent quelques instruments du 17e siècle, comme le théorbe, le clavicythérium ou le clavic",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82481"
   },
   {
    "n": "SERROL KASSA & LES KINGOLI MONDIAL⁠￼ Venez nombreux célébrer la République du Congo en musique à Nantes ! 🇨🇬",
@@ -1012,18 +833,22 @@
    "lon": -1.564921
   },
   {
-   "n": "The Time Machine",
-   "w": "Nantes · Médiathèque Luce Courville",
-   "d": "16:00. Par la compagnie Le SonArtEt si le temps devenait un terrain de jeu artistique ? Inspiré du roman La Machine à voyager dans le temps de H.G. Wells, The Time Machine fait dialoguer la musique jazz contemporaine et les instruments du 1",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
+   "n": "CHERS PARENTS",
+   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
+   "d": "29 novembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
+   "start": "2026-11-29",
+   "end": "2026-11-29",
    "ages": [
+    "0-3",
+    "3-6",
     "6-12",
     "12+"
    ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82474"
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
+   "lat": 47.202277,
+   "lon": -1.572656
   },
   {
    "n": "COEUR DE LICORNE",
