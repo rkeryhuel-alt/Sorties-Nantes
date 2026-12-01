@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T06:02:38+00:00",
+ "generated_at": "2026-12-01T07:06:31+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -1034,22 +1034,6 @@
    "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=spectacle-oculus"
   },
   {
-   "n": "Un chou-fleur dans la tête",
-   "w": "TNT - Terrain Neutre Théâtre - 11 Allée de la Maison Rouge, Nantes",
-   "d": "Vendredi 4 décembre, 20h30 Seule-en-scène musical qui invite à porter un autre regard sur la maladie d'Alzheimer. Hortense a un chou-fleur dans la tête. Certaines parties pourrissent, d’autres résistent. Les souvenirs se mélangent, les voix",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "http://aporteedevoix.wordpress.com",
-   "lat": 47.212444,
-   "lon": -1.552138
-  },
-  {
    "n": "Antoine et les étoiles",
    "w": "Théâtre La Cachette - 86 boulevard de La Prairie au Duc, Nantes",
    "d": "5 décembre 2026 - 31 janvier 2027 Par la compagnie 3 Chardons, des spectacles pour les enfants de 2 à 8 ans. Antoine et les étoiles Devant chez Antoine, les gens de la grande ville sont venus construire leurs maisons grises, chassant au loi",
@@ -1493,6 +1477,24 @@
    "url": "https://metropole.nantes.fr/infonantes/agenda/82444"
   },
   {
+   "n": "BARON CRÂNE ◆ GREYBORN (release party)",
+   "w": "Cold Crash - Brasserie nautile - 4 rue du Seil, Rezé",
+   "d": "Jeudi 10 décembre, 19h30 Calcédoïne présente : BARON CRÂNE ◆ GREYBORN - @Cold Crash (Rezé | sud-Nantes) --Prog-rock/Doom/Psych/90's/Post-metal-- ► BARON CRANE (Prog-rock/Fusion/Noise, Fr) - Mrs Red Sound Baron Crâne possède depuis 2014 une ",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.facebook.com/events/1161931003186488",
+   "lat": 47.194765,
+   "lon": -1.556962
+  },
+  {
    "n": "Ciné-débat : Les Gamins de Saint-Nazaire de 1945 à 1962, enfances d'après-guerre",
    "w": "Archives Départementales - 6 Rue de Bouillé, Nantes",
    "d": "Jeudi 10 décembre, 18h00 Documentaire de Rémi Valais porté par l’association Le vieux Saint-Nazaire (2023, 52 min) Dans le Saint-Nazaire d’après 1945, des enfants grandissent dans un monde à reconstruire. À travers neuf témoignages et des e",
@@ -1527,6 +1529,24 @@
    "url": "https://openagenda.com/doulon-bottiere/events/6391005_soiree-contes-4733536",
    "lat": 47.234461,
    "lon": -1.504193
+  },
+  {
+   "n": "Choc des Titans",
+   "w": "Lord's Pub - 41 Rue Bougainville, 44100 Nantes",
+   "d": "Vendredi 11 décembre, 20h30 Pour le troisième catch de notre championnat Le Choc des Titans, Les doudous pas doux vont rencontrer les Jurassic Slap, pour tenter de décrocher leur qualification pour les demies finales. Rendez vous pour le tr",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/bellevue-chantenay-sainte-anne/events/83664874_choc-des-titans",
+   "lat": 47.198276,
+   "lon": -1.585417
   },
   {
    "n": "Comment parler d’amour à un public jeunesse ?",
@@ -1672,6 +1692,24 @@
    "url": "https://openagenda.com/bibliotheque-municipale-de-nantes/events/63392587_enfantines-173813",
    "lat": 47.21998,
    "lon": -1.536201
+  },
+  {
+   "n": "Le Before des Rockeurs ont du cœur",
+   "w": "Aux Petits Joueurs - Bistrot - 23 Rue du Port Guichard, Nantes",
+   "d": "Samedi 12 décembre, 19h30 Collecte de jouets et soirée de soutien aux Rockeurs ont du cœur Le Before est une collecte de jouets liée aux Rockeurs ont du Cœur, elle vient en soutien à la manifestation et reprend les mêmes principes – un joue",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.facebook.com/profile.php?id=61576090619276&locale=fr_FR",
+   "lat": 47.232101,
+   "lon": -1.544515
   },
   {
    "n": "Match D1 Futsal - Nantes Métropole Futsal - Sporting Paris",
@@ -2026,6 +2064,24 @@
    "lon": -1.591184
   },
   {
+   "n": "Jeudi des Fabriques - Rions noiR : Portrait craché",
+   "w": "La Fabrique Dervallières - 19 Rue Jean Marc Nattier, Nantes",
+   "d": "Vendredi 18 décembre, 16h00 Portrait craché est un duo père / fils théâtre /cirque homoparentalité / paternité Portrait craché est un duo père / fils théâtre /cirque homoparentalité / paternité Sous la forme d’un récit documenté issu d’une ",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/les-fabriques/events/31450449_jeudi-des-fabriques-rions-noir-portrait-crache-7937244",
+   "lat": 47.224903,
+   "lon": -1.591184
+  },
+  {
    "n": "La Maison de quartier Bottière en fête !",
    "w": "Maison de quartier Bottière - 147 route de Sainte-Luce, Nantes",
    "d": "Vendredi 18 décembre, 14h00 Animations, boum pour les mômes, spectacle de feu... Venez nombreux le 18 décembre ! De 14h -18h : atelier décorations de Noël et cartes de voeux, arbre à voeux, jeux avec la ludothèque, maquillage et paillettes,",
@@ -2326,6 +2382,22 @@
    "url": "https://openagenda.com/hauts-paves-saint-felix/events/61785292_atelier-imagine-et-construis-ta-cite-par-marie-aerts-a-bonus",
    "lat": 47.231355,
    "lon": -1.552667
+  },
+  {
+   "n": "Stages artistiques des vacances de Noël 2026 à l'atelier O Pigmentée",
+   "w": "Atelier d'Arts Plastiques O Pigmentée - 18 rue Capitaine Corhumel, Nantes",
+   "d": "21 - 30 décembre Ateliers d'arts plastiques et d'éveil musical à la carte pour les 4-11 ans 📅 Du 21 au 23 et du 28 au 30 décembre 2026 Offrez à vos enfants une parenthèse créative pendant les vacances ! Au programme : arts plastiques (dessi",
+   "start": "2026-12-21",
+   "end": "2026-12-30",
+   "ages": [
+    "3-6",
+    "6-12"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.atelieropigmentee.com/stages-vacances",
+   "lat": 47.218886,
+   "lon": -1.56271
   },
   {
    "n": "Atelier \"Doux flocons\" par Loona Sire à Bonus",
@@ -2773,6 +2845,24 @@
    "url": "https://openagenda.com/musees-arts-nantes/events/95579445_a-toi-de-gratter-57-ans",
    "lat": 47.219278,
    "lon": -1.547083
+  },
+  {
+   "n": "Concert \"Ainsi soit-il (Chedid en famille)\" par Trafic d'airs",
+   "w": "Le DIX (Maison de quartier) - 10 place des Garennes, Nantes",
+   "d": "16 et 17 janvier 2027 Une histoire de famille en 25 chansons ! Redécouvrez les répertoires de Louis, Matthieu, Joseph et Anna, revisités avec énergie et émotion par 6 interprètes de nos ateliers et 4 musicien·nes pro. L'association nantaise",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.trafic-dairs.com",
+   "lat": 47.202209,
+   "lon": -1.578217
   },
   {
    "n": "Concert on Titan - Grissini project",
