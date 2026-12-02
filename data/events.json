@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T07:06:31+00:00",
+ "generated_at": "2026-12-02T07:06:12+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -759,22 +759,6 @@
    "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/88464730_les-journees-polyglottes-8332015",
    "lat": 47.22307,
    "lon": -1.597651
-  },
-  {
-   "n": "Forum de l'accueil des tout-petits",
-   "w": "Salle Bonnaire - 1 Rue de Koufra, 44300 Nantes",
-   "d": "Mardi 1 décembre, 18h00 Tout savoir des modes d'accueil des tout-petits. Lieu d’information, de conseil et de rencontre, le Forum de l’accueil des tout-petits permet aux parents d’enfants en bas âge de&nbsp;: 👉&nbsp;trouver les renseignemen",
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantesmetropole/events/29440846_forum-de-laccueil-des-tout-petits-7552749",
-   "lat": 47.24226,
-   "lon": -1.528928
   },
   {
    "n": "Le Voyage en Hiver 2026 – Pop-up de créateurs",
@@ -1565,6 +1549,24 @@
    "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/99683682_comment-parler-damour-a-un-public-jeunesse",
    "lat": 47.215266,
    "lon": -1.545666
+  },
+  {
+   "n": "Exposition-vente solidaire au profit d’Helyans",
+   "w": "Maison de l'Avocat - 5 mail du Front Populaire, Nantes",
+   "d": "11 - 18 décembre Une expo-vente organisée par l'Association Culturelle du Barreau de Nantes au profit d'Helyans. Du 11 au 18 décembre 2026, la Maison de l'Avocat met gracieusement son hall à disposition pour accueillir une exposition-vente ",
+   "start": "2026-12-11",
+   "end": "2026-12-18",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.helyans.fr/exposition-vente-solidaire/",
+   "lat": 47.206725,
+   "lon": -1.562351
   },
   {
    "n": "L'histoire de Casse-Noisette | Conte musical",
