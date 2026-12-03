@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T07:06:12+00:00",
+ "generated_at": "2026-12-03T07:17:53+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -165,22 +165,6 @@
    "url": "https://openagenda.com/accoord/events/813941_contes-and-comptines",
    "lat": 47.206794,
    "lon": -1.596206
-  },
-  {
-   "n": "À la recherche des arcs-en-ciel (2/4 ans)",
-   "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
-   "d": "23 septembre - 2 décembre, certains mercredis Visite guidée en famille Une balade contée et sensorielle où les tout-petits suivent Petit Nuage à travers les œuvres du musée à la recherche des arcs-en-ciel. Une première rencontre douce et im",
-   "start": "2026-09-23",
-   "end": "2026-09-23",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/musees-arts-nantes/events/84662244_eveil-a-lart-a-la-recherche-des-arcs-en-ciel",
-   "lat": 47.219278,
-   "lon": -1.547083
   },
   {
    "n": "Comédie familiale - \"Ado un jour, à dos toujours !\"",
@@ -513,22 +497,6 @@
    "lon": -1.586583
   },
   {
-   "n": "Contes et Comptines en musique",
-   "w": "Primaire Alice Guy - 34 Rue Marianne, Nantes",
-   "d": "23 octobre 2026 - 28 mai 2027, certains vendredis Venez partager un moment parent-enfant autour de la lecture de contes accompagnés d'une musicienne 📚 Contes et comptines : un moment tout en douceur Offrez à votre tout-petit une parenthèse ",
-   "start": "2026-10-23",
-   "end": "2026-10-23",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/accoord/events/64608137_contes-et-comptines-en-musique-9088918",
-   "lat": 47.228688,
-   "lon": -1.53688
-  },
-  {
    "n": "Stage Théâtre enfants 7-11 ans",
    "w": "Pôle associatif Mangin Beaulieu - 12 rue Anatole de Monzie nantes",
    "d": "26 octobre 2026 - 23 avril 2027 Stage de théâtre tous niveaux Victoire Bélézy, révélée au grand public et à la profession pour son rôle “Fanny” dans la trilogie de Marcel Pagnol réalisée par Daniel Auteuil, s’est formée à l’ENSAD de Montpel",
@@ -779,162 +747,6 @@
    "lon": -1.561213
   },
   {
-   "n": "Contes de Noël – Librairie La Géothèque",
-   "w": "Librairie la Géothèque - 14 rue Racine, Nantes",
-   "d": "Mercredi 2 décembre, 15h15 Profitez d’un moment d’enchantement avec vos enfants à travers des lectures de contes de Noël créatives et dynamiques ! Les librairies du centre-ville de Nantes, avec l'association des commerçants et artisans nant",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantesmetropole/events/44482517_contes-de-noel-librairie-la-geotheque",
-   "lat": 47.213997,
-   "lon": -1.564409
-  },
-  {
-   "n": "Contes de Noël – Librairie Siloë",
-   "w": "Librairie Siloë - 3 rue Général Leclerc de Hauteclocque, Nantes",
-   "d": "Mercredi 2 décembre, 16h45 Profitez d’un moment d’enchantement avec vos enfants à travers des lectures de contes de Noël créatives et dynamiques ! Les librairies du centre-ville de Nantes, avec l'association des commerçants et artisans nant",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantesmetropole/events/46766485_contes-de-noel-librairie-siloe",
-   "lat": 47.21798,
-   "lon": -1.552258
-  },
-  {
-   "n": "Contes et comptines du Breil",
-   "w": "Nantes · Bibliothèques de Nantes",
-   "d": "10:00. En partenariat avec la ludothèque Accoord du Breil. Lectures d'histoires à partir de 4 ans.Renseignements à la bibliothèque du Breil-Malville",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82985"
-  },
-  {
-   "n": "Contes et comptines du Breil",
-   "w": "Ludothèque Accord du Breil - 54 rue du Breil Nantes",
-   "d": "Mercredi 2 décembre, 10h00 En partenariat avec la ludothèque Accoord du Breil. Lectures d'histoires à partir de 4 ans. Renseignements à la bibliothèque du Breil-Malville En partenariat avec la ludothèque Accoord du Breil. Lectures d'histoir",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/bibliotheque-municipale-de-nantes/events/86590263_contes-et-comptines-du-breil-2805618",
-   "lat": 47.229935,
-   "lon": -1.586815
-  },
-  {
-   "n": "Couronne de Noël naturelle",
-   "w": "Le 20 mille - 20 Bd Jules Verne, Nantes",
-   "d": "Mercredi 2 décembre, 18h30 Passionné(e) de voyage et de culture ? Passionné(e) de voyage et de culture ? Evisa vous propose de consacrer une soirée à une activité créative et florale pour réaliser votre propre couronne de Noël ! À accrocher",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "ages": [
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/doulon-bottiere/events/3377904_couronne-de-noel-naturelle",
-   "lat": 47.235029,
-   "lon": -1.534749
-  },
-  {
-   "n": "Enfantines",
-   "w": "Nantes · Médiathèque Floresca Guépin",
-   "d": "10:30. Lectures d'albums à partir de 18 mois",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82355"
-  },
-  {
-   "n": "Le Labo créatif",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": "16:00. De séance en séance, construisons une cabane d'histoires et de sons. Une aventure collective pour lecteurs-explorateurs en herbe !",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=le-labo-creatif-l-bresner"
-  },
-  {
-   "n": "Les métiers du Muséum",
-   "w": "Nantes · Médiathèque Luce Courville",
-   "d": "18:00. Proposé par Les Copains du Muséum de NantesÀ l’occasion du grand chantier en cours jusqu’à la réouverture de 2029, venez rencontrer les professionnels sans qui le Muséum n’existerait pas, découvrir leurs métiers et savoir-faire et pa",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82299"
-  },
-  {
-   "n": "Les rendez-vous du jeu vidéo : Super Mario Bros. Wonder",
-   "w": "Nantes · Médiathèque Floresca Guépin",
-   "d": "16:00. Mario et ses amis s'embarquent dans une nouvelle aventure haute en couleurs et pleine de surprises !Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À partir de 7 ans",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=jeux-video-du-mercredi"
-  },
-  {
-   "n": "Un Jardin merveilleux",
-   "w": "Nantes · Médiathèque Luce Courville",
-   "d": "16:00 - 17:00. Conte musical avec Valérie Danet et Clémence PrayezÀ la croisée du réel et de l’imaginaire, ce spectacle mêle conte, musique et gestuelle inspirée de la Langue des Signes. Valérie et Clémence invitent petits et grands dans un",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82350"
-  },
-  {
    "n": "Une Histoire autrichienne",
    "w": "Mixt, salle Nova - 49 rue du Coudray, Nantes",
    "d": "2 - 5 décembre Compagnie les Maladroits Les montagnes autrichiennes, un grand-oncle adoré, des souvenirs d’enfance, et des archives qui troublent tout. Arno Wögerbauer interroge un passé enfoui. En maniant le récit, le papier et l’allumette",
@@ -1130,7 +942,7 @@
    ],
    "lieu": "mixte",
    "prix": "gratuit",
-   "url": "https://www.instagram.com/p/DfIEdQJjdio/?img_index=1",
+   "url": "https://www.kidsetc.fr/",
    "lat": 47.212953,
    "lon": -1.56343
   },
@@ -1195,6 +1007,22 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=instruments-anciens"
+  },
+  {
+   "n": "Saison LU – Théâtre – Mali Futur Live",
+   "w": "Le Lieu Unique Nantes - Quai Ferdinand Favre, Nantes",
+   "d": "5 et 6 décembre Rimini Protokoll / Théâtre Vidy-Lausanne / Les Praticables Un futur en direct. Depuis Bamako, une traversée filmée en temps réel fait surgir d'autres possibles. Entre live vidéo, musique et enquête, Mali Futur Live ouvre une",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/nantesmetropole/events/52855371_saison-lu-theatre-mali-futur-live",
+   "lat": 47.214041,
+   "lon": -1.543097
   },
   {
    "n": "The Time Machine",
@@ -1299,6 +1127,24 @@
    "url": "https://openagenda.com/labouchedair/events/63900313_clement-bertrand-les-semeurs",
    "lat": 47.220962,
    "lon": -1.558229
+  },
+  {
+   "n": "Exposition « Le Monstre, c'est toi »",
+   "w": "La Monstrueuse Galerie - 13 rue de Strasbourg, Nantes",
+   "d": "8 décembre 2026 - 30 janvier 2027 Une exposition collective avec les artistes Stacy Briand, Catherine Ursin, La Fleuj, Jessie Désolée, Carolynn Vitraux et Anne Corre. Et si le monstre n'était pas tout à fait celui que l'on croit ? Créature ",
+   "start": "2026-12-08",
+   "end": "2027-01-30",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/nantesmetropole/events/92252141_exposition-le-monstre-cest-toi",
+   "lat": 47.216181,
+   "lon": -1.551513
   },
   {
    "n": "Forum « Parents en action ! » à Malakoff",
@@ -1712,6 +1558,24 @@
    "url": "https://www.facebook.com/profile.php?id=61576090619276&locale=fr_FR",
    "lat": 47.232101,
    "lon": -1.544515
+  },
+  {
+   "n": "Les Lapins 3 Oreilles - Festival ExtrAnimation 2027",
+   "w": "Planétarium - 8 Rue des Acadiens, Nantes",
+   "d": "12 et 13 décembre Le temps d'un week-end, venez découvrir le film de Michel Ocelot : \"Les Lapins 3 Oreilles\", créé pour une diffusion sous dôme à 360° 🐰 🎞️ Dans le cadre du Festival ExtrAnimation, venez plonger dans l’univers graphique et m",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://planetarium.nantesmetropole.fr/actualites/festival-extranimation/",
+   "lat": 47.202242,
+   "lon": -1.577505
   },
   {
    "n": "Match D1 Futsal - Nantes Métropole Futsal - Sporting Paris",
@@ -2835,7 +2699,7 @@
   {
    "n": "A toi de gratter ! (5/7 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
-   "d": "16 janvier - 27 mars 2027 Un atelier pour les enfants de 5 à 7 ans Après observation des œuvres en salle, réalise une carte à gratter et fais émerger la lumière de ton œuvre. Durée : 1h Ouverture des réservations le 2 décembre 2026",
+   "d": "16 janvier - 27 mars 2027 Un atelier pour les enfants de 5 à 7 ans Après observation des œuvres en salle, réalise une carte à gratter et fais émerger la lumière de ton œuvre. Durée : 1h",
    "start": "2027-01-16",
    "end": "2027-01-16",
    "ages": [
@@ -2941,7 +2805,7 @@
   {
    "n": "Toutencharbon (8/11 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
-   "d": "16 janvier - 31 mars 2027 Un atelier pour les enfants de 8 à 11 ans Après observation des oeuvres en salle, expérimente fusain et craies dans l’atelier pour révéler la lumière. Durée : 1h30 Ouverture des réservations le 2 décembre 2026",
+   "d": "16 janvier - 31 mars 2027 Un atelier pour les enfants de 8 à 11 ans Après observation des œuvres en salle, expérimente fusain et craies dans l’atelier pour révéler la lumière. Durée : 1h30",
    "start": "2027-01-16",
    "end": "2027-01-16",
    "ages": [
@@ -2972,7 +2836,7 @@
   {
    "n": "Les incontournables (+ 7 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
-   "d": "17 janvier - 27 juin 2027, certains dimanches Une visite guidée à faire en famille Rejoignez-nous pour une visite adaptée aux grands et aux petits à la découverte des tableaux de Georges de la Tour, Ingres, Claude Monet, etc. Durée : 1h Ouv",
+   "d": "17 janvier - 27 juin 2027, certains dimanches Une visite guidée à faire en famille Rejoignez-nous pour une visite adaptée aux grands et aux petits à la découverte des tableaux de Georges de la Tour, Ingres, Claude Monet, etc. Durée : 1h",
    "start": "2027-01-17",
    "end": "2027-01-17",
    "ages": [
@@ -3366,7 +3230,7 @@
   {
    "n": "A toi de gratter ! (5/7 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
-   "d": "22 et 27 février 2027 Un atelier pour les enfants de 5 à 7 ans Après observation des œuvres en salle, réalise une carte à gratter et fais émerger la lumière de ton œuvre. Durée : 1h Ouverture des réservations le 2 décembre 2026",
+   "d": "22 et 27 février 2027 Un atelier pour les enfants de 5 à 7 ans Après observation des œuvres en salle, réalise une carte à gratter et fais émerger la lumière de ton œuvre. Durée : 1h",
    "start": "2027-02-22",
    "end": "2027-02-27",
    "ages": [
@@ -3400,7 +3264,7 @@
   {
    "n": "Toutencharbon (8/11 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
-   "d": "22 et 27 février 2027 Un atelier pour les enfants de 8 à 11 ans Après observation des oeuvres en salle, expérimente fusain et craies dans l’atelier pour révéler la lumière. Durée : 1h30 Ouverture des réservations le 2 décembre 2026",
+   "d": "22 et 27 février 2027 Un atelier pour les enfants de 8 à 11 ans Après observation des oeuvres en salle, expérimente fusain et craies dans l’atelier pour révéler la lumière. Durée : 1h30",
    "start": "2027-02-22",
    "end": "2027-02-27",
    "ages": [
@@ -3480,6 +3344,24 @@
    "url": "https://openagenda.com/contributions-evenements-culturels-nantes-et-metropole-nantaise/events/53081442_jeune-public-gabilolo-a-la-ferme",
    "lat": 47.204696,
    "lon": -1.5757
+  },
+  {
+   "n": "Les incontournables (+ 7 ans)",
+   "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
+   "d": "Dimanche 28 février 2027, 15h00 Une visite guidée à faire en famille Rejoignez-nous pour une visite adaptée aux grands et aux petits à la découverte des tableaux de Georges de la Tour, Ingres, Claude Monet, etc. Durée : 1h",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/musees-arts-nantes/events/29051651_les-incontournables-7-ans-8197907",
+   "lat": 47.219278,
+   "lon": -1.547083
   },
   {
    "n": "Jeune public - \"Gourmandine et le Professeur Harry Bus\"",
@@ -3641,7 +3523,7 @@
   {
    "n": "Odysséa Nantes 2027",
    "w": "Cours Saint-Pierre - Cours Saint Pierre, Nantes",
-   "d": "Dimanche 21 mars 2027, 08h00 Odysséa Nantes 2027 Odysséa Nantes – Dimanche 21 mars 2027 💗 Rejoins-nous à Nantes pour une nouvelle édition d’Odysséa, un événement sportif et solidaire engagé dans la lutte contre le cancer du sein ! Au progra",
+   "d": "Dimanche 21 mars 2027, 13h00 Odysséa Nantes 2027 Odysséa Nantes – Dimanche 21 mars 2027 💗 Rejoins-nous à Nantes pour une nouvelle édition d’Odysséa, un événement sportif et solidaire engagé dans la lutte contre le cancer du sein ! Au progra",
    "start": "2027-03-21",
    "end": "2027-03-21",
    "ages": [
