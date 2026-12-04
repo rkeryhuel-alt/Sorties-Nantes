@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:17:53+00:00",
+ "generated_at": "2026-12-04T05:53:12+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -863,6 +863,22 @@
    "url": "https://openagenda.com/agissons-pour-le-climat/events/94534514_atelier-de-fabrication-de-couronnes-de-lavent-et-de-decorations-de-noel",
    "lat": 47.205152,
    "lon": -1.54669
+  },
+  {
+   "n": "Atelier parent-enfant : lectures bilingues anglais / français avec Of Course Montessori à Nantes Sud",
+   "w": "Bibliothèque Expression Livre - 56 Rue de la Ripossière, Nantes",
+   "d": "Samedi 5 décembre, 10h30 Atelier parent-enfant : lectures bilingues anglais / français avec Of Course Montessori à Nantes Sud Ne manquez pas le prochain atelier parent-enfant samedi prochain ! Des lectures de l’hiver et de Noël, en français",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "mixte",
+   "prix": "gratuit",
+   "url": "https://ofcoursemontessori.fr/",
+   "lat": 47.19243,
+   "lon": -1.533809
   },
   {
    "n": "Bal Trad Polonais",
@@ -2597,6 +2613,22 @@
    "lon": -1.572656
   },
   {
+   "n": "Cercle mamans / bébés",
+   "w": "Maison de quartier Bottière - 147 route de Sainte-Luce, Nantes",
+   "d": "Jeudi 7 janvier 2027, 14h00 Pause Partum : Atelier jeunes mamans - Association Trust Atelier animé par Marie Lebeaupin, Sophrologue Vous êtes maman d'un bébé âgé entre 0 et 6 mois ? Vous souhaitez sortir de la routine et rencontrer d'autres",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.asso-trust.fr/ateliers-pause-partum-bottiere",
+   "lat": 47.236023,
+   "lon": -1.518628
+  },
+  {
    "n": "Conférence « Mères et enfants dans l'art » par Emmanuelle Berthiaud",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
    "d": "Jeudi 7 janvier 2027, 19h15 La maternité dans l’art occidental évolue du modèle religieux de la Vierge à l’Enfant vers des visions plus diverses. Du Moyen Âge à nos jours, elle reflète les normes familiales et sociales. La maternité, thème ",
@@ -2975,6 +3007,22 @@
    "lon": -1.558229
   },
   {
+   "n": "Maman ET femme : comment ne pas s’oublier dans la maternité ?",
+   "w": "Maison de quartier Bottière - 147 route de Sainte-Luce, Nantes",
+   "d": "Jeudi 4 février 2027, 14h00 Pause Partum : Atelier futures et jeunes mamans - Association Trust Atelier animé par Fatia Lazaar, Conseillère en image​ L’arrivée d’un bébé chamboule beaucoup de choses, et notamment notre rapport à notre corps",
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.asso-trust.fr/ateliers-pause-partum-bottiere",
+   "lat": 47.236023,
+   "lon": -1.518628
+  },
+  {
    "n": "Boubam et le tam-tam",
    "w": "Théâtre La Cachette - 86 boulevard de La Prairie au Duc, Nantes",
    "d": "6 février - 28 mars 2027 Par la compagnie 3 Chardons, des spectacles pour les enfants de 2 à 8 ans. Pour encourager les enfants à grandir avec confiance Comme tous les petits enfants qui veulent devenir grands, Boubam doit rester, tout seul",
@@ -3191,6 +3239,22 @@
    "url": "https://openagenda.com/programmation-theatre-de-poche-graslin/events/98892729_denise-jardiniere-vous-invite-chez-elle-2697905",
    "lat": 47.214522,
    "lon": -1.562875
+  },
+  {
+   "n": "La charge mentale maternelle",
+   "w": "Maison de quartier Bottière - 147 route de Sainte-Luce, Nantes",
+   "d": "Jeudi 18 février 2027, 14h00 Pause Partum : Atelier futures et jeunes mamans - Association Trust Venez discuter entre mères, dans un climat bienveillant, sur le sujet de la charge mentale. Après un temps de retour à soi, nous partagerons no",
+   "start": "2027-02-18",
+   "end": "2027-02-18",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.asso-trust.fr/ateliers-pause-partum-bottiere",
+   "lat": 47.236023,
+   "lon": -1.518628
   },
   {
    "n": "Au pied du dolmen",
