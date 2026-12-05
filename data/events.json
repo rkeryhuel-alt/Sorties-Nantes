@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:53:12+00:00",
+ "generated_at": "2026-12-05T05:53:11+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -762,24 +762,6 @@
    "lon": -1.542835
   },
   {
-   "n": "CHERS PARENTS",
-   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
-   "d": "4 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une c",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
-   "lat": 47.202277,
-   "lon": -1.572656
-  },
-  {
    "n": "Concert de Noël - Concert symphonique - Saison ONPL",
    "w": "Conservatoire de Nantes - 4 Rue Gaëtan Rondeau, Nantes",
    "d": "4 - 10 décembre Saison de l'Orchestre National des Pays de la Loire Concert symphonique Créatrices cachées, oubliées ou femmes d’illustres compositeurs, de nombreuses compositrices sont souvent restées dans l’ombre du paysage musical. Ce co",
@@ -796,38 +778,6 @@
    "url": "https://openagenda.com/nantesmetropole/events/53294195_concert-de-noel-concert-symphonique-saison-onpl-8778593",
    "lat": 47.207848,
    "lon": -1.532593
-  },
-  {
-   "n": "Esquif (à fleur d’eau) - La grange aux belles",
-   "w": "L'Auditorium - 2 avenue de Bretagne, 44400 Rezé",
-   "d": "Vendredi 4 décembre, 20h00 Un spectacle qui murmure aux enfants les histoires de celles et ceux qui n’ont d’autre choix que de traverser la mer. Chaque année, des milliers de personnes montent à bord d’esquifs fragiles pour fuir la guerre, ",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/la-soufflerie-reze/events/12326871_esquif-a-fleur-deau-la-grange-aux-belles",
-   "lat": 47.185513,
-   "lon": -1.553782
-  },
-  {
-   "n": "Oculus",
-   "w": "Nantes · Médiathèque Floresca Guépin",
-   "d": "18:30. Spectacle musical avec Cyril Trochu et Florian ChaigneVivez une expérience sensorielle hors du commun dans l’obscurité la plus totale ! Une immersion dans le son qui vous permettra d’écouter différemment, de ré-enchanter votre relati",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=spectacle-oculus"
   },
   {
    "n": "Antoine et les étoiles",
@@ -899,6 +849,42 @@
    "lon": -1.554524
   },
   {
+   "n": "CHERS PARENTS",
+   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
+   "d": "5 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une c",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
+   "lat": 47.202277,
+   "lon": -1.572656
+  },
+  {
+   "n": "Chanté Nwèl 2026 de Métisse à Nantes",
+   "w": "Maison de quartier des Dervallières - 5 rue Auguste renoir, 44100 NANTES",
+   "d": "Samedi 5 décembre, 19h00 L'association **Métisse à Nantes** vous invite à célébrer la magie de Noël lors de son grand **Chanté Nwèl**, le samedi 5 décembre 2026 à partir de 19h ! # 🎄 CHANTÉ NWEL – Une soirée festive et musicale à Nantes ! L",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "gratuit",
+   "url": "https://openagenda.com/nantes-nord/events/4554379_chante-nwel-2026-de-metisse-a-nantes",
+   "lat": 47.222931,
+   "lon": -1.595084
+  },
+  {
    "n": "Ciné-surprise + goûter",
    "w": "Nantes · Médiathèque Luce Courville",
    "d": "15:00. Votez parmi une sélection de films pour celui que vous souhaitez découvrir, puis assistez à sa projection. Un goûter sera proposé à l'issue de la projection.À partir de 6 ans",
@@ -911,6 +897,24 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://metropole.nantes.fr/infonantes/agenda/82757"
+  },
+  {
+   "n": "Corsaires de Nantes vs Mont-Blanc – Hockey D1",
+   "w": "Patinoire Olympique du Petit Port - Boulevard du Petit Port, Nantes",
+   "d": "Samedi 5 décembre, 18h00 Hockey sur glace, Division 1 : les Corsaires de Nantes reçoivent les Yétis du Mont-Blanc pour la 13e journée de championnat. Samedi 5 décembre à 18h, les Corsaires de Nantes reçoivent les Yétis du Mont-Blanc à la pa",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "gratuit",
+   "url": "https://www.instagram.com/corsairesdenantes/?hl=fr",
+   "lat": 47.242786,
+   "lon": -1.555551
   },
   {
    "n": "Enfantines",
@@ -1594,6 +1598,24 @@
    "lon": -1.577505
   },
   {
+   "n": "Marché de Noël des commerçants Octroi Schuman",
+   "w": "PARKING CAISSE EPARGNE LONGCHAMPS - 103 Bd Robert Schuman 44300 Nantes",
+   "d": "Samedi 12 décembre, 10h00 marché de Noël, animations, restauration Venez seul, entre amis ou en famille, découvrir le marché de Noël organisé par les commerçants de votre quartier Octroi Schuman. Créations, animations, stand photo du père N",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/breil-barberie/events/89549927_marche-de-noel-des-commercants-octroi-schuman",
+   "lat": 47.238221,
+   "lon": -1.570327
+  },
+  {
    "n": "Match D1 Futsal - Nantes Métropole Futsal - Sporting Paris",
    "w": "Complexe Sportif Mangin Beaulieu - Rue des Boires, Nantes",
    "d": "Samedi 12 décembre, 20h00 Rencontre de D1 Futsal opposant le Nantes Métropole Futsal à son adversaire du soir. Venez découvrir le spectacle du futsal de haut niveau à Mangin Beaulieu et encourager l'équipe nantaise ! Venez vivre l'intensité",
@@ -1909,6 +1931,24 @@
    "url": "https://openagenda.com/nantes-erdre/events/28586041_frissons-dhiver-frissons-dantan",
    "lat": 47.241339,
    "lon": -1.541409
+  },
+  {
+   "n": "Le Musée-atelier de l'Imprimerie fête ses 40 ans !",
+   "w": "Musée de l'Imprimerie - 24 Quai de la Fosse, Nantes",
+   "d": "Jeudi 17 décembre, 10h00, 14h00 Dédié à l'imprimerie sous toutes ses formes, lithographie, gravure, taille douce, le MAI est à la fois un musée ouvert au public et un espace de création pour les artistes. Toutes les presses fonctionnent, de",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://musee-imprimerie.com/",
+   "lat": 47.210936,
+   "lon": -1.562146
   },
   {
    "n": "Dernier appel - Gaspard & Gustave - Concert familles - Saison ONPL",
@@ -2595,6 +2635,24 @@
    "lon": -1.553621
   },
   {
+   "n": "Zack & Stan - The Magicians",
+   "w": "La Cité des Congrès - 5 rue de Valmy, 44000 Nantes",
+   "d": "Jeudi 31 décembre, 18h00 Deux magiciens passés par La France a un incroyable talent et America's Got Talent, pour un spectacle de magie, de mentalisme et d'humour en famille, le 31 décembre à Nantes. Derrière Zack &amp; Stan se cachent Guil",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/77237200_zack-and-stan-the-magicians-5538591",
+   "lat": 47.213291,
+   "lon": -1.544019
+  },
+  {
    "n": "UNFUCKABLES",
    "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
    "d": "6 janvier - 11 mai 2027 Sur le plateau, elles sont quatre. Quatre à essayer d'écrire une lettre au patriarcat. Parce qu'elles ont des choses à lui dire. Sur le plateau, elles sont quatre. Quatre à essayer d'écrire une lettre au patriarcat. ",
@@ -3159,6 +3217,24 @@
    "lon": -1.542835
   },
   {
+   "n": "Juliette Barry - Biiip sa mère",
+   "w": "La Compagnie du Café-Théâtre - 6 rue des Carmélites, 44000 Nantes",
+   "d": "12 et 13 février 2027 Juliette Barry écrit, joue et met en scène son premier seul en scène : la vie de famille, ce qu’on attend d’une mère et ses propres contradictions. Juliette Barry écrit, joue et met en scène son premier seul en scène. ",
+   "start": "2027-02-12",
+   "end": "2027-02-13",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/94253670_juliette-barry-biiip-sa-mere",
+   "lat": 47.216581,
+   "lon": -1.551474
+  },
+  {
    "n": "Viens danser ! | Atelier découverte",
    "w": "Conservatoire de Nantes - 4 Rue Gaëtan Rondeau, Nantes",
    "d": "Mercredi 17 février 2027, 16h15 8-9 ans | Viens explorer la danse contemporaine et découvrir ton corps avec les jeunes élèves de danse du Conservatoire. 8-9 ans | Viens explorer la danse contemporaine et découvrir ton corps avec les jeunes ",
@@ -3357,6 +3433,24 @@
    "url": "https://openagenda.com/nantesmetropole/events/43080612_papa-sincruste",
    "lat": 47.203893,
    "lon": -1.533892
+  },
+  {
+   "n": "Roberdam - L’Enfant Psy",
+   "w": "La Compagnie du Café-Théâtre - 6 rue des Carmélites, 44000 Nantes",
+   "d": "23 - 25 février 2027 Roberdam, artiste jeune public, accompagne les enfants dans la découverte de leurs émotions. Roberdam est un artiste jeune public passionné d’éveil musical et d’émotions. Il est à l’origine du Théâtre des Émotions, un p",
+   "start": "2027-02-23",
+   "end": "2027-02-25",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/97877571_roberdam-lenfant-psy",
+   "lat": 47.216581,
+   "lon": -1.551474
   },
   {
    "n": "Le voyage de Laszlo (2/4 ans)",
