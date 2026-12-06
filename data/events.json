@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T05:53:11+00:00",
+ "generated_at": "2026-12-06T05:51:32+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -576,24 +576,6 @@
    "lon": -1.60771
   },
   {
-   "n": "Le Premier Artifice",
-   "w": "Parc des Chantiers - Esplanade des riveurs, Nantes",
-   "d": "13 novembre - 5 décembre spectacle de cirque sous chapiteau accessible pour les familles avec une galerie de personnages désguisés en mode queer Bienvenue sous le chapiteau du Cirque Queer ! Dans ce freak show, ce cabaret débordant entre po",
-   "start": "2026-11-13",
-   "end": "2026-12-05",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/mixt/events/94159140_le-premier-artifice-9839341",
-   "lat": 47.205113,
-   "lon": -1.564909
-  },
-  {
    "n": "Jongler avec les mots",
    "w": "Théâtre de Poche Graslin - 5 Rue Lekain, 44000 Nantes",
    "d": "14 novembre - 19 décembre, les samedis Jongler avec les mots, comme Raymond Devos. Genre : Spectacle pour enfants – À partir de 6 ans – Durée : 40 min Jongler avec les mots, comme Raymond Devos. C’est le pari d’Agnès et Louis qui parcours l",
@@ -693,42 +675,6 @@
    "lon": -1.549313
   },
   {
-   "n": "L'oiseau d'Ourdi",
-   "w": "Théâtre Rue de Belleville - 19 Rue de Belleville , Nantes",
-   "d": "27 novembre - 5 décembre Tissée avec l’univers du conte, cette histoire vraie raconte de manière poétique et réaliste une relation amoureuse qui vire à la violence intime et la quête d’une femme pour sortir de l’emprise. Au cœur de la forêt",
-   "start": "2026-11-27",
-   "end": "2026-12-05",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/dervallieres-zola/events/9758166_loiseau-dourdi",
-   "lat": 47.211704,
-   "lon": -1.574857
-  },
-  {
-   "n": "Les Journées polyglottes",
-   "w": "Bibliothèque Emilienne Leroux - 21 Rue Charles Roger, Nantes",
-   "d": "28 novembre - 5 décembre La bibliothèque associative Emilienne-Leroux met à l'honneur les langues et cultures du monde du 28 novembre au 5 décembre 2026. La bibliothèque associative Emilienne-Leroux, située dans le quartier des Dervallières",
-   "start": "2026-11-28",
-   "end": "2026-12-05",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/88464730_les-journees-polyglottes-8332015",
-   "lat": 47.22307,
-   "lon": -1.597651
-  },
-  {
    "n": "Le Voyage en Hiver 2026 – Pop-up de créateurs",
    "w": "Passage Châtelaine - Accès par rue Crébillon ou rue Scribe, Nantes",
    "d": "1 - 23 décembre Le Passage de la Châtelaine accueille de nouveau le marché des artisans et créateurs de la région nantaise avec une boutique éphémère ouverte pendant un mois. Venez découvrir une trentaine d’univers réunis en un seul lieu : ",
@@ -745,21 +691,6 @@
    "url": "https://openagenda.com/nantesmetropole/events/17952939_le-voyage-en-hiver-2026-pop-up-de-createurs",
    "lat": 47.213814,
    "lon": -1.561213
-  },
-  {
-   "n": "Une Histoire autrichienne",
-   "w": "Mixt, salle Nova - 49 rue du Coudray, Nantes",
-   "d": "2 - 5 décembre Compagnie les Maladroits Les montagnes autrichiennes, un grand-oncle adoré, des souvenirs d’enfance, et des archives qui troublent tout. Arno Wögerbauer interroge un passé enfoui. En maniant le récit, le papier et l’allumette",
-   "start": "2026-12-02",
-   "end": "2026-12-05",
-   "ages": [
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/mixt/events/32617759_une-histoire-autrichienne-4369868",
-   "lat": 47.231354,
-   "lon": -1.542835
   },
   {
    "n": "Concert de Noël - Concert symphonique - Saison ONPL",
@@ -797,158 +728,6 @@
    "lon": -1.567638
   },
   {
-   "n": "Atelier de fabrication de couronnes de l’avent et de décorations de Noël",
-   "w": "Maison de l'Environnement Ecopole - 31 Rue Louis Joxe, Nantes",
-   "d": "Samedi 5 décembre, 15h00 atelier nature créatif Vous cherchez une activité créative à faire en famille à Nantes pendant l’hiver ? Rejoignez-nous pour un atelier de création de décorations de Noël en matières naturelles ! Ensemble, petits et",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/agissons-pour-le-climat/events/94534514_atelier-de-fabrication-de-couronnes-de-lavent-et-de-decorations-de-noel",
-   "lat": 47.205152,
-   "lon": -1.54669
-  },
-  {
-   "n": "Atelier parent-enfant : lectures bilingues anglais / français avec Of Course Montessori à Nantes Sud",
-   "w": "Bibliothèque Expression Livre - 56 Rue de la Ripossière, Nantes",
-   "d": "Samedi 5 décembre, 10h30 Atelier parent-enfant : lectures bilingues anglais / français avec Of Course Montessori à Nantes Sud Ne manquez pas le prochain atelier parent-enfant samedi prochain ! Des lectures de l’hiver et de Noël, en français",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "mixte",
-   "prix": "gratuit",
-   "url": "https://ofcoursemontessori.fr/",
-   "lat": 47.19243,
-   "lon": -1.533809
-  },
-  {
-   "n": "Bal Trad Polonais",
-   "w": "Atelier Dulcie-September - Place Dulcie-September (Ex-École des Beaux-Arts de Nantes), Nan",
-   "d": "Samedi 5 décembre, 20h30 Bal de musique et danse polonais pour toutes et tous ! Radio Polka est un collectif et orchestra nantais qui vous invite à la danse traditionnelle de Pologne. Venez découvrir et danser si le cœur vous en dit. On pro",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/96592353_bal-trad-polonais",
-   "lat": 47.216862,
-   "lon": -1.554524
-  },
-  {
-   "n": "CHERS PARENTS",
-   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
-   "d": "5 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une c",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
-   "lat": 47.202277,
-   "lon": -1.572656
-  },
-  {
-   "n": "Chanté Nwèl 2026 de Métisse à Nantes",
-   "w": "Maison de quartier des Dervallières - 5 rue Auguste renoir, 44100 NANTES",
-   "d": "Samedi 5 décembre, 19h00 L'association **Métisse à Nantes** vous invite à célébrer la magie de Noël lors de son grand **Chanté Nwèl**, le samedi 5 décembre 2026 à partir de 19h ! # 🎄 CHANTÉ NWEL – Une soirée festive et musicale à Nantes ! L",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "gratuit",
-   "url": "https://openagenda.com/nantes-nord/events/4554379_chante-nwel-2026-de-metisse-a-nantes",
-   "lat": 47.222931,
-   "lon": -1.595084
-  },
-  {
-   "n": "Ciné-surprise + goûter",
-   "w": "Nantes · Médiathèque Luce Courville",
-   "d": "15:00. Votez parmi une sélection de films pour celui que vous souhaitez découvrir, puis assistez à sa projection. Un goûter sera proposé à l'issue de la projection.À partir de 6 ans",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82757"
-  },
-  {
-   "n": "Corsaires de Nantes vs Mont-Blanc – Hockey D1",
-   "w": "Patinoire Olympique du Petit Port - Boulevard du Petit Port, Nantes",
-   "d": "Samedi 5 décembre, 18h00 Hockey sur glace, Division 1 : les Corsaires de Nantes reçoivent les Yétis du Mont-Blanc pour la 13e journée de championnat. Samedi 5 décembre à 18h, les Corsaires de Nantes reçoivent les Yétis du Mont-Blanc à la pa",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "gratuit",
-   "url": "https://www.instagram.com/corsairesdenantes/?hl=fr",
-   "lat": 47.242786,
-   "lon": -1.555551
-  },
-  {
-   "n": "Enfantines",
-   "w": "Nantes · Médiathèque Floresca Guépin",
-   "d": "11:00. Lectures d'albums à partir de 18 mois",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82358"
-  },
-  {
-   "n": "Enfantines du monde",
-   "w": "Nantes · Bibliothèque Erdre-Batignolles",
-   "d": "11:00. Lectures d'albums en plusieurs langues à partir de 18 mois",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82669"
-  },
-  {
    "n": "Kids Etc. – Le festival des familles 2026",
    "w": "Le Palace - 4 rue Voltaire, Nantes",
    "d": "5 et 6 décembre Deux jours pour préparer Noël autrement, faire de jolies découvertes et partager un moment en famille. Et si on imaginait le shopping de Noël autrement ? Les 5 &amp; 6 décembre, KIDS ETC réunit au Palace, à Nantes, au 4 rue ",
@@ -967,68 +746,6 @@
    "lon": -1.56343
   },
   {
-   "n": "Kinusaiga, art textile japonais",
-   "w": "Le 20 mille - 20 Bd Jules Verne, Nantes",
-   "d": "Samedi 5 décembre, 15h00 [Re]Découvrez le Kinusaiga, art textile japonais Le Kinusaiga (絹彩画, littéralement « peinture en couleurs de soie ») est une technique d'art textile japonaise qui consiste à incruster des morceaux de tissu dans des r",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/doulon-bottiere/events/2967765_kinusaiga-art-textile-japonais",
-   "lat": 47.235029,
-   "lon": -1.534749
-  },
-  {
-   "n": "Lecture en musique",
-   "w": "Nantes · Médiathèque Luce Courville",
-   "d": "11:00. En partenariat avec le Conservatoire de NantesUne lecture du conte Guillaume l’apprenti sorcier de Tomi Ungerer, mise en musique par les élèves de la classe de basson du Conservatoire de Nantes. Guillaume était l’apprenti d’un puissa",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "ages": [
-    "3-6",
-    "6-12"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82393"
-  },
-  {
-   "n": "Noël à Nantes Nord",
-   "w": "Salle festive Nantes Nord - 73 Avenue du Bout des Landes, Nantes",
-   "d": "Samedi 5 décembre, 14h00 Une journée festive pour tous ! Venez profiter d'un événement festif ouvert à tous, en famille, entre amis ou en voisins, il y en a pour tous les goûts ! - animations et ateliers par les associations du quartier - s",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "gratuit",
-   "url": "https://openagenda.com/nantes-nord/events/32515058_noel-a-nantes-nord-7709898",
-   "lat": 47.263661,
-   "lon": -1.580867
-  },
-  {
-   "n": "Présentation d'instruments anciens",
-   "w": "Nantes · Médiathèque Jacques Demy",
-   "d": "16:30. Présentation par David Chevallier et Laure Vovard de la compagnie Le SonArtDans la continuité du spectacle The Time Machine, les musiciens dévoilent quelques instruments du 17e siècle, comme le théorbe, le clavicythérium ou le clavic",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=instruments-anciens"
-  },
-  {
    "n": "Saison LU – Théâtre – Mali Futur Live",
    "w": "Le Lieu Unique Nantes - Quai Ferdinand Favre, Nantes",
    "d": "5 et 6 décembre Rimini Protokoll / Théâtre Vidy-Lausanne / Les Praticables Un futur en direct. Depuis Bamako, une traversée filmée en temps réel fait surgir d'autres possibles. Entre live vidéo, musique et enquête, Mali Futur Live ouvre une",
@@ -1043,20 +760,6 @@
    "url": "https://openagenda.com/nantesmetropole/events/52855371_saison-lu-theatre-mali-futur-live",
    "lat": 47.214041,
    "lon": -1.543097
-  },
-  {
-   "n": "The Time Machine",
-   "w": "Nantes · Médiathèque Jacques Demy",
-   "d": "11:00. Par la compagnie Le SonArtEt si le temps devenait un terrain de jeu artistique ? Inspiré du roman La Machine à voyager dans le temps de H.G. Wells, The Time Machine fait dialoguer la musique jazz contemporaine et les instruments du 1",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82475"
   },
   {
    "n": "Atelier de fabrication de couronnes de l’avent et de décorations de Noël",
@@ -1343,6 +1046,24 @@
    "url": "https://www.facebook.com/events/1161931003186488",
    "lat": 47.194765,
    "lon": -1.556962
+  },
+  {
+   "n": "CHERS PARENTS",
+   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
+   "d": "10 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
+   "lat": 47.202277,
+   "lon": -1.572656
   },
   {
    "n": "Ciné-débat : Les Gamins de Saint-Nazaire de 1945 à 1962, enfances d'après-guerre",
