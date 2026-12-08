@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:00:51+00:00",
+ "generated_at": "2026-12-08T05:54:47+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -728,6 +728,24 @@
    "lon": -1.567638
   },
   {
+   "n": "La P'tite Soirée Sympa",
+   "w": "La Compagnie du Café-Théâtre - 6 rue des Carmélites, 44000 Nantes",
+   "d": "6 décembre 2026 - 2 mai 2027, certains dimanches Le plateau humour des élèves de L'École du Rire, marrainée par Anne Roumanoff, le 1er dimanche du mois à 17h. La P'tite Soirée Sympa, c'est le rendez-vous humour des élèves de L'École du Rire",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/54291250_la-ptite-soiree-sympa-431171",
+   "lat": 47.216581,
+   "lon": -1.551474
+  },
+  {
    "n": "Clément Bertrand - Les Semeurs",
    "w": "Salle Paul-Fort - 9 rue Basse Porte, Nantes",
    "d": "Mardi 8 décembre, 20h30 Le touche-à-tout propose un spectacle empreint de poésie, de liberté et de partage : une ode à l’espoir, celui souhaité pour l’avenir des générations futures. Chanteur, conteur, auteur, compositeur, comédien et music",
@@ -976,6 +994,24 @@
    "url": "https://openagenda.com/nantesmetropole/events/96297499_cine-debat-les-gamins-de-saint-nazaire-de-1945-a-1962-enfances-dapres-guerre",
    "lat": 47.224891,
    "lon": -1.55775
+  },
+  {
+   "n": "La Conférence Testiculée, un spectacle d'Aurélien Rigolet",
+   "w": "La Générale, Caserne Mellinet - 31 Rue Gabrielle le Pan de Ligny, Nantes",
+   "d": "Jeudi 10 décembre, 19h00 La quête d’un gars qui cherche à contrôler sa fertilité Parce que la contraception, c’est quand même tout un concept : pouvoir contrôler sa fertilité, décider de si et combien on veut d’enfants, pouvoir faire l’amou",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/2320350_la-conference-testiculee-un-spectacle-daurelien-rigolet",
+   "lat": 47.293427,
+   "lon": -1.48575
   },
   {
    "n": "Soirée contes",
@@ -1383,6 +1419,24 @@
    "lon": -1.543097
   },
   {
+   "n": "Après midi jeux de société à la Laetitia",
+   "w": "Centre Sportif et Culturel La Laëtitia - 49 Rue Chanoine Larose, Nantes",
+   "d": "Mercredi 16 décembre, 14h30 Après midi jeux de société à la Laetitia en libre accès ☕🎲 Après-midi festive à La Laetitia ! 🎉 Envie de passer un moment convivial et chaleureux ? Rejoignez-nous pour une après-midi placée sous le signe du parta",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "gratuit",
+   "url": "http://www.laetitia-nantes.fr",
+   "lat": 47.231617,
+   "lon": -1.578623
+  },
+  {
    "n": "CAPRA (une chèvre)",
    "w": "Mixt, salle Super - 49 rue du Coudray, Nantes",
    "d": "16 - 18 décembre Spectacle Nantes CAPRA (une chèvre) Jeanne Candel Une chèvre, le dieu de la fête, une bande d’acteur·ices et un théâtre vivant. Jeanne Candel (qui a présenté la saison dernière à Mixt Le Crocodile trompeur) convoque l’enfan",
@@ -1705,6 +1759,24 @@
    "lon": -1.566575
   },
   {
+   "n": "Arctique, une odyssée",
+   "w": "Cosmopolis - 18 rue Scribe - passage Graslin - 44000 Nantes",
+   "d": "19 décembre 2026 - 31 janvier 2027 Cap au Nord ! Embarquez pour un voyage vers des pays à l’imaginaire aussi riche que puissant, au cœur des défis géopolitiques contemporains. Ours polaires, aurores boréales, village du père Noël : ces imag",
+   "start": "2026-12-19",
+   "end": "2027-01-31",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/agenda-cosmopolis/events/96789260_arctique-une-odyssee",
+   "lat": 47.214197,
+   "lon": -1.562628
+  },
+  {
    "n": "Atelier \"Les créatures cachées du sapin\" par Joel Janse van Vuuren à Bonus",
    "w": "Collectif Bonus - 39 Rue Félix Thomas 44000 Nantes",
    "d": "Samedi 19 décembre, 09h00 L'artiste Joel Janse van Vuuren vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des ateliers ",
@@ -1883,6 +1955,24 @@
    "url": "https://openagenda.com/nantesmetropole/events/49085781_les-rockeurs-ont-du-coeur-edition-2026",
    "lat": 47.205431,
    "lon": -1.563598
+  },
+  {
+   "n": "Un cadeau porte-bonheur",
+   "w": "La Compagnie du Café-Théâtre - 6 rue des Carmélites, 44000 Nantes",
+   "d": "19 - 23 décembre Un cadeau porte-bonheur, spectacle jeune public de Noël du 19 au 23 décembre 2026 à Nantes, à La Compagnie du Café-Théâtre. Un cadeau porte-bonheur, spectacle jeune public de Noël du 19 au 23 décembre 2026 à Nantes, à La Co",
+   "start": "2026-12-19",
+   "end": "2026-12-23",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/50232257_un-cadeau-porte-bonheur",
+   "lat": 47.216581,
+   "lon": -1.551474
   },
   {
    "n": "Les incontournables (+ 7 ans)",
@@ -2082,6 +2172,39 @@
    "url": "https://openagenda.com/nantes-sud/events/93181480_pas-si-sages-5683797",
    "lat": 47.195328,
    "lon": -1.538437
+  },
+  {
+   "n": "Pas si sages ! – spectacle jeune public",
+   "w": "Théâtre des Variétés - 2 rue Paul Théry, 44200 Nantes",
+   "d": "28 et 29 décembre Un spectacle poétique, drôle et plein d'énergie sur l'imaginaire des enfants, par l'Atelier du livre qui rêve. Une forêt où les peurs prennent la forme de loups, un grenier plein de souvenirs, une télé qui déforme la réali",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.ascbg.fr/pas-si-sages-28-et-29-decembre/",
+   "lat": 47.195042,
+   "lon": -1.538752
+  },
+  {
+   "n": "Semaine Five de Noël : stage pour les 6-10 ans",
+   "w": "Gymnase Jean-Yves Leroy - ASC Bonne Garde - 15 Rue Gabriel Goudy, Nantes",
+   "d": "28 - 30 décembre Trois jours de stage pendant les vacances de Noël pour les enfants de 6 à 10 ans : sport, arts, bricolage, jeux, cuisine et une sortie. Pendant les vacances de Noël, Bonne Garde accueille les enfants de 6 à 10 ans pour la S",
+   "start": "2026-12-28",
+   "end": "2026-12-30",
+   "ages": [
+    "6-12"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.ascbg.fr/semaine-five-noel-28-30-decembre/",
+   "lat": 47.19532,
+   "lon": -1.54025
   },
   {
    "n": "Arrête tes salades !",
@@ -2368,6 +2491,23 @@
    "url": "https://openagenda.com/conservatoire-de-nantes/events/9031841_il-reste-des-plumes-sur-le-sol-or-spectacle",
    "lat": 47.207848,
    "lon": -1.532593
+  },
+  {
+   "n": "Contes et comptines du Breil",
+   "w": "Ludothèque Accord du Breil - 54 rue du Breil Nantes",
+   "d": "Mercredi 13 janvier 2027, 10h00 En partenariat avec la ludothèque Accoord du Breil. Lectures d'histoires à partir de 4 ans. Renseignements à la bibliothèque du Breil-Malville En partenariat avec la ludothèque Accoord du Breil. Lectures d'hi",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/bibliotheque-municipale-de-nantes/events/32126566_contes-et-comptines-du-breil-2639168",
+   "lat": 47.229935,
+   "lon": -1.586815
   },
   {
    "n": "Jeune public - Concert - \"Quand le chat n'est pas là...ça part en live !\"",
@@ -2731,6 +2871,23 @@
    "lon": -1.536403
   },
   {
+   "n": "Contes et comptines du Breil",
+   "w": "Ludothèque Accord du Breil - 54 rue du Breil Nantes",
+   "d": "Mercredi 10 février 2027, 10h00 En partenariat avec la ludothèque Accoord du Breil. Lectures d'histoires à partir de 4 ans. Renseignements à la bibliothèque du Breil-Malville En partenariat avec la ludothèque Accoord du Breil. Lectures d'hi",
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/bibliotheque-municipale-de-nantes/events/17947572_contes-et-comptines-du-breil-5796830",
+   "lat": 47.229935,
+   "lon": -1.586815
+  },
+  {
    "n": "Gauvain Sers",
    "w": "Salle Paul-Fort - 9 rue Basse Porte, Nantes",
    "d": "10 et 11 février 2027 Après quatre ans d’absence, le chanteur vient présenter son nouvel album Boulevard de l’enfance. Il y arpente ses souvenirs, l’intime rejoignant l’universel, avec humour et tendresse. Gauvain Sers a été repéré par son ",
@@ -2848,6 +3005,22 @@
    "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/94253670_juliette-barry-biiip-sa-mere",
    "lat": 47.216581,
    "lon": -1.551474
+  },
+  {
+   "n": "Bot Fest Nantes",
+   "w": "Polytech Nantes - 5 Rue Christian Pauc, Nantes",
+   "d": "Samedi 13 février 2027, 09h00 Festival de robotique avec des compétitions officielles mais aussi des ateliers interactifs pour le jeune public. • DEVOXX4Kids Ateliers Robotiques pour 8-12 ans : Découverte de la programmation de robots à l'a",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "http://botfestnantes.fr",
+   "lat": 47.283579,
+   "lon": -1.515997
   },
   {
    "n": "Viens danser ! | Atelier découverte",
@@ -3102,6 +3275,40 @@
    "lon": -1.547083
   },
   {
+   "n": "Roberdam : Les émotions de la planète",
+   "w": "La Compagnie du Café-Théâtre - 6 rue des Carmélites, 44000 Nantes",
+   "d": "26 et 27 février 2027 Roberdam présente Les émotions de la planète, un spectacle jeune public les 26 et 27 février 2027 à Nantes, à La Compagnie du Café-Théâtre. Roberdam présente Les émotions de la planète, un spectacle jeune public les 26",
+   "start": "2027-02-26",
+   "end": "2027-02-27",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/30478437_roberdam-les-emotions-de-la-planete",
+   "lat": 47.216581,
+   "lon": -1.551474
+  },
+  {
+   "n": "Tristan Lucas - Décennies",
+   "w": "Théâtre Francine Vasse - 18 rue Colbert, 44000 Nantes",
+   "d": "Vendredi 26 février 2027, 20h30 Soixante minutes avec Tristan Lucas pour rigoler d'la vie tant qu'y en a, de décennie en décennie. Soixante minutes avec Tristan Lucas pour rigoler d'la vie tant qu'y en a, de décennie en décennie. Tristan Lu",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/51957085_tristan-lucas-decennies-1941187",
+   "lat": 47.215602,
+   "lon": -1.569089
+  },
+  {
    "n": "Jeune public - \"Gabilolo à la ferme\"",
    "w": "Théâtre de Jeanne - 5 Rue des Salorges, Nantes",
    "d": "28 février - 14 avril 2027 Humour, chansons et interactivité pour le jeune public ! Gabilolo revient enfin à Nantes dans une aventure interactive et musicale pleine de rebondissements à la ferme ! Théâtre d’humour interactif et musical de C",
@@ -3312,6 +3519,24 @@
    "lon": -1.548884
   },
   {
+   "n": "Greg Petras",
+   "w": "La Compagnie du Café-Théâtre - 6 rue des Carmélites, 44000 Nantes",
+   "d": "23 - 27 mars 2027 Greg Petras revient avec un nouveau one man show : le couple, la famille et le quotidien avec un humour sincère. Greg Petras revient avec un nouveau one man show : le couple, la famille et le quotidien avec un humour sincè",
+   "start": "2027-03-23",
+   "end": "2027-03-27",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/96871505_greg-petras",
+   "lat": 47.216581,
+   "lon": -1.551474
+  },
+  {
    "n": "Match D1 Futsal - Nantes Métropole Futsal - Montpellier Futsal",
    "w": "Complexe Sportif Mangin Beaulieu - Rue des Boires, Nantes",
    "d": "Samedi 27 mars 2027, 20h00 Rencontre de D1 Futsal opposant le Nantes Métropole Futsal à son adversaire du soir. Venez découvrir le spectacle du futsal de haut niveau à Mangin Beaulieu et encourager l'équipe nantaise ! Venez vivre l'intensit",
@@ -3346,6 +3571,22 @@
    "url": "https://openagenda.com/contributions-evenements-culturels-nantes-et-metropole-nantaise/events/69034203_comedie-la-maitresse-de-mon-fils",
    "lat": 47.204696,
    "lon": -1.5757
+  },
+  {
+   "n": "Les Jumeaux",
+   "w": "La Compagnie du Café-Théâtre - 6 rue des Carmélites, 44000 Nantes",
+   "d": "1 - 3 avril 2027 Un duo qui ne ressemble à aucun autre : à l'approche de la quarantaine, Les Jumeaux laissent exploser leur âme d'enfant sur scène. Un duo qui ne ressemble à aucun autre : à l'approche de la quarantaine, Les Jumeaux laissent",
+   "start": "2027-04-01",
+   "end": "2027-04-03",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/82220882_les-jumeaux-2068298",
+   "lat": 47.216581,
+   "lon": -1.551474
   },
   {
    "n": "En mode paysage (5/7 ans)",
@@ -3564,6 +3805,42 @@
    "lon": -1.5757
   },
   {
+   "n": "Aurélia Decker - Femme toi-même !",
+   "w": "La Compagnie du Café-Théâtre - 6 rue des Carmélites, 44000 Nantes",
+   "d": "27 avril - 1 mai 2027 Quarante ans, l’âge de la maturité… ah bon ?! De Paris à l’Ardèche, de l’insouciance à la maternité, Aurélia Decker déchaîne sa parole dans un troisième spectacle très personnel. Quarante ans, l’âge de la maturité… ah ",
+   "start": "2027-04-27",
+   "end": "2027-05-01",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/10308487_aurelia-decker-femme-toi-meme-2955884",
+   "lat": 47.216581,
+   "lon": -1.551474
+  },
+  {
+   "n": "Le petit chaperon qui voyait rouge",
+   "w": "La Compagnie du Café-Théâtre - 6 rue des Carmélites, 44000 Nantes",
+   "d": "27 avril - 1 mai 2027 Un loup s’échappe du zoo, la ville panique et les rumeurs s’emballent. Zoé part se faire son propre avis : un spectacle jeune public visuel, rythmé et plein d’humour. Un loup s’échappe du zoo, la ville panique et les r",
+   "start": "2027-04-27",
+   "end": "2027-05-01",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/50854337_le-petit-chaperon-qui-voyait-rouge",
+   "lat": 47.216581,
+   "lon": -1.551474
+  },
+  {
    "n": "Sérigraphie (+ 6 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
    "d": "28 - 30 avril 2027 Atelier d'impression en famille Un pochoir, de l’encre, un écran, une raclette, un peu de chimie une pincée de savoir-faire sont les ingrédients principaux pour créer une sérigraphie. Procédé par excellence de l’impressio",
@@ -3715,6 +3992,24 @@
    "lon": -1.572656
   },
   {
+   "n": "Par amour du risque",
+   "w": "La Compagnie du Café-Théâtre - 6 rue des Carmélites, 44000 Nantes",
+   "d": "17 - 19 juin 2027 La nouvelle comédie de Gaëlle Gauthier et Arnaud Gidoin : si on peut rire de tout dans la vie, peut-on parler de tout dans un couple ? Par amour du risque, la nouvelle comédie de Gaëlle Gauthier et Arnaud Gidoin à Nantes !",
+   "start": "2027-06-17",
+   "end": "2027-06-19",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/17871282_par-amour-du-risque-242263",
+   "lat": 47.216581,
+   "lon": -1.551474
+  },
+  {
    "n": "Fête de la Musique à la Cathédrale",
    "w": "Cathédrale Saint-Pierre et Saint-Paul de Nantes - Place Saint-Pierre Nantes",
    "d": "Vendredi 18 juin 2027, 19h00 Rendez-vous traditionnel de fin d’année, la Fête de la Musique à la Cathédrale est le rendez-vous des chorales scolaires Rendez-vous traditionnel de fin d’année, la Fête de la Musique à la Cathédrale est le rend",
@@ -3749,6 +4044,24 @@
    "url": "https://billetterie-theatre100noms.mapado.com/event/864363-les-secrets-des-richardson-funerailles-fatales",
    "lat": 47.202277,
    "lon": -1.572656
+  },
+  {
+   "n": "Nina Azoulai - Bonne copine",
+   "w": "La Compagnie du Café-Théâtre - 6 rue des Carmélites, 44000 Nantes",
+   "d": "9 - 11 septembre 2027 Nina Azoulai, la « bonne copine » toujours à l’écoute, raconte avec autodérision ses régimes, ses rendez-vous amoureux et ses repas de famille. Nina Azoulai a grandi avec un programme tout tracé : un bon métier, un bon",
+   "start": "2027-09-09",
+   "end": "2027-09-11",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/97879373_nina-azoulai-bonne-copine-8346231",
+   "lat": 47.216581,
+   "lon": -1.551474
   },
   {
    "n": "L'homme au masque de Fer - Paul Don Ate",
