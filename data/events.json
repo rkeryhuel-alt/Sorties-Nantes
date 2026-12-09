@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T05:54:47+00:00",
+ "generated_at": "2026-12-09T06:32:22+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -746,24 +746,6 @@
    "lon": -1.551474
   },
   {
-   "n": "Clément Bertrand - Les Semeurs",
-   "w": "Salle Paul-Fort - 9 rue Basse Porte, Nantes",
-   "d": "Mardi 8 décembre, 20h30 Le touche-à-tout propose un spectacle empreint de poésie, de liberté et de partage : une ode à l’espoir, celui souhaité pour l’avenir des générations futures. Chanteur, conteur, auteur, compositeur, comédien et music",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/labouchedair/events/63900313_clement-bertrand-les-semeurs",
-   "lat": 47.220962,
-   "lon": -1.558229
-  },
-  {
    "n": "Exposition « Le Monstre, c'est toi »",
    "w": "La Monstrueuse Galerie - 13 rue de Strasbourg, Nantes",
    "d": "8 décembre 2026 - 30 janvier 2027 Une exposition collective avec les artistes Stacy Briand, Catherine Ursin, La Fleuj, Jessie Désolée, Carolynn Vitraux et Anne Corre. Et si le monstre n'était pas tout à fait celui que l'on croit ? Créature ",
@@ -780,24 +762,6 @@
    "url": "https://openagenda.com/nantesmetropole/events/92252141_exposition-le-monstre-cest-toi",
    "lat": 47.216181,
    "lon": -1.551513
-  },
-  {
-   "n": "Forum « Parents en action ! » à Malakoff",
-   "w": "Maison de quartier des Haubans - 1 Bis Boulevard de Berlin, Nantes",
-   "d": "Mardi 8 décembre, 09h00 Un temps fort dédié aux parents en réflexion sur leur projet professionnel, en recherche d’emploi , de formation qui jonglent entre CV et parentalité. 👶 GARDE D’ENFANTS SUR PLACE AVEC LA COMPAGNIE DES FAMILLES 👶 Prof",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantesmetropole/events/24585169_forum-parents-en-action-a-malakoff",
-   "lat": 47.214093,
-   "lon": -1.530347
   },
   {
    "n": "Cabaret d'improvisation caritatif",
@@ -1147,6 +1111,23 @@
    "lon": -1.545666
   },
   {
+   "n": "Atelier méli-mélo - PARENT/ENFANT",
+   "w": "5 rue Fenelon, entrée Place Dulcie September - 5 rue Fenelon Nantes",
+   "d": "Samedi 12 décembre, 10h30 Viens réaliser une décoration de Noel upcyclée ! Pendant 1h30, tu pourras créer, imaginer et réaliser une guirlande à mettre dans le sapin ou une décoration — bref, t’amuser à fond et repartir avec une création 100",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/calendrier-de-la-galerie-du-zero-dechet-nantes/events/97368750_atelier-meli-melo-parentenfant",
+   "lat": 47.217125,
+   "lon": -1.553941
+  },
+  {
    "n": "Concert de Noël - ONPL Spirituel",
    "w": "Chapelle de l'Immaculée de Nantes - rue Malherbe",
    "d": "Samedi 12 décembre, 17h00, 19h00 Qu’il est doux de fredonner les chants de Noël ! Un voyage vers l’enfance et la joie, au son des voix de la Maîtrise de la Cathédrale et des cordes de l’Orchestre National des Pays de la Loire. Qu’il est dou",
@@ -1333,6 +1314,24 @@
    "url": "https://openagenda.com/nantesmetropole/events/42247097_tisse-metisse-5271043",
    "lat": 47.213314,
    "lon": -1.544058
+  },
+  {
+   "n": "Village des assos pro climat",
+   "w": "La Base - 4 Place Gabriel Trarieux 44300, Nantes, France",
+   "d": "Samedi 12 décembre, 14h00 Agissons ensemble pour le climat, pour nos enfants et nos petits-enfants ! Venez nous rencontrer au village des associations et échanger autour de l'engagement de proximité ! Agissons ensemble pour le climat, pour ",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/calendrier-de-la-galerie-du-zero-dechet-nantes/events/16201377_village-des-assos-pro-climat",
+   "lat": 47.226329,
+   "lon": -1.522548
   },
   {
    "n": "Wakfu",
@@ -1602,6 +1601,20 @@
    "lon": -1.541409
   },
   {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "Le Musée-atelier de l'Imprimerie fête ses 40 ans !",
    "w": "Musée de l'Imprimerie - 24 Quai de la Fosse, Nantes",
    "d": "Jeudi 17 décembre, 10h00, 14h00 Dédié à l'imprimerie sous toutes ses formes, lithographie, gravure, taille douce, le MAI est à la fois un musée ouvert au public et un espace de création pour les artistes. Toutes les presses fonctionnent, de",
@@ -1614,7 +1627,7 @@
     "12+"
    ],
    "lieu": "mixte",
-   "prix": "inconnu",
+   "prix": "gratuit",
    "url": "https://musee-imprimerie.com/",
    "lat": 47.210936,
    "lon": -1.562146
@@ -1703,6 +1716,20 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://metropole.nantes.fr/infonantes/agenda/82758"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
    "n": "Maboul de Noël 2026",
@@ -1922,6 +1949,20 @@
    "lon": -1.5757
   },
   {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "Le Voyage en Hiver 2026 – Noël aux Nefs",
    "w": "Les Nefs des Machines de l'Île - 4 Boulevard Léon Bureau, Nantes",
    "d": "19 - 27 décembre Chaque année, des Nefs au Carrousel des Mondes Marins, en passant par la Galerie, ce sont toutes les Machines de l’île qui scintillent de mille lumières. Cette année encore des spectacles et animations accueillent petits et",
@@ -1975,6 +2016,20 @@
    "lon": -1.551474
   },
   {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "Les incontournables (+ 7 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
    "d": "Dimanche 20 décembre, 15h00 Une visite guidée à faire en famille Rejoignez-nous pour une visite adaptée aux grands et aux petits à la découverte des tableaux de Georges de la Tour, Ingres, Claude Monet, etc. Durée : 1h",
@@ -2009,6 +2064,20 @@
    "url": "https://openagenda.com/hauts-paves-saint-felix/events/61785292_atelier-imagine-et-construis-ta-cite-par-marie-aerts-a-bonus",
    "lat": 47.231355,
    "lon": -1.552667
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
    "n": "Stages artistiques des vacances de Noël 2026 à l'atelier O Pigmentée",
@@ -2078,6 +2147,20 @@
    "url": "https://metropole.nantes.fr/infonantes/agenda/82384"
   },
   {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "Atelier \"Créatures de l'encre\" par Joel Janse van Vuuren à Bonus",
    "w": "Collectif Bonus - 39 Rue Félix Thomas 44000 Nantes",
    "d": "Mercredi 23 décembre, 09h00 L'artiste Joel Janse van Vuuren vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des atelier",
@@ -2111,6 +2194,20 @@
    "url": "https://metropole.nantes.fr/infonantes/agenda/82386"
   },
   {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "Les rendez-vous du jeu vidéo",
    "w": "Nantes · Médiathèque Luce Courville",
    "d": "14:00 - 17:30. En partenariat avec Nantes EsportVenez tester des jeux vidéo et défier d’autres joueurs à travers des matchs sur consoles et tablettes.Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À par",
@@ -2139,6 +2236,62 @@
    "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=les-rendez-vous-du-jeu-video-a-lisa-bresner"
   },
   {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "L'aventure sur un plateau - jeux de société",
    "w": "Musée Jules Verne - 3 Rue de l'Hermitage, Nantes",
    "d": "28 et 30 décembre Profitez d'une sélection de jeux de société au fil de votre déambulation sur le parcours de visite du musée. Le temps d’une partie, vivez l’aventure d'un parcours semé d’embûches ! Profitez de la sélection de jeux proposés",
@@ -2154,6 +2307,20 @@
    "url": "https://openagenda.com/musee-jules-verne/events/66775267_laventure-sur-un-plateau-jeux-de-societe-179268",
    "lat": 47.201634,
    "lon": -1.577351
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
    "n": "Pas si sages !",
@@ -2290,6 +2457,20 @@
    "lon": -1.552138
   },
   {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "Harry Potter et le prince de sang-mêlé - Ciné-concert",
    "w": "Zénith de Nantes Métropole - Boulevard du Zénith, Saint-Herblain",
    "d": "Mercredi 30 décembre, 20h00 Sixième opus de la série de ciné-concerts Harry Potter Revivez l’un des chapitres les plus sombres et fascinants de la saga lors d’un ciné-concert exceptionnel ! Avec plus de 70 musiciens sur scène, le Yellow Soc",
@@ -2337,6 +2518,36 @@
    "url": "https://metropole.nantes.fr/infonantes/agenda/82450"
   },
   {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Séance Arctique",
+   "w": "Cosmopolis - 18 rue Scribe - passage Graslin - 44000 Nantes",
+   "d": "Mercredi 30 décembre, 16h00 Cinéma pour les enfants Programme de courts-métrages autochtones, présenté par Sophie Gergaud de l’association De la Plume à l’écran. Durée : 1h À partir de 7 ans Evénement programmé dans le cadre de l'exposition",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/agenda-cosmopolis/events/74507897_seance-arctique",
+   "lat": 47.214197,
+   "lon": -1.562628
+  },
+  {
    "n": "Atelier \"Portraits et émotions\" par Joel Janse van Vuuren à Bonus",
    "w": "Collectif Bonus - 39 Rue Félix Thomas 44000 Nantes",
    "d": "Jeudi 31 décembre, 09h00 L'artiste Joel Janse van Vuuren vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des ateliers d",
@@ -2373,6 +2584,20 @@
    "lon": -1.553621
   },
   {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "Zack & Stan - The Magicians",
    "w": "La Cité des Congrès - 5 rue de Valmy, 44000 Nantes",
    "d": "Jeudi 31 décembre, 18h00 Deux magiciens passés par La France a un incroyable talent et America's Got Talent, pour un spectacle de magie, de mentalisme et d'humour en famille, le 31 décembre à Nantes. Derrière Zack &amp; Stan se cachent Guil",
@@ -2389,6 +2614,150 @@
    "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/77237200_zack-and-stan-the-magicians-5538591",
    "lat": 47.213291,
    "lon": -1.544019
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Enfantines",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "10:30. Lectures d'albums à partir de 18 mois",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85452"
+  },
+  {
+   "n": "Enfantines",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "10:45. Lectures d'albums à partir de 18 mois",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85455"
+  },
+  {
+   "n": "Le Labo créatif",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "16:00. Un terrain de jeu pour l’imaginationDe séance en séance, construisons une cabane d'histoires et de sons. Une aventure collective pour explorateurs en herbe !",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=le-labo-creatif-l-bresner"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Les rendez-vous du jeu vidéo",
+   "w": "Nantes · Médiathèque Floresca Guépin",
+   "d": "16:00. Scott Pilgrim EXIncarnez Scott Pilgrim, Ramona Flowers et les autres personnages tirés du comics de Bryan Lee O'Malley pour traverser le temps et l’espace déchirés de Toronto.",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85669"
   },
   {
    "n": "UNFUCKABLES",
@@ -2443,6 +2812,20 @@
    "lon": -1.492407
   },
   {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "Mères et enfants dans l’art",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
    "d": "Jeudi 7 janvier 2027, 19h15 Les conférences du musée Par Emmanuelle Berthiaud, maîtresse de conférences en histoire moderne, Université de Picardie Jules Verne d’Amiens En partenariat avec Le Chronographe et en écho à l’exposition Maternité",
@@ -2461,6 +2844,34 @@
    "lon": -1.547083
   },
   {
+   "n": "La Bibliothèque joue le jeu !",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "16:00 - 18:00. Venez tester en famille notre sélection de jeux de société pour tous les âges.",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85649"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "Atelier parent-enfants",
    "w": "Conservatoire de Nantes - 4 Rue Gaëtan Rondeau, Nantes",
    "d": "Samedi 9 janvier 2027, 14h30, 16h00 5-9 ans | A travers l’univers du spectacle \"Il reste des plumes sur le sol\" l’enfant et son parent pourront entrer dans l’univers de la création. 5-9 ans | A travers l’univers du spectacle \"Il reste des p",
@@ -2477,6 +2888,20 @@
    "lon": -1.532593
   },
   {
+   "n": "Découverte instrumentale",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "11:00. En partenariat avec le Conservatoire de NantesParticipez à un atelier animé par Armelle Alexandre, musicienne intervenante au Conservatoire, découvrez les instruments proposés au prêt, testez-les sur place et repartez avec !Pour les ",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "ages": [
+    "3-6",
+    "6-12"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85432"
+  },
+  {
    "n": "Il reste des plumes sur le sol | spectacle",
    "w": "Conservatoire de Nantes - 4 Rue Gaëtan Rondeau, Nantes",
    "d": "Samedi 9 janvier 2027, 10h30 5-9 ans | Spectacle musique et danse par la compagnie La Cabane avec Marie Morisson (danse et chorégraphie) et Olivier Lanot (musique et composition) 5-9 ans | Spectacle musique et danse par la compagnie La Caba",
@@ -2491,6 +2916,121 @@
    "url": "https://openagenda.com/conservatoire-de-nantes/events/9031841_il-reste-des-plumes-sur-le-sol-or-spectacle",
    "lat": 47.207848,
    "lon": -1.532593
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Petits acrobates",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "11:30. Atelier créatif avec l’illustratrice Julia WautersAvec des tampons, des pochoirs, des rouleaux, de l'encre et de la gouache, créons un décor entre abstrait et figuratif pour de petits acrobates. Chaque famille repartira avec son lepo",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85431"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Conte, raconte",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "16:00. Lectures d'albums à partir de 4 ans",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85541"
+  },
+  {
+   "n": "Conte, raconte",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "16:30. Lectures d'albums à partir de 4 ans",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85542"
+  },
+  {
+   "n": "Contes et comptines du Breil",
+   "w": "Nantes · Bibliothèques de Nantes",
+   "d": "10:00. En partenariat avec la ludothèque Accoord du Breil. Lectures d'histoires à partir de 4 ans.Renseignements à la bibliothèque du Breil-Malville",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85540"
   },
   {
    "n": "Contes et comptines du Breil",
@@ -2510,6 +3050,21 @@
    "lon": -1.586815
   },
   {
+   "n": "Fabrik’ à Zic",
+   "w": "Nantes · Bibliothèque Erdre-Batignolles",
+   "d": "15:00. Atelier DIYAvec 3 fois rien et un peu d'imagination, viens créer ton petit instrument de percussion et découvre comment jouer de la musique avec.",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85433"
+  },
+  {
    "n": "Jeune public - Concert - \"Quand le chat n'est pas là...ça part en live !\"",
    "w": "Théâtre de Jeanne - 5 Rue des Salorges, Nantes",
    "d": "13 - 20 janvier 2027 Lilie Printemps et Damien Joëts chantent le quotidien de l'enfant : à l'école, dans le bain, avec doudou, dans le jardin…Tant de chansons originales sur en mettant en avant la joie et l’amusement. Concert théâtralisé de",
@@ -2524,6 +3079,20 @@
    "url": "https://openagenda.com/contributions-evenements-culturels-nantes-et-metropole-nantaise/events/25603859_jeune-public-concert-quand-le-chat-nest-pas-laca-part-en-live",
    "lat": 47.204696,
    "lon": -1.5757
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
    "n": "Le voyage de Laszlo (2/4 ans)",
@@ -2542,6 +3111,48 @@
    "lon": -1.547083
   },
   {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Labo des histoires sonores",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "17:30 - 19:00. Création d'une fiction sonore.Viens imaginer une histoire, enregistre son univers sonore et laisse la magie de la fiction opérer.",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85434"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "A toi de gratter ! (5/7 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
    "d": "16 janvier - 27 mars 2027 Un atelier pour les enfants de 5 à 7 ans Après observation des œuvres en salle, réalise une carte à gratter et fais émerger la lumière de ton œuvre. Durée : 1h",
@@ -2556,6 +3167,22 @@
    "url": "https://openagenda.com/musees-arts-nantes/events/95579445_a-toi-de-gratter-57-ans",
    "lat": 47.219278,
    "lon": -1.547083
+  },
+  {
+   "n": "Autour du doré",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "11:15 - 12:00. Conversation dansée par la Compagnie KokeshiInspirées par la douceur des compositions, les couleurs chaudes et l’imaginaire de l’album Une Sieste à l’ombre de Françoise Legendre et Julia Spiers, les deux artistes proposent un",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85435"
   },
   {
    "n": "Concert \"Ainsi soit-il (Chedid en famille)\" par Trafic d'airs",
@@ -2594,6 +3221,36 @@
    "lon": -1.544058
   },
   {
+   "n": "Conte, raconte",
+   "w": "Nantes · Médiathèque Floresca Guépin",
+   "d": "11:00. Lectures d'albums à partir de 4 ans",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85544"
+  },
+  {
+   "n": "Conte, raconte",
+   "w": "Nantes · Bibliothèque Erdre-Batignolles",
+   "d": "16:30. Lectures d'albums à partir de 4 ans",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85545"
+  },
+  {
    "n": "Grand espace",
    "w": "Théâtre de Poche Graslin - 5 Rue Lekain, 44000 Nantes",
    "d": "16 - 23 janvier 2027 La science des étoile pour les petits ! Misère de misère ! Qu'est-ce que c'est que toutes ces étoiles ? C'est pas possible il y en a trop ! Ça rend complètement dingue ce si grand espace. Ellie adore l'astronomie mais c",
@@ -2610,6 +3267,20 @@
    "url": "https://openagenda.com/programmation-theatre-de-poche-graslin/events/35399299_grand-espace",
    "lat": 47.214522,
    "lon": -1.562875
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
    "n": "Les plus belles musiques des films de Miyazaki - Grissini project",
@@ -2648,6 +3319,20 @@
    "lon": -1.542811
   },
   {
+   "n": "Racontez-nous Bellevue !",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "14:00 - 17:00. Atelier avec les Arpenteurs du quartier BellevueVenez raconter, imaginer, en mots et en images des histoires vraies ou pas sur le quartier, avec comme toile de fond le Bellevue d’hier et d’aujourd’hui.",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85620"
+  },
+  {
    "n": "Toutencharbon (8/11 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
    "d": "16 janvier - 31 mars 2027 Un atelier pour les enfants de 8 à 11 ans Après observation des œuvres en salle, expérimente fusain et craies dans l’atelier pour révéler la lumière. Durée : 1h30",
@@ -2661,6 +3346,20 @@
    "url": "https://openagenda.com/musees-arts-nantes/events/1230551_toutencharbon-811-ans-7852211",
    "lat": 47.219278,
    "lon": -1.547083
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
    "n": "Le voyage de Laszlo (2/4 ans)",
@@ -2715,6 +3414,63 @@
    "lon": -1.560066
   },
   {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "La Bibliothèque joue le jeu !",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "14:00 - 16:00. Jeux de société en partenariat avec la ludo-biblio Accoord BoissièreEn famille, venez découvrir les jeux coups de cœur des ludothécaires.",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85650"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "Aloïse Sauvage + 1ère partie",
    "w": "STEREOLUX - 4, Boulevard Léon Bureau, Nantes",
    "d": "Jeudi 21 janvier 2027, 20h30 + 1ère partie Passée des révélations des Victoires de la Musique 2020 à celles des César 2025, Aloïse Sauvage est une enfant de la scène. Artiste multidisciplinaire (chanteuse, musicienne, comédienne, danseuse, ",
@@ -2731,6 +3487,181 @@
    "url": "https://openagenda.com/stereolux/events/71041581_aloise-sauvage-1ere-partie",
    "lat": 47.205488,
    "lon": -1.563575
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Construction d'une cabane à histoires",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "17:00 - 18:30. Avec l’association La LunaPour s’y blottir, rêver, se réfugier, explorer le monde en restant bien au chaud, quoi de mieux qu’une cabane à histoires ? Ce chantier participatif a besoin de petits bras pour voir le jour, à vous ",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85359"
+  },
+  {
+   "n": "Contes à jouer",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "17:00 - 18:30. Inspiré du livre-jeu Contes à jouer (Albin Michel Jeunesse, 2018), cet atelier invite les enfants à plonger dans l'univers merveilleux des contes. Ils imaginent et créent personnages, animaux et éléments de décors. Chacun dis",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85350"
+  },
+  {
+   "n": "Enfantines",
+   "w": "Nantes · Bibliothèque Erdre-Batignolles",
+   "d": "11:00. Lectures d'albums à partir de 18 mois",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85456"
+  },
+  {
+   "n": "Jeux vidéo",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "17:00 - 18:30. Avec Nantes EsportNous vous invitons à (re)découvrir les jeux vidéo qui ont marqué notre enfance. Entre souvenirs, nostalgie et découvertes, petits et grands pourront partager un moment, s'amuser ensemble et transmettre leur ",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85357"
+  },
+  {
+   "n": "Le Blablathèque",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "19:30 - 21:00. Par la Ligue d'Improvisation de NantesCe spectacle d'improvisation théâtrale donne vie aux livres choisis par le public dans la médiathèque. À partir de titres, d'extraits ou de quatrièmes de couverture, trois comédiens créen",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85364"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Lectures pour enfants",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "17:00 - 18:00. Lectures pour enfants",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85360"
+  },
+  {
+   "n": "Les histoires à dormir debout de Julia",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "17:00 - 18:00. En parallèle de son atelier, venez écouter les histoires de Julia Spiers et surtout admirer ses illustrations uniques et douces à l’aquarelle japonaise.",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85351"
+  },
+  {
+   "n": "Les rendez-vous du jeu vidéo",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "17:00 - 18:30. En partenariat avec Nantes EsportVenez tester des jeux vidéo et défier d’autres joueurs à travers des matchs sur consoles et tablettes.Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À par",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85628"
+  },
+  {
+   "n": "Libre(s)",
+   "w": "Nantes · Médiathèque Floresca Guépin",
+   "d": "19:00. Spectacle jeunesse par la Compagnie Art ZygoteBienvenue a 7 ans quand elle voit les frères Zzli, trois ours, s’inviter dans SON jardin, occuper SA balançoire et chanter SA chanson ! D’abord surprise, elle finit par les inviter à mang",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85363"
   },
   {
    "n": "Match D1 Futsal - Nantes Métropole Futsal - Artistes Futsal",
@@ -2751,6 +3682,63 @@
    "lon": -1.542811
   },
   {
+   "n": "Pyjama party",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "19:30 - 20:30. Lecture musicaleOuvrez grand vos oreilles et laissez-vous porter sur fond musical par des histoires tendres, poétiques et parfois étranges avant de filer au lit. Nous vous attendons vêtus de vos plus beaux pyjamas.",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85365"
+  },
+  {
+   "n": "Rallye d'écriture",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "18:00 - 19:00. Testez votre plume à l’occasion de plusieurs micro-ateliers d’écriture ludiques et coopératifs.",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85362"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-25",
+   "end": "2027-01-25",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "Juliette Magnevasoa",
    "w": "Salle Paul-Fort - 9 rue Basse Porte, Nantes",
    "d": "Mardi 26 janvier 2027, 20h30 Adoptée enfant et liée à plusieurs horizons, Juliette Magnevasoa construit son identité à travers la musique, qui relie ses origines et nourrit son rapport au monde. Artiste habitée, Juliette transforme l’intime",
@@ -2769,6 +3757,20 @@
    "lon": -1.558229
   },
   {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "Jeune public - \"Poucette\" d'après le conte d'Andersen",
    "w": "Théâtre de Jeanne - 5 Rue des Salorges, Nantes",
    "d": "27 janvier - 7 février 2027 Adapté du conte d’Andersen, « Poucette » met en jeu dans un écrin de draps de soie, avec humour et poésie entre gigantisme et miniature, les aventures d'une petite fille, mais alors, toute petite ! Conte théâtral",
@@ -2783,6 +3785,20 @@
    "url": "https://openagenda.com/contributions-evenements-culturels-nantes-et-metropole-nantaise/events/55630838_jeune-public-poucette-dapres-le-conte-dandersen",
    "lat": 47.204696,
    "lon": -1.5757
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
    "n": "Spectacle enfant : Les mots magiques",
@@ -2800,6 +3816,165 @@
    "url": "https://openagenda.com/nantes-sud/events/12781794_les-mots-magiques-9869263",
    "lat": 47.194265,
    "lon": -1.528266
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Enfantines",
+   "w": "Nantes · Médiathèque Floresca Guépin",
+   "d": "11:00. Lectures d'albums à partir de 18 mois",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85457"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Moustique et bout d’ficelle",
+   "w": "Nantes · Bibliothèque Erdre-Batignolles",
+   "d": "16:30. Par la compagnie L’Équinoxe/Wagon LuneUne limace qui passe, un hérisson dans les buissons, et toujours ce moustique qui vient embêter Armand Chapo. Décidément, jamais fatigué ce moustique ! Un spectacle musical poétique, joyeux, inte",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85436"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-02-01",
+   "end": "2027-02-01",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-02-02",
+   "end": "2027-02-02",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Enfantines",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "10:30. Lectures d'albums à partir de 18 mois",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85458"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Les rendez-vous du jeu vidéo",
+   "w": "Nantes · Médiathèque Floresca Guépin",
+   "d": "16:00. Odd BallersDans ce jeu de la balle au prisonnier déjanté, il faudra avoir l’œil et les réflexes pour remporter la victoire.",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85670"
   },
   {
    "n": "HK - Le jour où j'ai rencontré Brel",
@@ -2820,6 +3995,20 @@
    "lon": -1.558229
   },
   {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "Maman ET femme : comment ne pas s’oublier dans la maternité ?",
    "w": "Maison de quartier Bottière - 147 route de Sainte-Luce, Nantes",
    "d": "Jeudi 4 février 2027, 14h00 Pause Partum : Atelier futures et jeunes mamans - Association Trust Atelier animé par Fatia Lazaar, Conseillère en image​ L’arrivée d’un bébé chamboule beaucoup de choses, et notamment notre rapport à notre corps",
@@ -2834,6 +4023,20 @@
    "url": "https://www.asso-trust.fr/ateliers-pause-partum-bottiere",
    "lat": 47.236023,
    "lon": -1.518628
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-02-05",
+   "end": "2027-02-05",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
    "n": "Boubam et le tam-tam",
@@ -2851,6 +4054,20 @@
    "url": "https://openagenda.com/nantesmetropole/events/2577638_boubam-et-le-tam-tam-2186401",
    "lat": 47.204114,
    "lon": -1.567638
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
    "n": "Moguiz : Coucou !",
@@ -2871,6 +4088,93 @@
    "lon": -1.536403
   },
   {
+   "n": "Une Histoire d’amour",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "11:00. Spectacle de théâtre chorégraphique par Liane Masson de la compagnie La TangenteInspiré par l’album jeunesse de Gilles Bachelet où deux gants en caoutchouc vivent un coup de foudre sur le bord de l’évier, voici le livre qui se déploi",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85437"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-02-08",
+   "end": "2027-02-08",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-02-09",
+   "end": "2027-02-09",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Conte, raconte",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "16:00. Lectures d'albums à partir de 4 ans",
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85552"
+  },
+  {
+   "n": "Contes et comptines du Breil",
+   "w": "Nantes · Bibliothèques de Nantes",
+   "d": "10:00. En partenariat avec la ludothèque Accoord du Breil. Lectures d'histoires à partir de 4 ans.Renseignements à la bibliothèque du Breil-Malville",
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85551"
+  },
+  {
    "n": "Contes et comptines du Breil",
    "w": "Ludothèque Accord du Breil - 54 rue du Breil Nantes",
    "d": "Mercredi 10 février 2027, 10h00 En partenariat avec la ludothèque Accoord du Breil. Lectures d'histoires à partir de 4 ans. Renseignements à la bibliothèque du Breil-Malville En partenariat avec la ludothèque Accoord du Breil. Lectures d'hi",
@@ -2886,6 +4190,22 @@
    "url": "https://openagenda.com/bibliotheque-municipale-de-nantes/events/17947572_contes-et-comptines-du-breil-5796830",
    "lat": 47.229935,
    "lon": -1.586815
+  },
+  {
+   "n": "Enfantines du monde",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "10:45. Lectures d'albums à partir de 18 mois dans plusieurs langues.",
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85461"
   },
   {
    "n": "Gauvain Sers",
@@ -2920,6 +4240,34 @@
    "url": "https://openagenda.com/contributions-evenements-culturels-nantes-et-metropole-nantaise/events/77081258_jeune-public-concertconte-musical-un-animal-des-amis-mots",
    "lat": 47.204696,
    "lon": -1.5757
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Les rendez-vous du jeu vidéo",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "14:00 - 17:30. En partenariat avec Nantes EsportVenez tester des jeux vidéo et défier d’autres joueurs à travers des matchs sur consoles et tablettes.Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À par",
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85629"
   },
   {
    "n": "SILVIA In/Out - Marie Heck Mosser | SARAHKONNOR",
@@ -2989,6 +4337,20 @@
    "lon": -1.542835
   },
   {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "Juliette Barry - Biiip sa mère",
    "w": "La Compagnie du Café-Théâtre - 6 rue des Carmélites, 44000 Nantes",
    "d": "12 et 13 février 2027 Juliette Barry écrit, joue et met en scène son premier seul en scène : la vie de famille, ce qu’on attend d’une mère et ses propres contradictions. Juliette Barry écrit, joue et met en scène son premier seul en scène. ",
@@ -3007,6 +4369,34 @@
    "lon": -1.551474
   },
   {
+   "n": "La Bibliothèque joue le jeu !",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "16:00 - 18:00. Venez tester en famille notre sélection de jeux de société pour tous les âges.",
+   "start": "2027-02-12",
+   "end": "2027-02-12",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85651"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-02-12",
+   "end": "2027-02-12",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
    "n": "Bot Fest Nantes",
    "w": "Polytech Nantes - 5 Rue Christian Pauc, Nantes",
    "d": "Samedi 13 février 2027, 09h00 Festival de robotique avec des compétitions officielles mais aussi des ateliers interactifs pour le jeune public. • DEVOXX4Kids Ateliers Robotiques pour 8-12 ans : Découverte de la programmation de robots à l'a",
@@ -3021,6 +4411,138 @@
    "url": "http://botfestnantes.fr",
    "lat": 47.283579,
    "lon": -1.515997
+  },
+  {
+   "n": "Conte, raconte",
+   "w": "Nantes · Médiathèque Floresca Guépin",
+   "d": "11:00. Lectures d'albums à partir de 4 ans",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85553"
+  },
+  {
+   "n": "Découverte instrumentale",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "11:00 - 11:45. En partenariat avec le Conservatoire de NantesParticipez à un atelier animé par Armelle Alexandre, musicienne intervenante au Conservatoire, découvrez les instruments proposés au prêt, testez-les sur place et repartez avec !P",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "ages": [
+    "3-6",
+    "6-12"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85438"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Une Histoire de soleil",
+   "w": "Nantes · Bibliothèque Erdre-Batignolles",
+   "d": "10:30. Par la Compagnie Léopoldine PapierLe soleil apparaît et disparaît dans ce spectacle où tout est en papier ! Entre des nuages grognons et une girafe curieuse, le soleil joue à cache-cache et rigole en secret. Mais un moustique, bavard",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/82344"
+  },
+  {
+   "n": "Une Histoire de soleil",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "16:00. Par la Compagnie Léopoldine PapierLe soleil apparaît et disparaît dans ce spectacle où tout est en papier ! Entre des nuages grognons et une girafe curieuse, le soleil joue à cache-cache et rigole en secret. Mais un moustique, bavard",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/82346"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Le MiMu",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
+   "start": "2027-02-15",
+   "end": "2027-02-15",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "La Bibliothèque joue le jeu !",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "14:00 - 16:00. Jeux de société en partenariat avec la ludo-biblio Accoord BoissièreEn famille, venez découvrir les jeux coups de cœur des ludothécaires.",
+   "start": "2027-02-17",
+   "end": "2027-02-17",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85652"
+  },
+  {
+   "n": "Le Labo créatif",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "16:00. Un terrain de jeu pour l’imaginationDe séance en séance, construisons une cabane d'histoires et de sons. Une aventure collective pour explorateurs en herbe !",
+   "start": "2027-02-17",
+   "end": "2027-02-17",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=le-labo-creatif-l-bresner"
   },
   {
    "n": "Viens danser ! | Atelier découverte",
@@ -3121,6 +4643,20 @@
    "lon": -1.518628
   },
   {
+   "n": "Labo des histoires sonores",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "17:30 - 19:00. Création d'une fiction sonore.Viens imaginer une histoire, enregistre son univers sonore et laisse la magie de la fiction opérer.",
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85440"
+  },
+  {
    "n": "Au pied du dolmen",
    "w": "Théâtre de Poche Graslin - 5 Rue Lekain, 44000 Nantes",
    "d": "20 - 27 février 2027 Les contes et légendes bretonnes Contes &amp; histoire Un drôle de vent souffle… Celui des histoires. Tendez l'oreille et écoutez. Est-ce le chant des korrigans, ces drôles de lutins qui peuplent les terres bretonnes ? ",
@@ -3137,6 +4673,68 @@
    "url": "https://openagenda.com/programmation-theatre-de-poche-graslin/events/98513544_au-pied-du-dolmen-6451295",
    "lat": 47.214522,
    "lon": -1.562875
+  },
+  {
+   "n": "Biabétom",
+   "w": "Nantes · Médiathèque Floresca Guépin",
+   "d": "16:00. Conte musical par Simon NwambebenÀ travers des histoires pleines d’humour, d’aventures et de personnages attachants, Simon fait découvrir aux enfants et aux adultes la richesse des traditions orales du Cameroun. La musique accompagne",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85442"
+  },
+  {
+   "n": "Enfantines",
+   "w": "Nantes · Médiathèque Floresca Guépin",
+   "d": "11:00. Lectures d'albums à partir de 18 mois",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85463"
+  },
+  {
+   "n": "Enfantines du monde",
+   "w": "Nantes · Bibliothèque Erdre-Batignolles",
+   "d": "11:00. Lectures d'albums à partir de 18 mois dans plusieurs langues.",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85462"
+  },
+  {
+   "n": "Jean de la Lune",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "16:00. Conte musical par Mermontine inspiré de l’album de Tomi UngererJean vit seul sur la lune. Lorsqu’il quitte son astre blanc pour découvrir la Terre, il ne s’attend pas à ce que l’accueil des humains soit froid et distant. Un spectacle",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85441"
   },
   {
    "n": "Jeune public - \"Le petit prince\" de Saint-Exupéry",
@@ -3205,6 +4803,19 @@
    "lon": -1.547083
   },
   {
+   "n": "Bobines pour bambins",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "16:30. Projections de films faisant partie du fonds DVD de la médiathèque. De 3 à 5 ans",
+   "start": "2027-02-23",
+   "end": "2027-02-23",
+   "ages": [
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85382"
+  },
+  {
    "n": "Papa s’incruste",
    "w": "Théâtre Beaulieu - 9 Bis Boulevard François Blancho, Nantes",
    "d": "23 et 24 février 2027 Comédie Comédie Isabelle et Martin voulaient passer un week-end en amoureux… C’est raté ! Isabelle et Martin s’apprêtent à célébrer leur 12ᵉ anniversaire de rencontre dans une ambiance parfaite : dîner romantique et le",
@@ -3241,6 +4852,35 @@
    "lon": -1.551474
   },
   {
+   "n": "Un pied sur scène",
+   "w": "Nantes · Bibliothèque Erdre-Batignolles",
+   "d": "15:00. En partenariat avec la compagnie PaQ’la LuneÀ partir d’un album et à travers différents jeux, un atelier pour découvrir le théâtre en s’amusant.",
+   "start": "2027-02-23",
+   "end": "2027-02-23",
+   "ages": [
+    "3-6",
+    "6-12"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=les-mercredis-culturels-pour-les-4-6-ans"
+  },
+  {
+   "n": "Conte, raconte",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "16:30. Lectures d'albums à partir de 4 ans",
+   "start": "2027-02-24",
+   "end": "2027-02-24",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85557"
+  },
+  {
    "n": "Le voyage de Laszlo (2/4 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
    "d": "24 février - 5 mars 2027 Visite guidée en famille Le musée propose aux enfants de 2 à 4 ans, accompagnés de leur assistante maternelle ou de leur famille, une première découverte des espaces et des collections, tout en douceur. Depuis son g",
@@ -3255,6 +4895,34 @@
    "url": "https://openagenda.com/musees-arts-nantes/events/22808115_le-voyage-de-laszlo-9805217",
    "lat": 47.219278,
    "lon": -1.547083
+  },
+  {
+   "n": "Les rendez-vous du jeu vidéo",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "14:00 - 17:30. En partenariat avec Nantes EsportVenez tester des jeux vidéo et défier d’autres joueurs à travers des matchs sur consoles et tablettes.Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À par",
+   "start": "2027-02-24",
+   "end": "2027-02-24",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85631"
+  },
+  {
+   "n": "Les rendez-vous du jeu vidéo",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "16:00 - 18:00. Découverte de jeux vidéo sur grand écran. À partir de 9 ans",
+   "start": "2027-02-24",
+   "end": "2027-02-24",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85632"
   },
   {
    "n": "Où sont passés les animaux ? (+ 4 ans)",
@@ -3273,6 +4941,21 @@
    "url": "https://openagenda.com/musees-arts-nantes/events/30325350_ou-sont-passes-les-animaux-4-ans",
    "lat": 47.219278,
    "lon": -1.547083
+  },
+  {
+   "n": "Conte, raconte",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "16:30. Lectures d'albums à partir de 4 ans",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85559"
   },
   {
    "n": "Roberdam : Les émotions de la planète",
@@ -3360,6 +5043,118 @@
    "lon": -1.5757
   },
   {
+   "n": "Un pied sur scène",
+   "w": "Nantes · Bibliothèque Erdre-Batignolles",
+   "d": "14:30. En partenariat avec la compagnie PaQ’la LuneÀ partir d’un album et à travers différents jeux, un atelier pour découvrir le théâtre en s’amusant.",
+   "start": "2027-03-02",
+   "end": "2027-03-02",
+   "ages": [
+    "6-12"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85446"
+  },
+  {
+   "n": "Vous reprendrez bien un peu de clichés ?",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "start": "2027-03-02",
+   "end": "2027-03-02",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85408"
+  },
+  {
+   "n": "Atelier",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "16:30 - 18:30. Animé par l’association DisQutonsUn temps pour échanger, réfléchir et déconstruire les stéréotypes de genre.",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85409"
+  },
+  {
+   "n": "Babilire - Lectures des albums",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "10:45. Lire c’est bon pour les bébés ! Tel est le slogan du festival Babilire qui met à l’honneur les albums pour les enfants de moins de 3 ans. Quatre albums sont sélectionnés pour cette édition, sur le thèmes des animaux : Là ! de Françoi",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85415"
+  },
+  {
+   "n": "Babilire - Lectures des albums",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "10:30. Lire c’est bon pour les bébés ! Tel est le slogan du festival Babilire qui met à l’honneur les albums pour les enfants de moins de 3 ans. Quatre albums sont sélectionnés pour cette édition, sur le thèmes des animaux : Là ! de Françoi",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85414"
+  },
+  {
+   "n": "Babilire - Lectures des albums",
+   "w": "Nantes · Bibliothèque Erdre-Batignolles",
+   "d": "11:00. Lire c’est bon pour les bébés ! Tel est le slogan du festival Babilire qui met à l’honneur les albums pour les enfants de moins de 3 ans. Quatre albums sont sélectionnés pour cette édition, sur le thèmes des animaux : Là ! de Françoi",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85416"
+  },
+  {
+   "n": "La Bibliothèque joue le jeu !",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "14:00 - 16:00. Jeux de société en partenariat avec la ludo-biblio Accoord Bout des PavésEn famille, venez découvrir les jeux coups de cœur des ludothécaires.",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85656"
+  },
+  {
+   "n": "La Bibliothèque joue le jeu !",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "15:30 - 17:30. Découvrez en famille notre sélection de jeux.",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85657"
+  },
+  {
    "n": "Rayogrammes (+ 6 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
    "d": "3 - 6 mars 2027 Atelier en famille en écho au Bicentenaire de la photographie En écho au Bicentenaire de la Photographie, découvrez en famille la technique du rayogramme découverte par hasard par l’artiste Man Ray. Atelier en continu de 14h",
@@ -3376,6 +5171,103 @@
    "url": "https://openagenda.com/musees-arts-nantes/events/48843876_rayogrammes-6-ans",
    "lat": 47.219278,
    "lon": -1.547083
+  },
+  {
+   "n": "Vous reprendrez bien un peu de clichés ?",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85408"
+  },
+  {
+   "n": "Vous reprendrez bien un peu de clichés ?",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "start": "2027-03-04",
+   "end": "2027-03-04",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85408"
+  },
+  {
+   "n": "Vous reprendrez bien un peu de clichés ?",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85408"
+  },
+  {
+   "n": "Babilire - Lectures des albums",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "10:30. En partenariat avec le Muséum de NantesLire c’est bon pour les bébés ! Tel est le slogan du festival Babilire qui met à l’honneur les albums pour les enfants de moins de 3 ans. Quatre albums sont sélectionnés pour cette édition, sur ",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85417"
+  },
+  {
+   "n": "Bobines pour bambins",
+   "w": "Nantes · Bibliothèque Erdre-Batignolles",
+   "d": "16:30. Projections de films faisant partie du fonds DVD de la médiathèque. De 3 à 5 ans",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "ages": [
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=bobines-pour-bambins-erdre-batignolles"
+  },
+  {
+   "n": "Ciné-surprise",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "15:00. Votez parmi une sélection de films pour celui que vous souhaitez découvrir, puis assistez à sa projection. À partir de 6 ans",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85386"
+  },
+  {
+   "n": "Les rendez-vous du jeu vidéo",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "16:00 - 17:30. Âme sauvage : la nature dans les jeux vidéoJoue sur grand écran à des jeux vidéo indépendants mettant en scène la nature de différentes façons. L’occasion de se questionner sur les messages véhiculés par les jeux vidéo et la ",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85634"
   },
   {
    "n": "Match D1 Futsal - Nantes Métropole Futsal - Nice Futsal Club",
@@ -3396,6 +5288,48 @@
    "lon": -1.542811
   },
   {
+   "n": "Vous reprendrez bien un peu de clichés ?",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85408"
+  },
+  {
+   "n": "Vous reprendrez bien un peu de clichés ?",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85408"
+  },
+  {
+   "n": "Vous reprendrez bien un peu de clichés ?",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "start": "2027-03-08",
+   "end": "2027-03-08",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85408"
+  },
+  {
    "n": "Nocturne (Parade)",
    "w": "Mixt, salle Nova - 49 rue du Coudray, Nantes",
    "d": "9 - 13 mars 2027 Nocturne Cirque Théâtre spectacle vivant Mixt Nantes Phia Ménard orchestre une fascinante cavalcade aérienne de marionnettes translucides au coeur de paysages gonflables. Vie et mort s’entrelacent dans cette quatrième “Pièc",
@@ -3412,6 +5346,226 @@
    "url": "https://openagenda.com/mixt/events/15307228_nocturne-parade-6377608",
    "lat": 47.231354,
    "lon": -1.542835
+  },
+  {
+   "n": "Vous reprendrez bien un peu de clichés ?",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "start": "2027-03-09",
+   "end": "2027-03-09",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85408"
+  },
+  {
+   "n": "Babilire - Lectures des albums",
+   "w": "Nantes · Médiathèque Floresca Guépin",
+   "d": "10:30 - 11:30. Lire c’est bon pour les bébés ! Tel est le slogan du festival Babilire qui met à l’honneur les albums pour les enfants de moins de 3 ans. Quatre albums sont sélectionnés pour cette édition, sur le thèmes des animaux : Là ! de",
+   "start": "2027-03-10",
+   "end": "2027-03-10",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85410"
+  },
+  {
+   "n": "Chouette !",
+   "w": "Nantes · Bibliothèque Erdre-Batignolles",
+   "d": "10:30 - 11:30. Spectacle bilingue LSF / français oral par la compagnie Paroles de LutinsÉlodie Grenson et Lydwine Le Baut vous emmènent pour un voyage au pays des animaux autour des quatre albums jeunesse sélectionnés, quatre histoires à dé",
+   "start": "2027-03-10",
+   "end": "2027-03-10",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85418"
+  },
+  {
+   "n": "Conte, raconte",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "16:00. Lectures d'albums à partir de 4 ans",
+   "start": "2027-03-10",
+   "end": "2027-03-10",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85565"
+  },
+  {
+   "n": "Les rendez-vous du jeu vidéo",
+   "w": "Nantes · Médiathèque Floresca Guépin",
+   "d": "16:00. Nintendo World ChampionshipAgilité et précision seront vos meilleures alliées pour signer les meilleurs temps dans des niveaux mythiques des jeux Nintendo NES.",
+   "start": "2027-03-10",
+   "end": "2027-03-10",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85681"
+  },
+  {
+   "n": "Vous reprendrez bien un peu de clichés ?",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "start": "2027-03-10",
+   "end": "2027-03-10",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85408"
+  },
+  {
+   "n": "Vous reprendrez bien un peu de clichés ?",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "start": "2027-03-11",
+   "end": "2027-03-11",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85408"
+  },
+  {
+   "n": "La Bibliothèque joue le jeu !",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "16:00 - 18:00. Venez tester en famille notre sélection de jeux de société pour tous les âges.",
+   "start": "2027-03-12",
+   "end": "2027-03-12",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85667"
+  },
+  {
+   "n": "Vous reprendrez bien un peu de clichés ?",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "start": "2027-03-12",
+   "end": "2027-03-12",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85408"
+  },
+  {
+   "n": "Conte, raconte",
+   "w": "Nantes · Médiathèque Floresca Guépin",
+   "d": "11:00. Lectures d'albums à partir de 4 ans",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85568"
+  },
+  {
+   "n": "Vous reprendrez bien un peu de clichés ?",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85408"
+  },
+  {
+   "n": "Chouette !",
+   "w": "Nantes · Médiathèque Floresca Guépin",
+   "d": "10:30 - 11:15. Spectacle bilingue LSF / français oral par la compagnie Paroles de LutinsÉlodie Grenson et Lydwine Le Baut vous emmènent pour un voyage au pays des animaux autour des quatre albums jeunesse sélectionnés, quatre histoires à dé",
+   "start": "2027-03-17",
+   "end": "2027-03-17",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85419"
+  },
+  {
+   "n": "Chouette !",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "16:30. Spectacle bilingue LSF / français oral par la compagnie Paroles de LutinsÉlodie Grenson et Lydwine Le Baut vous emmènent pour un voyage au pays des animaux autour des quatre albums jeunesse sélectionnés, quatre histoires à découvrir,",
+   "start": "2027-03-17",
+   "end": "2027-03-17",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85420"
+  },
+  {
+   "n": "Conte, raconte",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "16:30. Lectures d'albums à partir de 4 ans",
+   "start": "2027-03-17",
+   "end": "2027-03-17",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85570"
+  },
+  {
+   "n": "La Bibliothèque joue le jeu !",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "14:00 - 16:00. Jeux de société en partenariat avec la ludo-biblio Accoord BoissièreEn famille, venez découvrir les jeux coups de cœur des ludothécaires.",
+   "start": "2027-03-17",
+   "end": "2027-03-17",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85668"
   },
   {
    "n": "La Distance",
@@ -3450,6 +5604,94 @@
    "lon": -1.572656
   },
   {
+   "n": "À la rencontre du Conservatoire de Bellevue : Atelier participatif percussion",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "17:30. Installée au cœur du quartier, l’antenne bellevusienne du Conservatoire de Nantes sort de ses murs pour faire résonner ses multiples talents. L’occasion de (re)découvrir son offre d’activité et, pourquoi pas, de vous inscrire à l’une",
+   "start": "2027-03-17",
+   "end": "2027-03-17",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85635"
+  },
+  {
+   "n": "Labo des histoires sonores",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "17:30 - 19:00. Création d'une fiction sonore.Viens imaginer une histoire, enregistre son univers sonore et laisse la magie de la fiction opérer.",
+   "start": "2027-03-19",
+   "end": "2027-03-19",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85443"
+  },
+  {
+   "n": "Babilire - Lectures des albums",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "10:45. Lire c’est bon pour les bébés ! Tel est le slogan du festival Babilire qui met à l’honneur les albums pour les enfants de moins de 3 ans. Quatre albums sont sélectionnés pour cette édition, sur le thèmes des animaux : Là ! de Françoi",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85422"
+  },
+  {
+   "n": "Babilire - Lectures des albums",
+   "w": "Nantes · Bibliothèque Erdre-Batignolles",
+   "d": "11:00. Lire c’est bon pour les bébés ! Tel est le slogan du festival Babilire qui met à l’honneur les albums pour les enfants de moins de 3 ans. Quatre albums sont sélectionnés pour cette édition, sur le thèmes des animaux : Là ! de Françoi",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85423"
+  },
+  {
+   "n": "Chantons en famille !",
+   "w": "Nantes · Médiathèque Floresca Guépin",
+   "d": "11:30. En partenariat avec le Conservatoire de NantesPréparez-vous à écouter, reconnaître puis chanter, accompagnés par les élèves trombonistes du Conservatoire, qui viennent faire passer un blind-test au public des tout-petits, accompagnés",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85448"
+  },
+  {
+   "n": "Chouette !",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "16:00. Spectacle bilingue LSF / français oral par la compagnie Paroles de LutinsÉlodie Grenson et Lydwine Le Baut vous emmènent pour un voyage au pays des animaux autour des quatre albums jeunesse sélectionnés, quatre histoires à découvrir,",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85424"
+  },
+  {
    "n": "Découverte instrumentale",
    "w": "Conservatoire de Nantes - 4 Rue Gaëtan Rondeau, Nantes",
    "d": "Samedi 20 mars 2027, 13h30 7-9 ans | Pour découvrir des instruments enseignés au Conservatoire. Les entendre, les toucher, les essayer et discuter avec les enseignants et les élèves qui les pratiquent. 7-9 ans | Pour découvrir des instrumen",
@@ -3481,6 +5723,22 @@
    "url": "https://openagenda.com/nantesmetropole/events/53506162_guillaume-fosko-daron-fragile",
    "lat": 47.206063,
    "lon": -1.542666
+  },
+  {
+   "n": "Raconte-moi une histoire en musique",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "11:15 - 11:45. Lecture musicale en partenariat avec le Conservatoire de NantesLes élèves de la classe de harpe du Conservatoire vous proposent un voyage musical à travers les 4 albums sélectionnés de Babilire.",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85421"
   },
   {
    "n": "Viens, douce mort",
@@ -3537,6 +5795,76 @@
    "lon": -1.551474
   },
   {
+   "n": "Babilire - Lectures des albums",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "10:30. En partenariat avec le Muséum de NantesLire c’est bon pour les bébés ! Tel est le slogan du festival Babilire qui met à l’honneur les albums pour les enfants de moins de 3 ans. Quatre albums sont sélectionnés pour cette édition, sur ",
+   "start": "2027-03-24",
+   "end": "2027-03-24",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85425"
+  },
+  {
+   "n": "Le Labo créatif",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "16:00. Un terrain de jeu pour l’imaginationDe séance en séance, construisons une cabane d'histoires et de sons. Une aventure collective pour explorateurs en herbe !",
+   "start": "2027-03-24",
+   "end": "2027-03-24",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=le-labo-creatif-l-bresner"
+  },
+  {
+   "n": "Le printemps des poètes",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "16:00 - 19:00. Atelier créatifVenez rencontrer Axel Sourisseau autour de sa démarche créative. Une exploration littéraire et graphique, à l'aide d'anciennes cartes géographiques et d'inscriptions mystérieuses. Chants et légendes imprègnent ",
+   "start": "2027-03-24",
+   "end": "2027-03-24",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85449"
+  },
+  {
+   "n": "Les rendez-vous du jeu vidéo",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "14:00 - 17:30. En partenariat avec Nantes EsportVenez tester des jeux vidéo et défier d’autres joueurs à travers des matchs sur consoles et tablettes.Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À par",
+   "start": "2027-03-24",
+   "end": "2027-03-24",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85636"
+  },
+  {
+   "n": "Babilire - Lectures des albums",
+   "w": "Nantes · Médiathèque Floresca Guépin",
+   "d": "11:00. Lire c’est bon pour les bébés ! Tel est le slogan du festival Babilire qui met à l’honneur les albums pour les enfants de moins de 3 ans. Quatre albums sont sélectionnés pour cette édition, sur le thèmes des animaux : Là ! de Françoi",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85426"
+  },
+  {
    "n": "Match D1 Futsal - Nantes Métropole Futsal - Montpellier Futsal",
    "w": "Complexe Sportif Mangin Beaulieu - Rue des Boires, Nantes",
    "d": "Samedi 27 mars 2027, 20h00 Rencontre de D1 Futsal opposant le Nantes Métropole Futsal à son adversaire du soir. Venez découvrir le spectacle du futsal de haut niveau à Mangin Beaulieu et encourager l'équipe nantaise ! Venez vivre l'intensit",
@@ -3553,6 +5881,34 @@
    "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/59141450_match-d1-futsal-nantes-metropole-futsal-montpellier-futsal",
    "lat": 47.204869,
    "lon": -1.542811
+  },
+  {
+   "n": "Imperceptible – Conversation partagée",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "16:00. Théâtre et chimieEn partenariat avec le TU Nantes, dans le cadre du festival IDÉAL, arts vivants, sciences et essais.À travers des expériences directes et des récits historiques, Yann Pellegrin et Jean Le Peltier explorent le décalag",
+   "start": "2027-03-31",
+   "end": "2027-03-31",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85576"
+  },
+  {
+   "n": "Lumière(s)",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "17:15. Animé par Les Petits DébrouillardsPour prolonger la Conversation partagée - Imperceptible, nous vous proposons un atelier explorant nos perceptions à travers les secrets de la lumière. Venez décomposer, jouer de ses reflets et créer ",
+   "start": "2027-03-31",
+   "end": "2027-03-31",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "payant",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85450"
   },
   {
    "n": "Comédie - \"La maîtresse de mon fils\"",
@@ -3589,6 +5945,50 @@
    "lon": -1.551474
   },
   {
+   "n": "Chouette !",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "11:30. Spectacle bilingue LSF / français oral par la compagnie Paroles de LutinsÉlodie Grenson et Lydwine Le Baut vous emmènent pour un voyage au pays des animaux autour des quatre albums jeunesse sélectionnés, quatre histoires à découvrir,",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85427"
+  },
+  {
+   "n": "Imperceptible – Conversation partagée",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "16:00. Théâtre et chimieEn partenariat avec le TU Nantes, dans le cadre du festival IDÉAL, arts vivants, sciences et essais.À travers des expériences directes et des récits historiques, Yann Pellegrin et Jean Le Peltier explorent le décalag",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85580"
+  },
+  {
+   "n": "Lumière(s)",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "17:15. Animé par Les Petits DébrouillardsPour prolonger la Conversation partagée - Imperceptible, nous vous proposons un atelier explorant nos perceptions à travers les secrets de la lumière. Venez décomposer, jouer de ses reflets et créer ",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "payant",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85451"
+  },
+  {
    "n": "En mode paysage (5/7 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
    "d": "4 avril - 23 juin 2027 Un atelier pour les enfants de 5 à 7 ans Il n’existe pas un mais des paysages ! Pars à la découverte des collections, puis réalise ensuite ton paysage avec la technique du monotype. Durée : 1h Ouverture des réservatio",
@@ -3619,6 +6019,22 @@
    "url": "https://openagenda.com/musees-arts-nantes/events/68891207_du-matin-au-soir",
    "lat": 47.219278,
    "lon": -1.547083
+  },
+  {
+   "n": "Babilire prend l’air",
+   "w": "Nantes · Bibliothèques de Nantes",
+   "d": "11:15 - 12:00. En partenariat avec le Muséum de NantesLes médiateurs du Muséum donnent rendez-vous aux enfants pour une valorisation du ou des livres élus Babilire 2027. L'occasion aussi de regarder la nature toute proche.",
+   "start": "2027-04-08",
+   "end": "2027-04-08",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85428"
   },
   {
    "n": "Virginie Capizzi & Thomas Cassis - Même pas mal",
