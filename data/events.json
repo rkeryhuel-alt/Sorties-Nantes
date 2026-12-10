@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T06:32:22+00:00",
+ "generated_at": "2026-12-10T06:40:06+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -81,22 +81,6 @@
    "url": "https://openagenda.com/contributions-evenements-culturels-nantes-et-metropole-nantaise/events/81950414_zap-lextraterrestre-a-la-recherche-du-bonheur-8365535",
    "lat": 47.204696,
    "lon": -1.5757
-  },
-  {
-   "n": "Club sciences ?=+",
-   "w": "Pôle Sciences Environnement Sequoïa - 1 Rue Auguste Lepère, Nantes",
-   "d": "16 septembre - 9 décembre, certains mercredis Un club hebdomadaire pour découvrir les sciences en manipulant et en expérimentant. Le premier trimestre du club ?=+ pour les 6-12 ans se tiendra du 16 septembre au 09 décembre 2026. L’associati",
-   "start": "2026-09-16",
-   "end": "2026-09-16",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/dervallieres-zola/events/23214631_club-sciences",
-   "lat": 47.226986,
-   "lon": -1.597863
   },
   {
    "n": "Jeune public - \"Tambouille & Cocotte\"",
@@ -764,74 +748,6 @@
    "lon": -1.551513
   },
   {
-   "n": "Cabaret d'improvisation caritatif",
-   "w": "Cold Crash - Brasserie nautile - 4 rue du Seil, Rezé",
-   "d": "Mercredi 9 décembre, 20h00 Spectacle d'impro caritatif au profit de la cause animale Rendez-vous le 9 décembre au Cold Crash à Rezé pour un spectacle c(h)aritatif d'humour afin de payer les soins vétérinaires de nos moustachus ! L'associati",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/85206927_cabaret-dimprovisation-caritatif",
-   "lat": 47.194765,
-   "lon": -1.556962
-  },
-  {
-   "n": "Ciné-concert L’Horloge Magique",
-   "w": "Le Lieu Unique Nantes - Quai Ferdinand Favre, Nantes",
-   "d": "Mercredi 9 décembre, 16h30 Garden of remembrance et Jaadugar, la légende de Fatima Ladislas Starewitch – France – 1928 – 45 min. – dès 6 ans Devant une horloge magique, une petite fille s’endort et s’aventure au cœur d’une forêt enchantée. ",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "gratuit",
-   "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/89382271_cine-concert-lhorloge-magique",
-   "lat": 47.215266,
-   "lon": -1.545666
-  },
-  {
-   "n": "Contes de Noël – Librairie Coiffard",
-   "w": "Librairie Coiffard - 7 Rue de la Fosse, Nantes",
-   "d": "Mercredi 9 décembre, 15h15 Profitez d’un moment d’enchantement avec vos enfants à travers des lectures de contes de Noël créatives et dynamiques ! Les librairies du centre-ville de Nantes, avec l'association des commerçants et artisans nant",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantesmetropole/events/3088564_contes-de-noel-librairie-coiffard",
-   "lat": 47.213787,
-   "lon": -1.558725
-  },
-  {
-   "n": "Contes de Noël – Librairie Durance",
-   "w": "Librairie Durance - 4 Allée d'Orléans, Nantes",
-   "d": "Mercredi 9 décembre, 16h45 Profitez d’un moment d’enchantement avec vos enfants à travers des lectures de contes de Noël créatives et dynamiques ! Les librairies du centre-ville de Nantes, avec l'association des commerçants et artisans nant",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantesmetropole/events/72423142_contes-de-noel-librairie-durance",
-   "lat": 47.21536,
-   "lon": -1.556602
-  },
-  {
    "n": "Festival ExtrAnimation 2026",
    "w": "Nantes et communes de la métropole - ., Nantes",
    "d": "9 - 13 décembre Rendez-vous incontournable pour toutes celles et ceux qui aiment et font l’animation, ExtrAnimation, le festival animé, revient du 9 au 13 décembre 2026 ! Rendez-vous pour une nouvelle édition pleine de découvertes, de plais",
@@ -848,62 +764,6 @@
    "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/70349319_festival-extranimation",
    "lat": 47.218637,
    "lon": -1.554136
-  },
-  {
-   "n": "La tête dans les étoiles : atelier météorites",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": "15:00 - 16:30. En partenariat avec le Planétarium de NantesUne initiation à la géologie vous permettra de distinguer les météorites des roches terrestres et de mieux comprendre d’où elles proviennent.À partir de 8 ans",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82394"
-  },
-  {
-   "n": "Les mercredis culturels : atelier théâtre",
-   "w": "Nantes · Bibliothèque Erdre-Batignolles",
-   "d": "15:00. En partenariat avec la compagnie PaQ’la LuneÀ partir d’un album et à travers différents jeux, un atelier pour découvrir le théâtre en s’amusant.",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "ages": [
-    "3-6",
-    "6-12"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=les-mercredis-culturels-pour-les-4-6-ans"
-  },
-  {
-   "n": "Les métiers du Muséum",
-   "w": "Nantes · Médiathèque Floresca Guépin",
-   "d": "18:00. Proposé par Les Copains du Muséum de NantesÀ l’occasion du grand chantier en cours jusqu’à la réouverture de 2029, venez rencontrer les professionnels sans qui le Muséum n’existerait pas, découvrir leurs métiers et savoir-faire et pa",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82301"
-  },
-  {
-   "n": "Les rendez-vous du jeu vidéo",
-   "w": "Nantes · Médiathèque Luce Courville",
-   "d": "14:00 - 17:30. En partenariat avec Nantes EsportVenez tester des jeux vidéo et défier d’autres joueurs à travers des matchs sur consoles et tablettes.Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À par",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82444"
   },
   {
    "n": "BARON CRÂNE ◆ GREYBORN (release party)",
