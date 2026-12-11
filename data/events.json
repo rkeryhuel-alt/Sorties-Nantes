@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T06:40:06+00:00",
+ "generated_at": "2026-12-11T06:29:07+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -261,22 +261,6 @@
    "url": "https://openagenda.com/breil-barberie/events/6753805_le-barometre-affectif-1546661",
    "lat": 47.231741,
    "lon": -1.582696
-  },
-  {
-   "n": "Raconte moi une histoire",
-   "w": "Manou Partages - 12 rue Hermann Geiger, Nantes",
-   "d": "12 octobre - 14 décembre, les lundis Lucette raconte des histoire au enfants agé de 0 à 3 ans Les enfants adore ce moments passé avec Lucette",
-   "start": "2026-10-12",
-   "end": "2026-10-12",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/manou-partages/events/25206020_raconte-moi-une-histoire-252211",
-   "lat": 47.251501,
-   "lon": -1.529379
   },
   {
    "n": "Comédie familiale - \"Les parents viennent de Mars, les enfants du McDo/Chez Papa\"",
@@ -677,24 +661,6 @@
    "lon": -1.561213
   },
   {
-   "n": "Concert de Noël - Concert symphonique - Saison ONPL",
-   "w": "Conservatoire de Nantes - 4 Rue Gaëtan Rondeau, Nantes",
-   "d": "4 - 10 décembre Saison de l'Orchestre National des Pays de la Loire Concert symphonique Créatrices cachées, oubliées ou femmes d’illustres compositeurs, de nombreuses compositrices sont souvent restées dans l’ombre du paysage musical. Ce co",
-   "start": "2026-12-04",
-   "end": "2026-12-10",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantesmetropole/events/53294195_concert-de-noel-concert-symphonique-saison-onpl-8778593",
-   "lat": 47.207848,
-   "lon": -1.532593
-  },
-  {
    "n": "Antoine et les étoiles",
    "w": "Théâtre La Cachette - 86 boulevard de La Prairie au Duc, Nantes",
    "d": "5 décembre 2026 - 31 janvier 2027 Par la compagnie 3 Chardons, des spectacles pour les enfants de 2 à 8 ans. Antoine et les étoiles Devant chez Antoine, les gens de la grande ville sont venus construire leurs maisons grises, chassant au loi",
@@ -766,29 +732,11 @@
    "lon": -1.554136
   },
   {
-   "n": "BARON CRÂNE ◆ GREYBORN (release party)",
-   "w": "Cold Crash - Brasserie nautile - 4 rue du Seil, Rezé",
-   "d": "Jeudi 10 décembre, 19h30 Calcédoïne présente : BARON CRÂNE ◆ GREYBORN - @Cold Crash (Rezé | sud-Nantes) --Prog-rock/Doom/Psych/90's/Post-metal-- ► BARON CRANE (Prog-rock/Fusion/Noise, Fr) - Mrs Red Sound Baron Crâne possède depuis 2014 une ",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://www.facebook.com/events/1161931003186488",
-   "lat": 47.194765,
-   "lon": -1.556962
-  },
-  {
    "n": "CHERS PARENTS",
    "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
-   "d": "10 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
+   "d": "11 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
    "ages": [
     "0-3",
     "3-6",
@@ -800,60 +748,6 @@
    "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
    "lat": 47.202277,
    "lon": -1.572656
-  },
-  {
-   "n": "Ciné-débat : Les Gamins de Saint-Nazaire de 1945 à 1962, enfances d'après-guerre",
-   "w": "Archives Départementales - 6 Rue de Bouillé, Nantes",
-   "d": "Jeudi 10 décembre, 18h00 Documentaire de Rémi Valais porté par l’association Le vieux Saint-Nazaire (2023, 52 min) Dans le Saint-Nazaire d’après 1945, des enfants grandissent dans un monde à reconstruire. À travers neuf témoignages et des e",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantesmetropole/events/96297499_cine-debat-les-gamins-de-saint-nazaire-de-1945-a-1962-enfances-dapres-guerre",
-   "lat": 47.224891,
-   "lon": -1.55775
-  },
-  {
-   "n": "La Conférence Testiculée, un spectacle d'Aurélien Rigolet",
-   "w": "La Générale, Caserne Mellinet - 31 Rue Gabrielle le Pan de Ligny, Nantes",
-   "d": "Jeudi 10 décembre, 19h00 La quête d’un gars qui cherche à contrôler sa fertilité Parce que la contraception, c’est quand même tout un concept : pouvoir contrôler sa fertilité, décider de si et combien on veut d’enfants, pouvoir faire l’amou",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/2320350_la-conference-testiculee-un-spectacle-daurelien-rigolet",
-   "lat": 47.293427,
-   "lon": -1.48575
-  },
-  {
-   "n": "Soirée contes",
-   "w": "Salle festive du Grand Blottereau - 18 Bd Auguste Peneau Nantes",
-   "d": "Jeudi 10 décembre, 20h00 Soirée contes 12 ème soirée contes de l'atelier contes de l 'AQD",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/doulon-bottiere/events/6391005_soiree-contes-4733536",
-   "lat": 47.234461,
-   "lon": -1.504193
   },
   {
    "n": "Choc des Titans",
@@ -1124,6 +1018,24 @@
    "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/18442870_match-d1-futsal-nantes-metropole-futsal-sporting-paris",
    "lat": 47.204869,
    "lon": -1.542811
+  },
+  {
+   "n": "Petites voix de Noël",
+   "w": "Château des ducs de bretagne - musée d'histoire de Nantes - 4, place Marc Elder 44 000 — N",
+   "d": "Samedi 12 décembre, 15h00 Les Petites Voix de Noël investissent le Château des ducs de Bretagne ! Laissez-vous emporter par ce moment musical inoubliable annonçant l’hiver, juste avant Noël ! Les voix claires et joyeuses des enfants s’invit",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.chateaunantes.fr/evenements/petites-voix-de-noel/",
+   "lat": 47.216117,
+   "lon": -1.549313
   },
   {
    "n": "Petits Contes du Grand Nord",
@@ -2392,22 +2304,6 @@
    "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
-   "n": "Séance Arctique",
-   "w": "Cosmopolis - 18 rue Scribe - passage Graslin - 44000 Nantes",
-   "d": "Mercredi 30 décembre, 16h00 Cinéma pour les enfants Programme de courts-métrages autochtones, présenté par Sophie Gergaud de l’association De la Plume à l’écran. Durée : 1h À partir de 7 ans Evénement programmé dans le cadre de l'exposition",
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/agenda-cosmopolis/events/74507897_seance-arctique",
-   "lat": 47.214197,
-   "lon": -1.562628
-  },
-  {
    "n": "Atelier \"Portraits et émotions\" par Joel Janse van Vuuren à Bonus",
    "w": "Collectif Bonus - 39 Rue Félix Thomas 44000 Nantes",
    "d": "Jeudi 31 décembre, 09h00 L'artiste Joel Janse van Vuuren vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des ateliers d",
@@ -3013,6 +2909,24 @@
    "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
+   "n": "Voix bretonnes 2027",
+   "w": "Château des ducs de bretagne - musée d'histoire de Nantes - 4, place Marc Elder 44 000 — N",
+   "d": "15 - 17 janvier 2027 Pour sa 16e édition, le temps fort dédié à la culture bretonne du Château des ducs de Bretagne propose de découvrir une musique mais aussi un art de raconter. En partenariat avec AlterNantes FM Pour sa 16e édition, le t",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.chateaunantes.fr/evenements/voix-bretonnes-2027/",
+   "lat": 47.216117,
+   "lon": -1.549313
+  },
+  {
    "n": "A toi de gratter ! (5/7 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
    "d": "16 janvier - 27 mars 2027 Un atelier pour les enfants de 5 à 7 ans Après observation des œuvres en salle, réalise une carte à gratter et fais émerger la lumière de ton œuvre. Durée : 1h",
@@ -3420,6 +3334,21 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://metropole.nantes.fr/infonantes/agenda/85456"
+  },
+  {
+   "n": "Il était une fois – par la troupe Ados",
+   "w": "Théâtre du Sphinx - 9 Rue Monteil, Nantes",
+   "d": "23 et 24 janvier 2027 La nouvelle troupe Ados (entre 12 et 17 ans) vous présente leur 1er défi autour du conte dans une version étonnamment moderne et décalée. Les rôle se croisent, s’entrecroisent, se doublent, se triplent et les personnag",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "ages": [
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/contributions-evenements-culturels-nantes-et-metropole-nantaise/events/73656249_il-etait-une-fois-par-la-troupe-ados",
+   "lat": 47.213605,
+   "lon": -1.547917
   },
   {
    "n": "Jeux vidéo",
