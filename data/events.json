@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T06:29:07+00:00",
+ "generated_at": "2026-12-12T06:21:30+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -732,60 +732,6 @@
    "lon": -1.554136
   },
   {
-   "n": "CHERS PARENTS",
-   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
-   "d": "11 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
-   "lat": 47.202277,
-   "lon": -1.572656
-  },
-  {
-   "n": "Choc des Titans",
-   "w": "Lord's Pub - 41 Rue Bougainville, 44100 Nantes",
-   "d": "Vendredi 11 décembre, 20h30 Pour le troisième catch de notre championnat Le Choc des Titans, Les doudous pas doux vont rencontrer les Jurassic Slap, pour tenter de décrocher leur qualification pour les demies finales. Rendez vous pour le tr",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/bellevue-chantenay-sainte-anne/events/83664874_choc-des-titans",
-   "lat": 47.198276,
-   "lon": -1.585417
-  },
-  {
-   "n": "Comment parler d’amour à un public jeunesse ?",
-   "w": "Le Lieu Unique Nantes - Quai Ferdinand Favre, Nantes",
-   "d": "Vendredi 11 décembre, 14h30 Entre premiers émois, pudeur et grandes émotions, des auteur et autrices échangeront sur la représentation de l’amour auprès du jeune public, mais aussi... Entre premiers émois, pudeur et grandes émotions, des au",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "gratuit",
-   "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/99683682_comment-parler-damour-a-un-public-jeunesse",
-   "lat": 47.215266,
-   "lon": -1.545666
-  },
-  {
    "n": "Exposition-vente solidaire au profit d’Helyans",
    "w": "Maison de l'Avocat - 5 mail du Front Populaire, Nantes",
    "d": "11 - 18 décembre Une expo-vente organisée par l'Association Culturelle du Barreau de Nantes au profit d'Helyans. Du 11 au 18 décembre 2026, la Maison de l'Avocat met gracieusement son hall à disposition pour accueillir une exposition-vente ",
@@ -802,35 +748,6 @@
    "url": "https://www.helyans.fr/exposition-vente-solidaire/",
    "lat": 47.206725,
    "lon": -1.562351
-  },
-  {
-   "n": "L'histoire de Casse-Noisette | Conte musical",
-   "w": "Conservatoire de Nantes - 4 Rue Gaëtan Rondeau, Nantes",
-   "d": "Vendredi 11 décembre, 20h00 8-9 ans | À l’approche de Noël, le célèbre conte musical Casse-Noisette est revisité par les élèves du département des cordes frottées (violon, alto, violoncelle et contrebasse). 6-9 ans | À l’approche de Noël, l",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "ages": [
-    "6-12"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/conservatoire-de-nantes/events/64963401_lhistoire-de-casse-noisette-or-conte-musical",
-   "lat": 47.207848,
-   "lon": -1.532593
-  },
-  {
-   "n": "La Bibliothèque joue le jeu !",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": "16:00 - 18:00. Venez tester en famille notre sélection de jeux de société pour tous les âges.",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82445"
   },
   {
    "n": "Atelier Animation en papier découpé",
@@ -880,6 +797,24 @@
    "url": "https://openagenda.com/calendrier-de-la-galerie-du-zero-dechet-nantes/events/97368750_atelier-meli-melo-parentenfant",
    "lat": 47.217125,
    "lon": -1.553941
+  },
+  {
+   "n": "CHERS PARENTS",
+   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
+   "d": "12 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
+   "lat": 47.202277,
+   "lon": -1.572656
   },
   {
    "n": "Concert de Noël - ONPL Spirituel",
@@ -1594,7 +1529,7 @@
    "lon": -1.552667
   },
   {
-   "n": "Atelier \"Pop-up joy\" par Loona Sire à Bonus",
+   "n": "Atelier « Pop-up joy » par Loona Sire à Bonus",
    "w": "Collectif Bonus - 39 Rue Félix Thomas 44000 Nantes",
    "d": "19 et 20 décembre L'artiste Loona Sire vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des ateliers de pratique artisti",
    "start": "2026-12-19",
@@ -1949,6 +1884,24 @@
    "url": "https://openagenda.com/hauts-paves-saint-felix/events/14834886_atelier-creatures-de-lencre-par-joel-janse-van-vuuren-a-bonus-1625671",
    "lat": 47.231355,
    "lon": -1.552667
+  },
+  {
+   "n": "Atelier parent-enfant : lectures bilingues anglais / français avec Of Course Montessori à Nantes Sud chez Chouquette et ",
+   "w": "Chouquette et bicyclette - 138 route de Vertou 44200 Nantes",
+   "d": "Mercredi 23 décembre, 10h30 Atelier parent-enfant : lectures bilingues anglais / français avec Of Course Montessori à Nantes Sud chez Chouquette et Bicyclette Juste avant de fêter Noël, je vous donne rendez-vous pour une dernière séance de ",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://ofcoursemontessori.fr",
+   "lat": 47.186377,
+   "lon": -1.527789
   },
   {
    "n": "Conte, raconte",
@@ -2791,10 +2744,11 @@
   {
    "n": "Contes et comptines du Breil",
    "w": "Ludothèque Accord du Breil - 54 rue du Breil Nantes",
-   "d": "Mercredi 13 janvier 2027, 10h00 En partenariat avec la ludothèque Accoord du Breil. Lectures d'histoires à partir de 4 ans. Renseignements à la bibliothèque du Breil-Malville En partenariat avec la ludothèque Accoord du Breil. Lectures d'hi",
+   "d": "Mercredi 13 janvier 2027, 10h00 En partenariat avec la ludothèque Accoord du Breil. Lectures d'histoires à partir de 18 mois. Renseignements à la bibliothèque du Breil-Malville En partenariat avec la ludothèque Accoord du Breil. Lectures d'",
    "start": "2027-01-13",
    "end": "2027-01-13",
    "ages": [
+    "0-3",
     "3-6",
     "6-12",
     "12+"
@@ -3966,10 +3920,11 @@
   {
    "n": "Contes et comptines du Breil",
    "w": "Ludothèque Accord du Breil - 54 rue du Breil Nantes",
-   "d": "Mercredi 10 février 2027, 10h00 En partenariat avec la ludothèque Accoord du Breil. Lectures d'histoires à partir de 4 ans. Renseignements à la bibliothèque du Breil-Malville En partenariat avec la ludothèque Accoord du Breil. Lectures d'hi",
+   "d": "Mercredi 10 février 2027, 10h00 En partenariat avec la ludothèque Accoord du Breil. Lectures d'histoires à partir de 18 mois. Renseignements à la bibliothèque du Breil-Malville En partenariat avec la ludothèque Accoord du Breil. Lectures d'",
    "start": "2027-02-10",
    "end": "2027-02-10",
    "ages": [
+    "0-3",
     "3-6",
     "6-12",
     "12+"
