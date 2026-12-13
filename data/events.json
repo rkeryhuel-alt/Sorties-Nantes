@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:21:30+00:00",
+ "generated_at": "2026-12-13T19:43:11+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -18,53 +18,6 @@
    "url": "https://openagenda.com/doulon-bottiere/events/96953736_les-mercredis-street-art",
    "lat": 47.235029,
    "lon": -1.534749
-  },
-  {
-   "n": "Ouverture de la ressourcerie des Dervallières",
-   "w": "Boutique solidaire des Dervallières - 40 bd Jean Ingres, Nantes",
-   "d": "12 septembre - 12 décembre, certains samedis La ressourcerie des Dervallières ouvre ses portes un samedi par mois ! La ressourcerie des Dervallières ouvre ses portes un samedi par mois ! Entre 10h et 16h, venez faire un tour dans cette bout",
-   "start": "2026-09-12",
-   "end": "2026-09-12",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/dervallieres-zola/events/82310566_ouverture-de-la-ressourcerie-des-dervallieres",
-   "lat": 47.222607,
-   "lon": -1.597722
-  },
-  {
-   "n": "Prochaines animations lectures à la bibliothèque associative",
-   "w": "Bibliothèque associative Emilienne-Leroux - 21 rue Charles Roger 44100 Nantes",
-   "d": "12 septembre - 12 décembre Lectures pour enfants Une fois par mois, les médiateurs et bénevoles de la bibliothèque proposent un temps de lectures pour les enfants : Le samedi matin à 11h pour les touts-petits, Le mercredi à 15h30 pour les 4",
-   "start": "2026-09-12",
-   "end": "2026-09-12",
-   "ages": [
-    "3-6",
-    "6-12"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/dervallieres-zola/events/12074554_prochaines-animations-lectures-a-la-bibliotheque-associative",
-   "lat": 47.223101,
-   "lon": -1.597523
-  },
-  {
-   "n": "Ciné P'tits Mômes",
-   "w": "Cinéma Bonne Garde - 20 rue Frère Louis 44200 NANTES",
-   "d": "13 septembre - 13 décembre, certains dimanches Programme de films pour le très jeune public Le dimanche, à 11h, une séance pour les tout-petits. Une programmation de fims d'animation venus de tous les pays du monde et d'une durée adaptée au",
-   "start": "2026-09-13",
-   "end": "2026-09-13",
-   "ages": [
-    "3-6"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/evenements-au-cinema-bonne-garde/events/21214810_cine-ptits-momes",
-   "lat": 47.195388,
-   "lon": -1.538387
   },
   {
    "n": "Jeune public - \"Zap l'extraterrestre à la recherche du bonheur\"",
@@ -166,37 +119,6 @@
    "lon": -1.5757
   },
   {
-   "n": "Curiosité naturelle (5/7 ans)",
-   "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
-   "d": "26 septembre - 12 décembre Un atelier pour les enfants de 5 à 7 ans Observe les plantes, fleurs, arbres et animaux à travers les collections, puis expérimente des pochoirs colorés en atelier. Durée : 1h",
-   "start": "2026-09-26",
-   "end": "2026-09-26",
-   "ages": [
-    "3-6",
-    "6-12"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/musees-arts-nantes/events/77185856_curiosite-naturelle",
-   "lat": 47.219278,
-   "lon": -1.547083
-  },
-  {
-   "n": "La fabrique des dieux (8/11 ans)",
-   "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
-   "d": "26 septembre - 12 décembre Un atelier pour les enfants de 8 à 11 ans Découvre dieux et légendes de la mythologie parmi les œuvres des collections, puis crée ton propre dieu et invente son histoire et ses pouvoirs. Durée : 1h30",
-   "start": "2026-09-26",
-   "end": "2026-09-26",
-   "ages": [
-    "6-12"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/musees-arts-nantes/events/721000_la-fabrique-des-dieux",
-   "lat": 47.219278,
-   "lon": -1.547083
-  },
-  {
    "n": "Les dimanches calligraphiés",
    "w": "Le 20 mille - 20 Bd Jules Verne, Nantes",
    "d": "27 septembre 2026 - 20 juin 2027, certains dimanches Découvrir l'art de l'écriture créative, avec le sourire, une fois par mois - tous niveaux. Découvrir l'art de l'écriture créative, avec le sourire, une fois par mois - tous niveaux. Aucun",
@@ -211,22 +133,6 @@
    "url": "https://openagenda.com/doulon-bottiere/events/31234887_les-dimanches-calligraphies",
    "lat": 47.235029,
    "lon": -1.534749
-  },
-  {
-   "n": "À la recherche des arcs-en-ciel (2/4 ans)",
-   "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
-   "d": "27 septembre - 13 décembre, certains dimanches Visite guidée en famille Une balade contée et sensorielle où les tout-petits suivent Petit Nuage à travers les œuvres du musée à la recherche des arcs-en-ciel. Une première rencontre douce et i",
-   "start": "2026-09-27",
-   "end": "2026-09-27",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/musees-arts-nantes/events/8623780_eveil-a-lart-a-la-recherche-des-arcs-en-ciel-2484071",
-   "lat": 47.219278,
-   "lon": -1.547083
   },
   {
    "n": "Les lundis imprimés – cycle enfants",
@@ -750,331 +656,6 @@
    "lon": -1.562351
   },
   {
-   "n": "Atelier Animation en papier découpé",
-   "w": "Le Lieu Unique Nantes - Quai Ferdinand Favre, Nantes",
-   "d": "Samedi 12 décembre, 11h00 Autour de la prise de vue image par image : création, fabrication et animation en papier découpé. Autour de la prise de vue image par image : création, fabrication et animation en papier découpé. Avec Marion Auvin,",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "gratuit",
-   "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/14977382_atelier-animation-en-papier-decoupe",
-   "lat": 47.215266,
-   "lon": -1.545666
-  },
-  {
-   "n": "Atelier Flipbook",
-   "w": "Le Lieu Unique Nantes - Quai Ferdinand Favre, Nantes",
-   "d": "Samedi 12 décembre, 14h00 Autour de la prise de vue image par image : création, fabrication et animation en papier découpé. Atelier pour expérimenter des techniques de dessin animé en créant votre propre flipbook. Avec Marion Auvin, animatr",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "gratuit",
-   "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/41442177_atelier-flipbook-8463762",
-   "lat": 47.215266,
-   "lon": -1.545666
-  },
-  {
-   "n": "Atelier méli-mélo - PARENT/ENFANT",
-   "w": "5 rue Fenelon, entrée Place Dulcie September - 5 rue Fenelon Nantes",
-   "d": "Samedi 12 décembre, 10h30 Viens réaliser une décoration de Noel upcyclée ! Pendant 1h30, tu pourras créer, imaginer et réaliser une guirlande à mettre dans le sapin ou une décoration — bref, t’amuser à fond et repartir avec une création 100",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/calendrier-de-la-galerie-du-zero-dechet-nantes/events/97368750_atelier-meli-melo-parentenfant",
-   "lat": 47.217125,
-   "lon": -1.553941
-  },
-  {
-   "n": "CHERS PARENTS",
-   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
-   "d": "12 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
-   "lat": 47.202277,
-   "lon": -1.572656
-  },
-  {
-   "n": "Concert de Noël - ONPL Spirituel",
-   "w": "Chapelle de l'Immaculée de Nantes - rue Malherbe",
-   "d": "Samedi 12 décembre, 17h00, 19h00 Qu’il est doux de fredonner les chants de Noël ! Un voyage vers l’enfance et la joie, au son des voix de la Maîtrise de la Cathédrale et des cordes de l’Orchestre National des Pays de la Loire. Qu’il est dou",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/musique-sacree-cathedrale-de-nantes/events/82339683_concert-de-noel-onpl-spirituel",
-   "lat": 47.218036,
-   "lon": -1.547093
-  },
-  {
-   "n": "Découverte instrumentale",
-   "w": "Nantes · Médiathèque Floresca Guépin",
-   "d": "11:00. En partenariat avec le Conservatoire de NantesParticipez à un atelier animé par Armelle Alexandre, musicienne intervenante au Conservatoire, découvrez les instruments proposés au prêt, testez-les sur place et repartez avec !Pour les ",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "3-6",
-    "6-12"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=atelier-du-conservatoire-initiation-aux-instruments-de-musique"
-  },
-  {
-   "n": "Enfantines",
-   "w": "Nantes · Bibliothèque de la Manufacture",
-   "d": "11:00. Lectures d'albums à partir de 18 mois",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82359"
-  },
-  {
-   "n": "Enfantines",
-   "w": "Bibliothèque de la Manufacture - 6 Cour Jules Durand 44000 Nantes",
-   "d": "Samedi 12 décembre, 11h00 Lectures d'albums à partir de 18 mois Lectures d'albums à partir de 18 mois",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/bibliotheque-municipale-de-nantes/events/63392587_enfantines-173813",
-   "lat": 47.21998,
-   "lon": -1.536201
-  },
-  {
-   "n": "Le Before des Rockeurs ont du cœur",
-   "w": "Aux Petits Joueurs - Bistrot - 23 Rue du Port Guichard, Nantes",
-   "d": "Samedi 12 décembre, 19h30 Collecte de jouets et soirée de soutien aux Rockeurs ont du cœur Le Before est une collecte de jouets liée aux Rockeurs ont du Cœur, elle vient en soutien à la manifestation et reprend les mêmes principes – un joue",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://www.facebook.com/profile.php?id=61576090619276&locale=fr_FR",
-   "lat": 47.232101,
-   "lon": -1.544515
-  },
-  {
-   "n": "Les Lapins 3 Oreilles - Festival ExtrAnimation 2027",
-   "w": "Planétarium - 8 Rue des Acadiens, Nantes",
-   "d": "12 et 13 décembre Le temps d'un week-end, venez découvrir le film de Michel Ocelot : \"Les Lapins 3 Oreilles\", créé pour une diffusion sous dôme à 360° 🐰 🎞️ Dans le cadre du Festival ExtrAnimation, venez plonger dans l’univers graphique et m",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://planetarium.nantesmetropole.fr/actualites/festival-extranimation/",
-   "lat": 47.202242,
-   "lon": -1.577505
-  },
-  {
-   "n": "Marché de Noël des commerçants Octroi Schuman",
-   "w": "PARKING CAISSE EPARGNE LONGCHAMPS - 103 Bd Robert Schuman 44300 Nantes",
-   "d": "Samedi 12 décembre, 10h00 marché de Noël, animations, restauration Venez seul, entre amis ou en famille, découvrir le marché de Noël organisé par les commerçants de votre quartier Octroi Schuman. Créations, animations, stand photo du père N",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/breil-barberie/events/89549927_marche-de-noel-des-commercants-octroi-schuman",
-   "lat": 47.238221,
-   "lon": -1.570327
-  },
-  {
-   "n": "Match D1 Futsal - Nantes Métropole Futsal - Sporting Paris",
-   "w": "Complexe Sportif Mangin Beaulieu - Rue des Boires, Nantes",
-   "d": "Samedi 12 décembre, 20h00 Rencontre de D1 Futsal opposant le Nantes Métropole Futsal à son adversaire du soir. Venez découvrir le spectacle du futsal de haut niveau à Mangin Beaulieu et encourager l'équipe nantaise ! Venez vivre l'intensité",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/18442870_match-d1-futsal-nantes-metropole-futsal-sporting-paris",
-   "lat": 47.204869,
-   "lon": -1.542811
-  },
-  {
-   "n": "Petites voix de Noël",
-   "w": "Château des ducs de bretagne - musée d'histoire de Nantes - 4, place Marc Elder 44 000 — N",
-   "d": "Samedi 12 décembre, 15h00 Les Petites Voix de Noël investissent le Château des ducs de Bretagne ! Laissez-vous emporter par ce moment musical inoubliable annonçant l’hiver, juste avant Noël ! Les voix claires et joyeuses des enfants s’invit",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://www.chateaunantes.fr/evenements/petites-voix-de-noel/",
-   "lat": 47.216117,
-   "lon": -1.549313
-  },
-  {
-   "n": "Petits Contes du Grand Nord",
-   "w": "Nantes · Médiathèque Luce Courville",
-   "d": "16:00 - 17:00. Avec Noémie Truffaut et la compagnie Les Corbeaux DynamitesPetits Contes du Grand Nord est un voyage au-delà du vent boréal. Dans ce monde-là, en hiver, la terre est blanche de neige et le ciel est blanc de brumes. Si l'on co",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82396"
-  },
-  {
-   "n": "Rénovation Party! Soirée Chantier Paillettes au DIX",
-   "w": "Le DIX (Maison de quartier) - 10 place des Garennes, Nantes",
-   "d": "Samedi 12 décembre, 18h00 🎉AVANT LE GRAND CHANGEMENT, PLACE AU GRAND DÉFOULOIR CRÉATIF ! Pour ses 20 ans, le hall d’entrée de votre maison de quartier va bientôt faire peau neuve! Mais avant, les murs sont à vous ! 🎉AVANT LE GRAND CHANGEMEN",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://lecollectifdudix.org/renovation-party/",
-   "lat": 47.202209,
-   "lon": -1.578217
-  },
-  {
-   "n": "Tissé Métisse 2026",
-   "w": "Cité des Congrès - 5 Rue de Valmy, Nantes",
-   "d": "Samedi 12 décembre, 15h00 34e édition du festival Tissé Métisse qui poursuit sa réflexion citoyenne en s’intéressant à « Nos identités ». Depuis 1993, La Fête Tissé Métisse est un espace de découvertes artistiques, de partage d’émotions, de",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantesmetropole/events/42247097_tisse-metisse-5271043",
-   "lat": 47.213314,
-   "lon": -1.544058
-  },
-  {
-   "n": "Village des assos pro climat",
-   "w": "La Base - 4 Place Gabriel Trarieux 44300, Nantes, France",
-   "d": "Samedi 12 décembre, 14h00 Agissons ensemble pour le climat, pour nos enfants et nos petits-enfants ! Venez nous rencontrer au village des associations et échanger autour de l'engagement de proximité ! Agissons ensemble pour le climat, pour ",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/calendrier-de-la-galerie-du-zero-dechet-nantes/events/16201377_village-des-assos-pro-climat",
-   "lat": 47.226329,
-   "lon": -1.522548
-  },
-  {
-   "n": "Wakfu",
-   "w": "Le Lieu Unique Nantes - Quai Ferdinand Favre, Nantes",
-   "d": "Samedi 12 décembre, 15h00 À l’époque du Wakfu, au milieu du chaos engendré par Ogrest, Yugo, un enfant aux origines mystérieuses et doté de pouvoirs magiques, part à la recherche de sa vraie famille. À l’époque du Wakfu, au milieu du chaos ",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "gratuit",
-   "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/34263248_wakfu",
-   "lat": 47.215266,
-   "lon": -1.545666
-  },
-  {
-   "n": "Atelier Création d’une marionnette",
-   "w": "Le Lieu Unique Nantes - Quai Ferdinand Favre, Nantes",
-   "d": "Dimanche 13 décembre, 15h00 Après une présentation des étapes de construction d’une marionnette de film en stop motion, à vous de fabriquer un élément comme une sculpture de tête ou une armature de bras. Après une présentation des étapes de",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "gratuit",
-   "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/62364430_atelier-creation-dune-marionnette",
-   "lat": 47.215266,
-   "lon": -1.545666
-  },
-  {
    "n": "Dessiner c'est jouer ! (+ 6 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
    "d": "13 décembre 2026 - 20 juin 2027, certains dimanches Venez jouer en famille au musée. En famille, venez jouer et dessiner face aux oeuvres. Relevez les défis, crayon en main, accompagnés d’une médiatrice. Durée : 1h",
@@ -1091,22 +672,6 @@
    "url": "https://openagenda.com/musees-arts-nantes/events/23072549_dessiner-cest-jouer-6-ans-3384147",
    "lat": 47.219278,
    "lon": -1.547083
-  },
-  {
-   "n": "Liz et l’oiseau bleu",
-   "w": "Cinéma Pathé Nantes - 12 Place du Commerce, Nantes",
-   "d": "Dimanche 13 décembre, 11h00 Figure majeure de l’animation japonaise contemporaine, Naoko Yamada révèle un art rare de l’émotion par le geste et le silence. Elle est l’invitée exceptionnelle d’ExtrAnimation. Figure majeure de l’animation jap",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "gratuit",
-   "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/43185234_liz-et-loiseau-bleu",
-   "lat": 47.213405,
-   "lon": -1.558262
   },
   {
    "n": "Saison LU – Théâtre – Le Voyage de Kristoffer",
@@ -1306,6 +871,24 @@
    "url": "https://openagenda.com/nantes-erdre/events/28586041_frissons-dhiver-frissons-dantan",
    "lat": 47.241339,
    "lon": -1.541409
+  },
+  {
+   "n": "CHERS PARENTS",
+   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
+   "d": "17 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
+   "start": "2026-12-17",
+   "end": "2027-01-30",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
+   "lat": 47.202277,
+   "lon": -1.572656
   },
   {
    "n": "Le MiMu",
