@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T21:57:25+00:00",
+ "generated_at": "2026-12-16T00:55:08+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -960,7 +960,7 @@
   {
    "n": "La Maison de quartier Bottière en fête !",
    "w": "Maison de quartier Bottière - 147 route de Sainte-Luce, Nantes",
-   "d": "Vendredi 18 décembre, 14h00 Animations, boum pour les mômes, spectacle de feu... Venez nombreux le 18 décembre ! De 14h -18h : atelier décorations de Noël et cartes de voeux, arbre à voeux, jeux avec la ludothèque, maquillage et paillettes,",
+   "d": "Vendredi 18 décembre, 14h00 Animations, boum pour les mômes, spectacle de feu... Venez nombreux le 18 décembre ! De 14h à 18h : atelier décorations de Noël et cartes de vœux, arbre à vœux, jeux avec la ludothèque, maquillage et paillettes a",
    "start": "2026-12-18",
    "end": "2026-12-18",
    "ages": [
@@ -1388,9 +1388,9 @@
   {
    "n": "Atelier \"Ton monument\" par Marie Aerts à Bonus",
    "w": "Collectif Bonus - 39 Rue Félix Thomas 44000 Nantes",
-   "d": "22 et 30 décembre L'artiste Marie Aerts vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des ateliers de pratique artist",
+   "d": "Mardi 22 décembre, 14h00 L'artiste Marie Aerts vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des ateliers de pratique",
    "start": "2026-12-22",
-   "end": "2026-12-30",
+   "end": "2026-12-22",
    "ages": [
     "0-3",
     "3-6",
@@ -1684,9 +1684,9 @@
   {
    "n": "Atelier \"Porte-vœux\" par Loona Sire à Bonus",
    "w": "Collectif Bonus - 39 Rue Félix Thomas 44000 Nantes",
-   "d": "29 - 31 décembre L'artiste Loona Sire vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des ateliers de pratique artistiq",
+   "d": "Mardi 29 décembre, 14h00 L'artiste Loona Sire vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des ateliers de pratique ",
    "start": "2026-12-29",
-   "end": "2026-12-31",
+   "end": "2026-12-29",
    "ages": [
     "0-3",
     "3-6",
@@ -2003,7 +2003,7 @@
    ],
    "lieu": "int",
    "prix": "gratuit",
-   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=le-labo-creatif-l-bresner"
+   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=labo-creatif-l-bresner"
   },
   {
    "n": "Le MiMu",
@@ -2173,7 +2173,7 @@
    ],
    "lieu": "int",
    "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85432"
+   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=decouverte-instrumentale-mediatheque-jacques-demy"
   },
   {
    "n": "Il reste des plumes sur le sol | spectacle",
@@ -2217,7 +2217,7 @@
    ],
    "lieu": "int",
    "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85431"
+   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=atelier-creatif-avec-julia-wauters-2-4-ans-inscription-par-binome-parent-enfant"
   },
   {
    "n": "Le MiMu",
@@ -2294,7 +2294,7 @@
   {
    "n": "Contes et comptines du Breil",
    "w": "Nantes · Bibliothèques de Nantes",
-   "d": "10:00. En partenariat avec la ludothèque Accoord du Breil. Lectures d'histoires à partir de 4 ans.Renseignements à la bibliothèque du Breil-Malville",
+   "d": "10:00. En partenariat avec la ludothèque Accoord du Breil. Lectures d'histoires à partir de 18 mois.Renseignements à la bibliothèque du Breil-Malville",
    "start": "2027-01-13",
    "end": "2027-01-13",
    "ages": [
@@ -2337,7 +2337,7 @@
    ],
    "lieu": "int",
    "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85433"
+   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=fabrik-a-zic"
   },
   {
    "n": "Jeune public - Concert - \"Quand le chat n'est pas là...ça part en live !\"",
@@ -2810,6 +2810,24 @@
    "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
+   "n": "Spectacle d'improvisation caritatif",
+   "w": "A la Carte Postale - 10 rue de l'île Mabon, Nantes",
+   "d": "Vendredi 22 janvier 2027, 20h00 Rendez-vous le 22 janvier à la Carte postale pour un spectacle c(h)aritatif d'impro afin de payer les soins vétérinaires de nos moustachus ! L'association 1000 moustaches organise un cabaret d'improvisation o",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.facebook.com/1000moustaches",
+   "lat": 47.207253,
+   "lon": -1.559303
+  },
+  {
    "n": "Construction d'une cabane à histoires",
    "w": "Nantes · Médiathèque Lisa Bresner",
    "d": "17:00 - 18:30. Avec l’association La LunaPour s’y blottir, rêver, se réfugier, explorer le monde en restant bien au chaud, quoi de mieux qu’une cabane à histoires ? Ce chantier participatif a besoin de petits bras pour voir le jour, à vous ",
@@ -2959,7 +2977,7 @@
   {
    "n": "Libre(s)",
    "w": "Nantes · Médiathèque Floresca Guépin",
-   "d": "19:00. Spectacle jeunesse par la Compagnie Art ZygoteBienvenue a 7 ans quand elle voit les frères Zzli, trois ours, s’inviter dans SON jardin, occuper SA balançoire et chanter SA chanson ! D’abord surprise, elle finit par les inviter à mang",
+   "d": "19:30. Spectacle jeunesse par la Compagnie Art ZygoteBienvenue a 7 ans quand elle voit les frères Zzli, trois ours, s’inviter dans SON jardin, occuper SA balançoire et chanter SA chanson ! D’abord surprise, elle finit par les inviter à mang",
    "start": "2027-01-23",
    "end": "2027-01-23",
    "ages": [
@@ -3398,7 +3416,7 @@
   {
    "n": "Une Histoire d’amour",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "11:00. Spectacle de théâtre chorégraphique par Liane Masson de la compagnie La TangenteInspiré par l’album jeunesse de Gilles Bachelet où deux gants en caoutchouc vivent un coup de foudre sur le bord de l’évier, voici le livre qui se déploi",
+   "d": "11:00. Spectacle de théâtre chorégraphique par Liane Masson de la compagnie La TangenteInspiré par l’album jeunesse de Gilles Bachelet où deux gants vivent un coup de foudre sur le bord de l’évier, voici le livre qui se déploie et se prolon",
    "start": "2027-02-06",
    "end": "2027-02-06",
    "ages": [
@@ -3470,7 +3488,7 @@
   {
    "n": "Contes et comptines du Breil",
    "w": "Nantes · Bibliothèques de Nantes",
-   "d": "10:00. En partenariat avec la ludothèque Accoord du Breil. Lectures d'histoires à partir de 4 ans.Renseignements à la bibliothèque du Breil-Malville",
+   "d": "10:00. En partenariat avec la ludothèque Accoord du Breil. Lectures d'histoires à partir de 18 mois.Renseignements à la bibliothèque du Breil-Malville",
    "start": "2027-02-10",
    "end": "2027-02-10",
    "ages": [
@@ -4161,7 +4179,7 @@
    "lon": -1.551474
   },
   {
-   "n": "Un pied sur scène",
+   "n": "Un pied sur scène - 4-6 ans",
    "w": "Nantes · Bibliothèque Erdre-Batignolles",
    "d": "15:00. En partenariat avec la compagnie PaQ’la LuneÀ partir d’un album et à travers différents jeux, un atelier pour découvrir le théâtre en s’amusant.",
    "start": "2027-02-23",
@@ -4172,7 +4190,7 @@
    ],
    "lieu": "int",
    "prix": "gratuit",
-   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=les-mercredis-culturels-pour-les-4-6-ans"
+   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=un-pied-sur-scene-pour-les-4-6-ans"
   },
   {
    "n": "Conte, raconte",
@@ -4352,7 +4370,7 @@
    "lon": -1.5757
   },
   {
-   "n": "Un pied sur scène",
+   "n": "Un pied sur scène - 7-9 ans",
    "w": "Nantes · Bibliothèque Erdre-Batignolles",
    "d": "14:30. En partenariat avec la compagnie PaQ’la LuneÀ partir d’un album et à travers différents jeux, un atelier pour découvrir le théâtre en s’amusant.",
    "start": "2027-03-02",
@@ -4362,7 +4380,21 @@
    ],
    "lieu": "int",
    "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85446"
+   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=un-pied-sur-scene-pour-les-7-9-ans"
+  },
+  {
+   "n": "Un pied sur scène - à partir de 10 ans",
+   "w": "Nantes · Bibliothèque Erdre-Batignolles",
+   "d": "16:30. En partenariat avec la compagnie PaQ’la LuneÀ partir d’un album et à travers différents jeux, un atelier pour découvrir le théâtre en s’amusant.",
+   "start": "2027-03-02",
+   "end": "2027-03-02",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=un-pied-sur-scene-a-partir-de-10-ans"
   },
   {
    "n": "Vous reprendrez bien un peu de clichés ?",
@@ -4422,7 +4454,7 @@
   },
   {
    "n": "Babilire - Lectures des albums",
-   "w": "Nantes · Bibliothèque Erdre-Batignolles",
+   "w": "Nantes · Bibliothèques de Nantes",
    "d": "11:00. Lire c’est bon pour les bébés ! Tel est le slogan du festival Babilire qui met à l’honneur les albums pour les enfants de moins de 3 ans. Quatre albums sont sélectionnés pour cette édition, sur le thèmes des animaux : Là ! de Françoi",
    "start": "2027-03-03",
    "end": "2027-03-03",
@@ -4576,7 +4608,7 @@
    ],
    "lieu": "int",
    "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85634"
+   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=ame-sauvage-la-nature-dans-les-jeux-video"
   },
   {
    "n": "Match D1 Futsal - Nantes Métropole Futsal - Nice Futsal Club",
@@ -5295,7 +5327,7 @@
    ],
    "lieu": "int",
    "prix": "payant",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85451"
+   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=lumieres"
   },
   {
    "n": "En mode paysage (5/7 ans)",
@@ -5332,7 +5364,7 @@
   {
    "n": "Babilire prend l’air",
    "w": "Nantes · Bibliothèques de Nantes",
-   "d": "11:15 - 12:00. En partenariat avec le Muséum de NantesLes médiateurs du Muséum donnent rendez-vous aux enfants pour une valorisation du ou des livres élus Babilire 2027. L'occasion aussi de regarder la nature toute proche.",
+   "d": "10:15 - 11:00. En partenariat avec le Muséum de NantesLes médiateurs du Muséum donnent rendez-vous aux enfants pour une valorisation du ou des livres élus Babilire 2027. L'occasion aussi de regarder la nature toute proche.",
    "start": "2027-04-08",
    "end": "2027-04-08",
    "ages": [
