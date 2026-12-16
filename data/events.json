@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:55:08+00:00",
+ "generated_at": "2026-12-16T15:47:49+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -149,24 +149,6 @@
    "url": "https://openagenda.com/doulon-bottiere/events/53626051_les-lundis-imprimes-cycle-enfants",
    "lat": 47.235029,
    "lon": -1.534749
-  },
-  {
-   "n": "LE BAROMÈTRE AFFECTIF",
-   "w": "Restaurant intergénérationnel Malville - CCAS - 31 Rue de Malville, Nantes",
-   "d": "6 octobre - 16 décembre La Cie Moradi vous invite à participer à ses nouveaux laboratoires artistiques qui explorent les thèmes de l'écologie et de l'éco-anxiété : Échanges, lectures, écritures & théâtre impro. Au RIG malville 31 rue de Mal",
-   "start": "2026-10-06",
-   "end": "2026-10-06",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/breil-barberie/events/6753805_le-barometre-affectif-1546661",
-   "lat": 47.231741,
-   "lon": -1.582696
   },
   {
    "n": "Comédie familiale - \"Les parents viennent de Mars, les enfants du McDo/Chez Papa\"",
@@ -400,23 +382,6 @@
    "url": "https://openagenda.com/le-chronographe/events/39396724_visite-guidee-de-lexposition-maternites-speciale-2-3-ans",
    "lat": 47.191865,
    "lon": -1.564798
-  },
-  {
-   "n": "Jeune public - \"Gabilolo et la hotte du Père Noël\"",
-   "w": "Théâtre de Jeanne - 5 Rue des Salorges, Nantes",
-   "d": "4 novembre - 16 décembre Humour et interactivité ! Gabilolo revient à Nantes juste avant les Fêtes à la recherche de la Hotte perdue du Père Noël ! Gabilolo va enquêter auprès des fées, aidé des enfants. Théâtre d’humour interactif de Cathe",
-   "start": "2026-11-04",
-   "end": "2026-12-16",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/contributions-evenements-culturels-nantes-et-metropole-nantaise/events/41506315_jeune-public-gabilolo-et-la-hotte-du-pere-noel",
-   "lat": 47.204696,
-   "lon": -1.5757
   },
   {
    "n": "Le ciné club de Creative Maker animé par les 15 - 18 ans",
@@ -656,22 +621,6 @@
    "lon": -1.547083
   },
   {
-   "n": "Saison LU – Théâtre – Le Voyage de Kristoffer",
-   "w": "Le Lieu Unique Nantes - Quai Ferdinand Favre, Nantes",
-   "d": "15 et 16 décembre D'après Kant de Jon Fosse Seul dans son lit, Kristoffer, 8 ans, pense à l’univers infini et ça lui fait peur. À travers les pensées et les sensations de l’enfant, Émilie-Anna Maillet transforme les vertiges de l'existence ",
-   "start": "2026-12-15",
-   "end": "2026-12-16",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantesmetropole/events/47301859_saison-lu-theatre-le-voyage-de-kristoffer",
-   "lat": 47.214041,
-   "lon": -1.543097
-  },
-  {
    "n": "Après midi jeux de société à la Laetitia",
    "w": "Centre Sportif et Culturel La Laëtitia - 49 Rue Chanoine Larose, Nantes",
    "d": "Mercredi 16 décembre, 14h30 Après midi jeux de société à la Laetitia en libre accès ☕🎲 Après-midi festive à La Laetitia ! 🎉 Envie de passer un moment convivial et chaleureux ? Rejoignez-nous pour une après-midi placée sous le signe du parta",
@@ -692,7 +641,7 @@
   {
    "n": "CAPRA (une chèvre)",
    "w": "Mixt, salle Super - 49 rue du Coudray, Nantes",
-   "d": "16 - 18 décembre Spectacle Nantes CAPRA (une chèvre) Jeanne Candel Une chèvre, le dieu de la fête, une bande d’acteur·ices et un théâtre vivant. Jeanne Candel (qui a présenté la saison dernière à Mixt Le Crocodile trompeur) convoque l’enfan",
+   "d": "16 - 18 décembre Spectacle Nantes CAPRA (une chèvre) Jeanne Candel Une chèvre, le dieu de la fête, une bande d’acteur·ices et un théâtre vivant. Jeanne Candel (qui a présenté la saison dernière à Mixt Le Crocodile trompeur ) convoque l’enfa",
    "start": "2026-12-16",
    "end": "2026-12-18",
    "ages": [
@@ -772,24 +721,6 @@
    "url": "https://openagenda.com/malakoff-saint-donatien/events/25748760_festhiver-malakoff-en-fete",
    "lat": 47.214093,
    "lon": -1.530347
-  },
-  {
-   "n": "J'étais parti·e, pardon (dans un autre univers)",
-   "w": "Maison de quartier La Mano - 3 Rue Eugène Thomas, Nantes",
-   "d": "Mercredi 16 décembre, 15h00 Alors qu’elle participait à la création d’une pièce de théâtre, une classe de CM2 a disparu de la surface de la terre, purement et simplement... vers un monde parallèle. Un spectacle du Collectif MindThe Gap Alor",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantes-nord/events/3560123_jetais-partie-pardon-dans-un-autre-univers-7040374",
-   "lat": 47.261673,
-   "lon": -1.573429
   },
   {
    "n": "La Bibliothèque joue le jeu !",
@@ -1992,6 +1923,22 @@
    "url": "https://metropole.nantes.fr/infonantes/agenda/85455"
   },
   {
+   "n": "La ménagerie du château",
+   "w": "Château des Ducs de Bretagne - 4 Place Marc Elder, Nantes",
+   "d": "6 janvier - 6 mars 2027 Animation pour les 4/6 ans Les animaux jouent à cache-cache dans les salles du château. Qu’ils soient à plumes, à poils ou à écailles, aux enfants de les débusquer ! Les enfants sont confiés par les parents aux média",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "ages": [
+    "3-6",
+    "6-12"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.chateaunantes.fr/a-voir-et-a-faire/toute-la-programmation/",
+   "lat": 47.216265,
+   "lon": -1.548771
+  },
+  {
    "n": "Le Labo créatif",
    "w": "Nantes · Médiathèque Lisa Bresner",
    "d": "16:00. Un terrain de jeu pour l’imaginationDe séance en séance, construisons une cabane d'histoires et de sons. Une aventure collective pour explorateurs en herbe !",
@@ -2206,6 +2153,21 @@
    "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
+   "n": "Les dessous du coton – Animation enfants 7/11 ans",
+   "w": "Château des Ducs de Bretagne - 4 Place Marc Elder, Nantes",
+   "d": "9 janvier - 27 mars 2027 Animation enfants 7/11 ans Des matières premières venues des Antilles aux salons des familles bourgeoises de Nantes, les enfants percent les secrets de fabrication des toiles imprimées. Une mission de la plus haute ",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "ages": [
+    "6-12"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.chateaunantes.fr/a-voir-et-a-faire/toute-la-programmation/",
+   "lat": 47.216265,
+   "lon": -1.548771
+  },
+  {
    "n": "Petits acrobates",
    "w": "Nantes · Médiathèque Lisa Bresner",
    "d": "11:30. Atelier créatif avec l’illustratrice Julia WautersAvec des tampons, des pochoirs, des rouleaux, de l'encre et de la gouache, créons un décor entre abstrait et figuratif pour de petits acrobates. Chaque famille repartira avec son lepo",
@@ -2232,6 +2194,22 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
+  },
+  {
+   "n": "Visite - atelier quilling au château",
+   "w": "Château des Ducs de Bretagne - 4 Place Marc Elder, Nantes",
+   "d": "10 - 31 janvier 2027, les dimanches Atelier famille Les enfants et les adultes participent à une visite ludique et réalisent ensemble un souvenir du château dans le cadre d’un atelier quilling . Durée : 1h30 Pour adultes et enfants entre 8 ",
+   "start": "2027-01-10",
+   "end": "2027-01-31",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.chateaunantes.fr/a-voir-et-a-faire/toute-la-programmation/",
+   "lat": 47.216265,
+   "lon": -1.548771
   },
   {
    "n": "Le MiMu",
@@ -4370,6 +4348,22 @@
    "lon": -1.5757
   },
   {
+   "n": "Enquête immersive - L'arme secrète de Mercurius",
+   "w": "Château des Ducs de Bretagne - 4 Place Marc Elder, Nantes",
+   "d": "2 - 6 mars 2027 Animation enfants 9/12 ans La légende raconte qu’Anne de Bretagne aurait rencontré un mystérieux alchimiste italien en 1499. Dans le plus grand secret, il lui aurait fait une proposition qu’elle ne pouvait refuser… En fouill",
+   "start": "2027-03-02",
+   "end": "2027-03-06",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.chateaunantes.fr/a-voir-et-a-faire/toute-la-programmation/",
+   "lat": 47.216265,
+   "lon": -1.548771
+  },
+  {
    "n": "Un pied sur scène - 7-9 ans",
    "w": "Nantes · Bibliothèque Erdre-Batignolles",
    "d": "14:30. En partenariat avec la compagnie PaQ’la LuneÀ partir d’un album et à travers différents jeux, un atelier pour découvrir le théâtre en s’amusant.",
@@ -4774,6 +4768,22 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://metropole.nantes.fr/infonantes/agenda/85408"
+  },
+  {
+   "n": "À la recherche de la toile perdue – Animation enfants 4/6 ans",
+   "w": "Château des Ducs de Bretagne - 4 Place Marc Elder, Nantes",
+   "d": "10 mars - 14 avril 2027, les mercredis Animation enfants 4/6 ans Filo a perdu sa plus belle toile de coton imprimée de magnifiques motifs ! Elle devait être offerte à un personnage très important. Les enfants vont l’aider à la retrouver grâ",
+   "start": "2027-03-10",
+   "end": "2027-04-14",
+   "ages": [
+    "3-6",
+    "6-12"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.chateaunantes.fr/a-voir-et-a-faire/toute-la-programmation/",
+   "lat": 47.216265,
+   "lon": -1.548771
   },
   {
    "n": "Vous reprendrez bien un peu de clichés ?",
@@ -5314,6 +5324,21 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://metropole.nantes.fr/infonantes/agenda/85580"
+  },
+  {
+   "n": "Larguez les amarres – Animation enfants 7/11 ans",
+   "w": "Château des Ducs de Bretagne - 4 Place Marc Elder, Nantes",
+   "d": "3 et 10 avril 2027 Animation enfants 7/11 ans Au 18e siècle, les marins étaient de véritables aventuriers des mers. Pour traverser les océans, ils s’engageaient auprès d’armateurs, devaient établir leur route et surtout… surmonter leur peur",
+   "start": "2027-04-03",
+   "end": "2027-04-10",
+   "ages": [
+    "6-12"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.chateaunantes.fr/a-voir-et-a-faire/toute-la-programmation/",
+   "lat": 47.216265,
+   "lon": -1.548771
   },
   {
    "n": "Lumière(s)",
