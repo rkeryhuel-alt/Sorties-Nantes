@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:47:49+00:00",
+ "generated_at": "2026-12-17T11:26:30+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -52,24 +52,6 @@
    "url": "https://openagenda.com/contributions-evenements-culturels-nantes-et-metropole-nantaise/events/2945453_jeune-public-tambouille-and-cocotte",
    "lat": 47.204696,
    "lon": -1.5757
-  },
-  {
-   "n": "Les petit·e·s couturier·ère·s du mercredi",
-   "w": "Le 20 mille - 20 Bd Jules Verne, Nantes",
-   "d": "16 septembre - 16 décembre, certains mercredis 4 séances pour coudre un projet Laissez vos enfants venir créer leur projet de couture dans une démarche responsable en utilisant des vêtements, tissus ou mercerie de seconde main sur 4 séances",
-   "start": "2026-09-16",
-   "end": "2026-09-16",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/doulon-bottiere/events/6813202_les-petites-couturiereres-du-mercredi",
-   "lat": 47.235029,
-   "lon": -1.534749
   },
   {
    "n": "Matinées de jeu et d'éveil Toiles",
@@ -621,24 +603,6 @@
    "lon": -1.547083
   },
   {
-   "n": "Après midi jeux de société à la Laetitia",
-   "w": "Centre Sportif et Culturel La Laëtitia - 49 Rue Chanoine Larose, Nantes",
-   "d": "Mercredi 16 décembre, 14h30 Après midi jeux de société à la Laetitia en libre accès ☕🎲 Après-midi festive à La Laetitia ! 🎉 Envie de passer un moment convivial et chaleureux ? Rejoignez-nous pour une après-midi placée sous le signe du parta",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "gratuit",
-   "url": "http://www.laetitia-nantes.fr",
-   "lat": 47.231617,
-   "lon": -1.578623
-  },
-  {
    "n": "CAPRA (une chèvre)",
    "w": "Mixt, salle Super - 49 rue du Coudray, Nantes",
    "d": "16 - 18 décembre Spectacle Nantes CAPRA (une chèvre) Jeanne Candel Une chèvre, le dieu de la fête, une bande d’acteur·ices et un théâtre vivant. Jeanne Candel (qui a présenté la saison dernière à Mixt Le Crocodile trompeur ) convoque l’enfa",
@@ -657,87 +621,6 @@
    "lon": -1.542835
   },
   {
-   "n": "Contes de Noël – Librairie Aladin",
-   "w": "Librairie Aladin - 8 rue Mercoeur, Nantes",
-   "d": "Mercredi 16 décembre, 16h00 Profitez d’un moment d’enchantement avec vos enfants à travers des lectures de contes de Noël créatives et dynamiques ! Les librairies du centre-ville de Nantes, avec l'association des commerçants et artisans nan",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantesmetropole/events/93094925_contes-de-noel-librairie-aladin",
-   "lat": 47.217486,
-   "lon": -1.560198
-  },
-  {
-   "n": "Contes musicaux",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": "16:00. En partenariat avec le Conservatoire~BellevueLes classes de percussion du Conservatoire vont vous faire voyager d’un conte à l’autre ! Une lecture musicale conviviale pour toute la famille en attendant les fêtes.À partir de 5 ans",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82383"
-  },
-  {
-   "n": "Enfantines du monde",
-   "w": "Nantes · Médiathèque Luce Courville",
-   "d": "10:45. Lectures d'albums en plusieurs langues à partir de 18 mois",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82382"
-  },
-  {
-   "n": "Fest'Hiver : Malakoff en fête",
-   "w": "Maison de quartier des Haubans - 1 Bis Boulevard de Berlin, Nantes",
-   "d": "Mercredi 16 décembre, 15h00 Malakoff fête l'hiver ! La Maison des Haubans vous accueille tout l'après-midi et vous propose des ateliers créatifs, des spectacles, une friperie, des jeux, du goûter et même de la soupe. Venez vous amuser (et v",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/malakoff-saint-donatien/events/25748760_festhiver-malakoff-en-fete",
-   "lat": 47.214093,
-   "lon": -1.530347
-  },
-  {
-   "n": "La Bibliothèque joue le jeu !",
-   "w": "Nantes · Médiathèque Luce Courville",
-   "d": "14:00 - 16:00. Jeux de société en partenariat avec la ludo-biblio Accoord BoissièreEn famille, venez découvrir les jeux coups de cœur des ludothécaires.",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "payant",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82446"
-  },
-  {
    "n": "Lecture goûter en famille",
    "w": "la poissonne rit nantaise - 23, rue Voltaire 44 000 NANTES",
    "d": "16 et 19 décembre Viens profiter d'une lecture goûter en famille pour les fêtes de fin d'année GOÛTER LECTURE EN FAMILLE – Noël 2026 2 SEANCES : 16 DEC 15H _ Grignote la grenouille avec Valentine Redoules 19 DEC 16H _ Contes de noël avec An",
@@ -752,38 +635,6 @@
    "url": "https://openagenda.com/nantes-centre-ville/events/51667684_lecture-gouter-en-famille",
    "lat": 47.211557,
    "lon": -1.566793
-  },
-  {
-   "n": "Super Renard",
-   "w": "Maison de quartier Doulon - ACCOORD - 1 Rue de la Basse Chênaie, Nantes",
-   "d": "Mercredi 16 décembre, 17h30 Spectacle pour enfants Super Renard c'est un concert de chansons pour enfants qui convient bien sûr à toute la famille aussi. Un mélange de dynamisme, de poésie, de participation, d'humour et de fantaisie. Un set",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/accoord/events/8420214_super-renard-691863",
-   "lat": 47.236597,
-   "lon": -1.50812
-  },
-  {
-   "n": "❄️👻 FRISSONS D’HIVER, FRISSONS D’ANTAN ! 👻❄️",
-   "w": "Port-Boyer - 7 rue de Pornichet, 44300 Nantes",
-   "d": "Mercredi 16 décembre, 10h30 Un voyage dans le temps, entre contes, fantômes et gourmandises…🎄 Cet hiver, Mme Elsé vous invite à une journée pleine de surprises au Port-Boyer ! Cet hiver, Mme Elsé vous invite à une journée pleine de surprise",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantes-erdre/events/28586041_frissons-dhiver-frissons-dantan",
-   "lat": 47.241339,
-   "lon": -1.541409
   },
   {
    "n": "CHERS PARENTS",
