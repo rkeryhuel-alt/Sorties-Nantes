@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:26:30+00:00",
+ "generated_at": "2026-12-18T10:55:59+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -639,8 +639,8 @@
   {
    "n": "CHERS PARENTS",
    "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
-   "d": "17 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
-   "start": "2026-12-17",
+   "d": "18 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
+   "start": "2026-12-18",
    "end": "2027-01-30",
    "ages": [
     "0-3",
@@ -653,38 +653,6 @@
    "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
    "lat": 47.202277,
    "lon": -1.572656
-  },
-  {
-   "n": "Le MiMu",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
-  },
-  {
-   "n": "Le Musée-atelier de l'Imprimerie fête ses 40 ans !",
-   "w": "Musée de l'Imprimerie - 24 Quai de la Fosse, Nantes",
-   "d": "Jeudi 17 décembre, 10h00, 14h00 Dédié à l'imprimerie sous toutes ses formes, lithographie, gravure, taille douce, le MAI est à la fois un musée ouvert au public et un espace de création pour les artistes. Toutes les presses fonctionnent, de",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "gratuit",
-   "url": "https://musee-imprimerie.com/",
-   "lat": 47.210936,
-   "lon": -1.562146
   },
   {
    "n": "Dernier appel - Gaspard & Gustave - Concert familles - Saison ONPL",
@@ -1050,6 +1018,24 @@
    "url": "https://openagenda.com/nantesmetropole/events/49085781_les-rockeurs-ont-du-coeur-edition-2026",
    "lat": 47.205431,
    "lon": -1.563598
+  },
+  {
+   "n": "Marché de Noël de La Canopée – Un Noël aux couleurs du monde",
+   "w": "Jardin des Fonderies - Rue Louis Joxe, Nantes",
+   "d": "19 et 20 décembre Un Noël aux couleurs du monde : 21 artisans et créateurs, concert, DJ sets, carnaval antillais, saveurs du monde et animations pour petits et grands sous la verrière du Jardin des Fonderies à Nantes. ter par une programmat",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "gratuit",
+   "url": "https://openagenda.com/ile-de-nantes/events/85582310_marche-de-noel-de-la-canopee-un-noel-aux-couleurs-du-monde-7061236",
+   "lat": 47.20563,
+   "lon": -1.544842
   },
   {
    "n": "Un cadeau porte-bonheur",
@@ -1944,6 +1930,22 @@
    "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
+   "n": "Atelier de portage bébé par l'association Ti Nao, au cœur de la naissance",
+   "w": "Clinique Jules Verne - 2 Route de Paris, Nantes",
+   "d": "Samedi 9 janvier 2027, 10h00 Participez à un atelier portage mené par des sages femmes Venez apprendre à porter votre bébé en écharpe, en toute sécurité accompagnés par une sage-femme. Venez avec votre bébé ou votre ventre rond. Rendez vous",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.instagram.com/tinao_naissance/",
+   "lat": 47.248606,
+   "lon": -1.520026
+  },
+  {
    "n": "Atelier parent-enfants",
    "w": "Conservatoire de Nantes - 4 Rue Gaëtan Rondeau, Nantes",
    "d": "Samedi 9 janvier 2027, 14h30, 16h00 5-9 ans | A travers l’univers du spectacle \"Il reste des plumes sur le sol\" l’enfant et son parent pourront entrer dans l’univers de la création. 5-9 ans | A travers l’univers du spectacle \"Il reste des p",
@@ -2152,6 +2154,24 @@
    "url": "https://openagenda.com/bibliotheque-municipale-de-nantes/events/32126566_contes-et-comptines-du-breil-2639168",
    "lat": 47.229935,
    "lon": -1.586815
+  },
+  {
+   "n": "Dérangement des genres avec Claudine Galea et Christopher Alexander",
+   "w": "le lieu unique - quai Ferdinand Favre 44000 nantes",
+   "d": "Mercredi 13 janvier 2027, 19h30 Claudine Galea et Christopher Alexander revisitent l'écriture des relations amoureuses avec cette soirée de lectures suivies d'une discussion avec Christelle Capo-Chichi. Les deux auteur·es revisitent l’écrit",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/maison-de-la-poesie-de-nantes/events/38536206_derangement-des-genres-avec-claudine-galea-et-christopher-alexander",
+   "lat": 47.215538,
+   "lon": -1.54537
   },
   {
    "n": "Fabrik’ à Zic",
@@ -2536,6 +2556,24 @@
    "lon": -1.560066
   },
   {
+   "n": "Pool Party : DJ SET ouvert à toutes et tous !",
+   "w": "Piscine Léo Lagrange Ile Gloriette - Nantes - Rue Deurbroucq, Nantes",
+   "d": "Dimanche 17 janvier 2027, 18h00 Après l’invasion des créatures aquatiques de Pool Party, on ne sort pas tout de suite de l’eau… ou plutôt de la fête ! Dans le sillage des sirènes, tritons et autres créatures fantastiques portées par Marine ",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "http://tunantes.fr",
+   "lat": 47.209858,
+   "lon": -1.560066
+  },
+  {
    "n": "Le MiMu",
    "w": "Nantes · Médiathèque Lisa Bresner",
    "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
@@ -2655,6 +2693,23 @@
    "url": "https://www.facebook.com/1000moustaches",
    "lat": 47.207253,
    "lon": -1.559303
+  },
+  {
+   "n": "Atelier méli-mélo - PARENT/ENFANT",
+   "w": "5 rue Fenelon, entrée Place Dulcie September - 5 rue Fenelon Nantes",
+   "d": "Samedi 23 janvier 2027, 10h30 Viens réaliser ta trousse \"Burrito\" ! Pendant 1h30, tu pourras créer, imaginer et réaliser une trousse pratique et facile à utiliser au quotidien — L'objectif ? Partager un moment en famille, faire des bêtises ",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/calendrier-de-la-galerie-du-zero-dechet-nantes/events/48894406_atelier-meli-melo-parentenfant-136099",
+   "lat": 47.217125,
+   "lon": -1.553941
   },
   {
    "n": "Construction d'une cabane à histoires",
