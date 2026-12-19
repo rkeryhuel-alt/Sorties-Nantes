@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:55:59+00:00",
+ "generated_at": "2026-12-19T10:27:40+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -567,24 +567,6 @@
    "lon": -1.551513
   },
   {
-   "n": "Exposition-vente solidaire au profit d’Helyans",
-   "w": "Maison de l'Avocat - 5 mail du Front Populaire, Nantes",
-   "d": "11 - 18 décembre Une expo-vente organisée par l'Association Culturelle du Barreau de Nantes au profit d'Helyans. Du 11 au 18 décembre 2026, la Maison de l'Avocat met gracieusement son hall à disposition pour accueillir une exposition-vente ",
-   "start": "2026-12-11",
-   "end": "2026-12-18",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://www.helyans.fr/exposition-vente-solidaire/",
-   "lat": 47.206725,
-   "lon": -1.562351
-  },
-  {
    "n": "Dessiner c'est jouer ! (+ 6 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
    "d": "13 décembre 2026 - 20 juin 2027, certains dimanches Venez jouer en famille au musée. En famille, venez jouer et dessiner face aux oeuvres. Relevez les défis, crayon en main, accompagnés d’une médiatrice. Durée : 1h",
@@ -603,24 +585,6 @@
    "lon": -1.547083
   },
   {
-   "n": "CAPRA (une chèvre)",
-   "w": "Mixt, salle Super - 49 rue du Coudray, Nantes",
-   "d": "16 - 18 décembre Spectacle Nantes CAPRA (une chèvre) Jeanne Candel Une chèvre, le dieu de la fête, une bande d’acteur·ices et un théâtre vivant. Jeanne Candel (qui a présenté la saison dernière à Mixt Le Crocodile trompeur ) convoque l’enfa",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/mixt/events/37055026_capra-une-chevre-3778821",
-   "lat": 47.231354,
-   "lon": -1.542835
-  },
-  {
    "n": "Lecture goûter en famille",
    "w": "la poissonne rit nantaise - 23, rue Voltaire 44 000 NANTES",
    "d": "16 et 19 décembre Viens profiter d'une lecture goûter en famille pour les fêtes de fin d'année GOÛTER LECTURE EN FAMILLE – Noël 2026 2 SEANCES : 16 DEC 15H _ Grignote la grenouille avec Valentine Redoules 19 DEC 16H _ Contes de noël avec An",
@@ -635,123 +599,6 @@
    "url": "https://openagenda.com/nantes-centre-ville/events/51667684_lecture-gouter-en-famille",
    "lat": 47.211557,
    "lon": -1.566793
-  },
-  {
-   "n": "CHERS PARENTS",
-   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
-   "d": "18 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
-   "start": "2026-12-18",
-   "end": "2027-01-30",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
-   "lat": 47.202277,
-   "lon": -1.572656
-  },
-  {
-   "n": "Dernier appel - Gaspard & Gustave - Concert familles - Saison ONPL",
-   "w": "Conservatoire de Nantes - 4 Rue Gaëtan Rondeau, Nantes",
-   "d": "Vendredi 18 décembre, 19h00 Saison de l'Orchestre National des Pays de la Loire Concert familles \"Dernier appel\" Musique de Nicolas Dunesme (Commande de l'ONPL) Texte et illustrations : Cécile Turenne Dessins projetés sur écran Guillaume Ma",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantesmetropole/events/39425965_dernier-appel-gaspard-and-gustave-concert-familles-saison-onpl",
-   "lat": 47.207848,
-   "lon": -1.532593
-  },
-  {
-   "n": "Jeudi des Fabriques - Rions noiR : Portrait Craché",
-   "w": "La Fabrique Dervallières - 19 Rue Jean Marc Nattier, Nantes",
-   "d": "Vendredi 18 décembre, 16h00 Portrait craché est un duo père / fils théâtre /cirque homoparentalité / paternité Portrait craché est un duo père / fils théâtre /cirque homoparentalité / paternité Sous la forme d’un récit documenté issu d’une ",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://www.facebook.com/p/Fabrique-Dervalli%C3%A8res-100054518406738/?locale=fr_FR",
-   "lat": 47.224903,
-   "lon": -1.591184
-  },
-  {
-   "n": "Jeudi des Fabriques - Rions noiR : Portrait craché",
-   "w": "La Fabrique Dervallières - 19 Rue Jean Marc Nattier, Nantes",
-   "d": "Vendredi 18 décembre, 16h00 Portrait craché est un duo père / fils théâtre /cirque homoparentalité / paternité Portrait craché est un duo père / fils théâtre /cirque homoparentalité / paternité Sous la forme d’un récit documenté issu d’une ",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/les-fabriques/events/31450449_jeudi-des-fabriques-rions-noir-portrait-crache-7937244",
-   "lat": 47.224903,
-   "lon": -1.591184
-  },
-  {
-   "n": "La Maison de quartier Bottière en fête !",
-   "w": "Maison de quartier Bottière - 147 route de Sainte-Luce, Nantes",
-   "d": "Vendredi 18 décembre, 14h00 Animations, boum pour les mômes, spectacle de feu... Venez nombreux le 18 décembre ! De 14h à 18h : atelier décorations de Noël et cartes de vœux, arbre à vœux, jeux avec la ludothèque, maquillage et paillettes a",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/doulon-bottiere/events/10976908_la-maison-de-quartier-bottiere-en-fete",
-   "lat": 47.236023,
-   "lon": -1.518628
-  },
-  {
-   "n": "Labo des histoires sonores",
-   "w": "Nantes · Médiathèque Luce Courville",
-   "d": "17:30 - 19:00. Création d'une fiction sonore. Viens imaginer une histoire, enregistre son univers sonore et laisse la magie de la fiction opérer.",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82758"
-  },
-  {
-   "n": "Le MiMu",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
    "n": "Maboul de Noël 2026",
@@ -770,24 +617,6 @@
    "url": "https://openagenda.com/nantesmetropole/events/61176543_maboul-de-noel-2026",
    "lat": 47.246629,
    "lon": -1.497669
-  },
-  {
-   "n": "Soirée contes d'hiver et goûter",
-   "w": "Centre Socioculturel La Manu - ACCOORD - 1 Place de la Manu, Nantes",
-   "d": "Vendredi 18 décembre, 16h30 Pour marquer le début des vacances, retrouvons-nous autour d'un goûter convivial et de contes sur le thème de l'hiver ! ✨ Des conteuses seront présentes, pour raconter de jolies histoires, aussi bien pour les pet",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/accoord/events/20578406_soiree-contes-dhiver-et-gouter",
-   "lat": 47.220335,
-   "lon": -1.535333
   },
   {
    "n": "1, 2, 3, collectionnez ! – Visite familles au musée Dobrée",
@@ -826,24 +655,6 @@
    "lon": -1.562628
   },
   {
-   "n": "Atelier \"Les créatures cachées du sapin\" par Joel Janse van Vuuren à Bonus",
-   "w": "Collectif Bonus - 39 Rue Félix Thomas 44000 Nantes",
-   "d": "Samedi 19 décembre, 09h00 L'artiste Joel Janse van Vuuren vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des ateliers ",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/hauts-paves-saint-felix/events/83998184_atelier-les-creatures-cachees-du-sapin-par-joel-janse-van-vuuren-a-bonus",
-   "lat": 47.231355,
-   "lon": -1.552667
-  },
-  {
    "n": "Atelier « Pop-up joy » par Loona Sire à Bonus",
    "w": "Collectif Bonus - 39 Rue Félix Thomas 44000 Nantes",
    "d": "19 et 20 décembre L'artiste Loona Sire vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des ateliers de pratique artisti",
@@ -860,6 +671,24 @@
    "url": "https://openagenda.com/hauts-paves-saint-felix/events/48997965_atelier-pop-up-joy-par-loona-sire-a-bonus",
    "lat": 47.231355,
    "lon": -1.552667
+  },
+  {
+   "n": "CHERS PARENTS",
+   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
+   "d": "19 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
+   "start": "2026-12-19",
+   "end": "2027-01-30",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
+   "lat": 47.202277,
+   "lon": -1.572656
   },
   {
    "n": "Chat caché",
