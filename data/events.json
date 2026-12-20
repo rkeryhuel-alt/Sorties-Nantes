@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:27:40+00:00",
+ "generated_at": "2026-12-20T10:34:28+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -397,22 +397,6 @@
    "lon": -1.60771
   },
   {
-   "n": "Jongler avec les mots",
-   "w": "Théâtre de Poche Graslin - 5 Rue Lekain, 44000 Nantes",
-   "d": "14 novembre - 19 décembre, les samedis Jongler avec les mots, comme Raymond Devos. Genre : Spectacle pour enfants – À partir de 6 ans – Durée : 40 min Jongler avec les mots, comme Raymond Devos. C’est le pari d’Agnès et Louis qui parcours l",
-   "start": "2026-11-14",
-   "end": "2026-12-19",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/programmation-theatre-de-poche-graslin/events/17666090_jongler-avec-les-mots",
-   "lat": 47.214522,
-   "lon": -1.562875
-  },
-  {
    "n": "Le Noël des commerçants",
    "w": "Nantes (Centre ville) - Centre Ville, Nantes",
    "d": "20 novembre 2026 - 3 janvier 2027 Un centre-ville, mille idées de cadeaux ! Du 20 novembre au 3 janvier, faites le plein d’animations, de magie et d’idées cadeaux ! ⭐ Spectacle nocturne « Légendaires » : un rendez-vous à ne pas manquer ! 👕 ",
@@ -585,22 +569,6 @@
    "lon": -1.547083
   },
   {
-   "n": "Lecture goûter en famille",
-   "w": "la poissonne rit nantaise - 23, rue Voltaire 44 000 NANTES",
-   "d": "16 et 19 décembre Viens profiter d'une lecture goûter en famille pour les fêtes de fin d'année GOÛTER LECTURE EN FAMILLE – Noël 2026 2 SEANCES : 16 DEC 15H _ Grignote la grenouille avec Valentine Redoules 19 DEC 16H _ Contes de noël avec An",
-   "start": "2026-12-16",
-   "end": "2026-12-19",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantes-centre-ville/events/51667684_lecture-gouter-en-famille",
-   "lat": 47.211557,
-   "lon": -1.566793
-  },
-  {
    "n": "Maboul de Noël 2026",
    "w": "Quai des Chaps - 378 Route de Sainte Luce, Nantes",
    "d": "18 décembre 2026 - 2 janvier 2027 Maboul de Noël, c’est pas la fête classique de fin d’année. C’est décalé, chaleureux, drôle et simple ! Un grand chapiteau, un dancing magique, des spectacles, des concerts, des dj sets, une kermesse, du ca",
@@ -673,117 +641,6 @@
    "lon": -1.552667
   },
   {
-   "n": "CHERS PARENTS",
-   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
-   "d": "19 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
-   "start": "2026-12-19",
-   "end": "2027-01-30",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
-   "lat": 47.202277,
-   "lon": -1.572656
-  },
-  {
-   "n": "Chat caché",
-   "w": "Nantes · Médiathèque Jacques Demy",
-   "d": "11:00. Par la Compagnie Davaï !Un chat, des papillons multicolores, des fourmis, des oiseaux… Adapté du livre de Natalie Tual, ce spectacle musical emmène les plus petits à la découverte des trésors du jardin.",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82360"
-  },
-  {
-   "n": "Ciné-surprise",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": "15:00. Votez parmi une sélection de films pour celui que vous souhaitez découvrir, puis assistez à sa projection. À partir de 6 ans",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82419"
-  },
-  {
-   "n": "Conte, raconte",
-   "w": "Nantes · Médiathèque Floresca Guépin",
-   "d": "11:00. Lectures d'albums à partir de 4 ans",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82381"
-  },
-  {
-   "n": "Dérive : concert-récit sur les traces d’Ulysse",
-   "w": "Nantes · Médiathèque Floresca Guépin",
-   "d": "16:00. Par Morgane Labbe et Claire LaurentEmbarquez pour cette grande épopée aux accents d'aujourd'hui, où l'on croise les personnages écorchés de l'Odyssée : un cyclope blessé par les préjugés, une magicienne souillée, des sirènes en écran",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82803"
-  },
-  {
-   "n": "Enfantines",
-   "w": "Nantes · Bibliothèque de la Manufacture",
-   "d": "11:00. Lectures d'albums à partir de 18 mois",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82361"
-  },
-  {
-   "n": "Enfantines",
-   "w": "Bibliothèque de la Manufacture - 6 Cour Jules Durand 44000 Nantes",
-   "d": "Samedi 19 décembre, 11h00 Lectures d'albums à partir de 18 mois Lectures d'albums à partir de 18 mois",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/bibliotheque-municipale-de-nantes/events/59671353_enfantines-3404275",
-   "lat": 47.21998,
-   "lon": -1.536201
-  },
-  {
    "n": "Jeune public - \"Lucie et la promesse de Noël\"",
    "w": "Théâtre de Jeanne - 5 Rue des Salorges, Nantes",
    "d": "19 décembre 2026 - 3 janvier 2027 Poésie, humour et chansons ! Une petite fée chargée de distribuer les cadeaux de Noël va sillonner le monde à travers contes et légendes afin de trouver quelqu’un pour lui succéder. Conte théâtralisé et mus",
@@ -798,20 +655,6 @@
    "url": "https://openagenda.com/contributions-evenements-culturels-nantes-et-metropole-nantaise/events/38524336_jeune-public-lucie-et-la-promesse-de-noel",
    "lat": 47.204696,
    "lon": -1.5757
-  },
-  {
-   "n": "Le MiMu",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
    "n": "Le Voyage en Hiver 2026 – Noël aux Nefs",
@@ -829,24 +672,6 @@
    "url": "https://www.levoyageanantes.fr/evenements/le-voyage-en-hiver/",
    "lat": 47.205488,
    "lon": -1.563575
-  },
-  {
-   "n": "Les Rockeurs ont du cœur – Édition 2026",
-   "w": "La Fabrique Ile de Nantes - Stereolux - 4 Boulevard Léon Bureau",
-   "d": "Samedi 19 décembre, 19h00 La 39e édition des Rockeurs ont du cœur vous donne rendez-vous le samedi 19 décembre à Stereolux. Des centaines de milliers de jouets collectés dans plus d’une vingtaine de villes en France, et toute la générosité ",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantesmetropole/events/49085781_les-rockeurs-ont-du-coeur-edition-2026",
-   "lat": 47.205431,
-   "lon": -1.563598
   },
   {
    "n": "Marché de Noël de La Canopée – Un Noël aux couleurs du monde",
@@ -883,6 +708,24 @@
    "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/50232257_un-cadeau-porte-bonheur",
    "lat": 47.216581,
    "lon": -1.551474
+  },
+  {
+   "n": "CHERS PARENTS",
+   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
+   "d": "20 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
+   "start": "2026-12-20",
+   "end": "2027-01-30",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
+   "lat": 47.202277,
+   "lon": -1.572656
   },
   {
    "n": "Le MiMu",
