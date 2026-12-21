@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:34:28+00:00",
+ "generated_at": "2026-12-21T12:34:29+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -623,24 +623,6 @@
    "lon": -1.562628
   },
   {
-   "n": "Atelier « Pop-up joy » par Loona Sire à Bonus",
-   "w": "Collectif Bonus - 39 Rue Félix Thomas 44000 Nantes",
-   "d": "19 et 20 décembre L'artiste Loona Sire vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des ateliers de pratique artisti",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/hauts-paves-saint-felix/events/48997965_atelier-pop-up-joy-par-loona-sire-a-bonus",
-   "lat": 47.231355,
-   "lon": -1.552667
-  },
-  {
    "n": "Jeune public - \"Lucie et la promesse de Noël\"",
    "w": "Théâtre de Jeanne - 5 Rue des Salorges, Nantes",
    "d": "19 décembre 2026 - 3 janvier 2027 Poésie, humour et chansons ! Une petite fée chargée de distribuer les cadeaux de Noël va sillonner le monde à travers contes et légendes afin de trouver quelqu’un pour lui succéder. Conte théâtralisé et mus",
@@ -674,24 +656,6 @@
    "lon": -1.563575
   },
   {
-   "n": "Marché de Noël de La Canopée – Un Noël aux couleurs du monde",
-   "w": "Jardin des Fonderies - Rue Louis Joxe, Nantes",
-   "d": "19 et 20 décembre Un Noël aux couleurs du monde : 21 artisans et créateurs, concert, DJ sets, carnaval antillais, saveurs du monde et animations pour petits et grands sous la verrière du Jardin des Fonderies à Nantes. ter par une programmat",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "gratuit",
-   "url": "https://openagenda.com/ile-de-nantes/events/85582310_marche-de-noel-de-la-canopee-un-noel-aux-couleurs-du-monde-7061236",
-   "lat": 47.20563,
-   "lon": -1.544842
-  },
-  {
    "n": "Un cadeau porte-bonheur",
    "w": "La Compagnie du Café-Théâtre - 6 rue des Carmélites, 44000 Nantes",
    "d": "19 - 23 décembre Un cadeau porte-bonheur, spectacle jeune public de Noël du 19 au 23 décembre 2026 à Nantes, à La Compagnie du Café-Théâtre. Un cadeau porte-bonheur, spectacle jeune public de Noël du 19 au 23 décembre 2026 à Nantes, à La Co",
@@ -708,56 +672,6 @@
    "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/50232257_un-cadeau-porte-bonheur",
    "lat": 47.216581,
    "lon": -1.551474
-  },
-  {
-   "n": "CHERS PARENTS",
-   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
-   "d": "20 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
-   "start": "2026-12-20",
-   "end": "2027-01-30",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
-   "lat": 47.202277,
-   "lon": -1.572656
-  },
-  {
-   "n": "Le MiMu",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
-  },
-  {
-   "n": "Les incontournables (+ 7 ans)",
-   "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
-   "d": "Dimanche 20 décembre, 15h00 Une visite guidée à faire en famille Rejoignez-nous pour une visite adaptée aux grands et aux petits à la découverte des tableaux de Georges de la Tour, Ingres, Claude Monet, etc. Durée : 1h",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/musees-arts-nantes/events/53543848_les-incontournables-7-ans-2048776",
-   "lat": 47.219278,
-   "lon": -1.547083
   },
   {
    "n": "Atelier \"Imagine et construis ta cité\" par Marie Aerts à Bonus",
@@ -964,6 +878,24 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=les-rendez-vous-du-jeu-video-a-lisa-bresner"
+  },
+  {
+   "n": "CHERS PARENTS",
+   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
+   "d": "24 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
+   "start": "2026-12-24",
+   "end": "2027-01-30",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
+   "lat": 47.202277,
+   "lon": -1.572656
   },
   {
    "n": "Le MiMu",
@@ -4066,6 +3998,23 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://metropole.nantes.fr/infonantes/agenda/85657"
+  },
+  {
+   "n": "La Grimm Académie",
+   "w": "Maison de quartier Doulon - ACCOORD - 1 Rue de la Basse Chênaie, Nantes",
+   "d": "Mercredi 3 mars 2027, 15h00 Bienvenue dans une école où l’on étudie les créatures magiques, les sorcières et tout ce qui sort de l’ordinaire. Votre professeur, Hansel Grimm, revisite les contes de notre enfance avec humour et en chansons. S",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/accoord/events/67236409_la-grimm-academie-6037918",
+   "lat": 47.236597,
+   "lon": -1.50812
   },
   {
    "n": "Rayogrammes (+ 6 ans)",
