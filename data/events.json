@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T12:34:29+00:00",
+ "generated_at": "2026-12-22T12:24:03+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -692,20 +692,6 @@
    "lon": -1.552667
   },
   {
-   "n": "Le MiMu",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
-  },
-  {
    "n": "Stages artistiques des vacances de Noël 2026 à l'atelier O Pigmentée",
    "w": "Atelier d'Arts Plastiques O Pigmentée - 18 rue Capitaine Corhumel, Nantes",
    "d": "21 - 30 décembre Ateliers d'arts plastiques et d'éveil musical à la carte pour les 4-11 ans 📅 Du 21 au 23 et du 28 au 30 décembre 2026 Offrez à vos enfants une parenthèse créative pendant les vacances ! Au programme : arts plastiques (dessi",
@@ -720,24 +706,6 @@
    "url": "https://www.atelieropigmentee.com/stages-vacances",
    "lat": 47.218886,
    "lon": -1.56271
-  },
-  {
-   "n": "Atelier \"Doux flocons\" par Loona Sire à Bonus",
-   "w": "Collectif Bonus - 39 Rue Félix Thomas 44000 Nantes",
-   "d": "Mardi 22 décembre, 10h00 L'artiste Loona Sire vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des ateliers de pratique ",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/hauts-paves-saint-felix/events/25652670_atelier-doux-flocons-par-loona-sire-a-bonus",
-   "lat": 47.231355,
-   "lon": -1.552667
   },
   {
    "n": "Atelier \"Ton monument\" par Marie Aerts à Bonus",
@@ -756,21 +724,6 @@
    "url": "https://openagenda.com/hauts-paves-saint-felix/events/23222044_atelier-ton-monument-par-marie-aerts-a-bonus-6075192",
    "lat": 47.231355,
    "lon": -1.552667
-  },
-  {
-   "n": "Conte, raconte",
-   "w": "Nantes · Médiathèque Luce Courville",
-   "d": "16:30. Lectures d'albums à partir de 4 ans",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82384"
   },
   {
    "n": "Le MiMu",
@@ -850,20 +803,6 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
-  },
-  {
-   "n": "Les rendez-vous du jeu vidéo",
-   "w": "Nantes · Médiathèque Luce Courville",
-   "d": "14:00 - 17:30. En partenariat avec Nantes EsportVenez tester des jeux vidéo et défier d’autres joueurs à travers des matchs sur consoles et tablettes.Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À par",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82447"
   },
   {
    "n": "Les rendez-vous du jeu vidéo",
@@ -1733,6 +1672,7 @@
    "start": "2027-01-13",
    "end": "2027-01-13",
    "ages": [
+    "0-3",
     "3-6",
     "6-12",
     "12+"
@@ -2332,7 +2272,7 @@
   {
    "n": "Contes à jouer",
    "w": "Nantes · Médiathèque Jacques Demy",
-   "d": "17:00 - 18:30. Inspiré du livre-jeu Contes à jouer (Albin Michel Jeunesse, 2018), cet atelier invite les enfants à plonger dans l'univers merveilleux des contes. Ils imaginent et créent personnages, animaux et éléments de décors. Chacun dis",
+   "d": "17:00 - 18:30. Atelier créatif animé par Julia SpiersInspiré du livre-jeu Contes à jouer, cet atelier invite les enfants à plonger dans l'univers merveilleux des contes. Ils imaginent et créent personnages, animaux et éléments de décors. Ch",
    "start": "2027-01-23",
    "end": "2027-01-23",
    "ages": [
@@ -2435,7 +2375,7 @@
   {
    "n": "Les histoires à dormir debout de Julia",
    "w": "Nantes · Médiathèque Jacques Demy",
-   "d": "17:00 - 18:00. En parallèle de son atelier, venez écouter les histoires de Julia Spiers et surtout admirer ses illustrations uniques et douces à l’aquarelle japonaise.",
+   "d": "17:00 - 18:00. En parallèle de son atelier, écoutez les histoires de Julia Spiers et admirez ses illustrations uniques et douces à l’aquarelle japonaise.",
    "start": "2027-01-23",
    "end": "2027-01-23",
    "ages": [
@@ -2451,7 +2391,7 @@
   {
    "n": "Les rendez-vous du jeu vidéo",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "17:00 - 18:30. En partenariat avec Nantes EsportVenez tester des jeux vidéo et défier d’autres joueurs à travers des matchs sur consoles et tablettes.Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À par",
+   "d": "17:00 - 18:30. En partenariat avec Nantes EsportTestez des jeux vidéo et défiez d’autres joueurs à travers des matchs sur consoles et tablettes.Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À partir de",
    "start": "2027-01-23",
    "end": "2027-01-23",
    "ages": [
@@ -2692,7 +2632,7 @@
   {
    "n": "Moustique et bout d’ficelle",
    "w": "Nantes · Bibliothèque Erdre-Batignolles",
-   "d": "16:30. Par la compagnie L’Équinoxe/Wagon LuneUne limace qui passe, un hérisson dans les buissons, et toujours ce moustique qui vient embêter Armand Chapo. Décidément, jamais fatigué ce moustique ! Un spectacle musical poétique, joyeux, inte",
+   "d": "16:30. Par la compagnie Le Wagon LuneUne limace qui passe, un hérisson dans les buissons, et toujours ce moustique qui vient embêter Armand Chapo. Décidément, jamais fatigué ce moustique ! Un spectacle musical poétique, joyeux, interactif e",
    "start": "2027-01-30",
    "end": "2027-01-30",
    "ages": [
@@ -2980,6 +2920,7 @@
    "start": "2027-02-10",
    "end": "2027-02-10",
    "ages": [
+    "0-3",
     "3-6",
     "6-12",
     "12+"
@@ -3073,7 +3014,7 @@
   {
    "n": "Les rendez-vous du jeu vidéo",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "14:00 - 17:30. En partenariat avec Nantes EsportVenez tester des jeux vidéo et défier d’autres joueurs à travers des matchs sur consoles et tablettes.Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À par",
+   "d": "14:00 - 17:30. En partenariat avec Nantes EsportTestez des jeux vidéo et défiez d’autres joueurs à travers des matchs sur consoles et tablettes.Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À partir de",
    "start": "2027-02-10",
    "end": "2027-02-10",
    "ages": [
@@ -3254,7 +3195,7 @@
    ],
    "lieu": "int",
    "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85438"
+   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=decouverte-instrumentale-mediatheque-luce-courville"
   },
   {
    "n": "Le MiMu",
@@ -3308,20 +3249,6 @@
    "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
    "start": "2027-02-14",
    "end": "2027-02-14",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
-  },
-  {
-   "n": "Le MiMu",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
-   "start": "2027-02-15",
-   "end": "2027-02-15",
    "ages": [
     "0-3",
     "3-6"
@@ -3669,7 +3596,7 @@
   {
    "n": "Un pied sur scène - 4-6 ans",
    "w": "Nantes · Bibliothèque Erdre-Batignolles",
-   "d": "15:00. En partenariat avec la compagnie PaQ’la LuneÀ partir d’un album et à travers différents jeux, un atelier pour découvrir le théâtre en s’amusant.",
+   "d": "15:00. En partenariat avec l'association PaQ’la LuneÀ partir d’un album et à travers différents jeux, un atelier pour découvrir le théâtre en s’amusant.",
    "start": "2027-02-23",
    "end": "2027-02-23",
    "ages": [
@@ -3713,20 +3640,6 @@
   },
   {
    "n": "Les rendez-vous du jeu vidéo",
-   "w": "Nantes · Médiathèque Luce Courville",
-   "d": "14:00 - 17:30. En partenariat avec Nantes EsportVenez tester des jeux vidéo et défier d’autres joueurs à travers des matchs sur consoles et tablettes.Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À par",
-   "start": "2027-02-24",
-   "end": "2027-02-24",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85631"
-  },
-  {
-   "n": "Les rendez-vous du jeu vidéo",
    "w": "Nantes · Médiathèque Lisa Bresner",
    "d": "16:00 - 18:00. Découverte de jeux vidéo sur grand écran. À partir de 9 ans",
    "start": "2027-02-24",
@@ -3738,6 +3651,20 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://metropole.nantes.fr/infonantes/agenda/85632"
+  },
+  {
+   "n": "Les rendez-vous du jeu vidéo",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "14:00 - 17:30. En partenariat avec Nantes EsportTestez des jeux vidéo et défiez d’autres joueurs à travers des matchs sur consoles et tablettes.Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À partir de",
+   "start": "2027-02-24",
+   "end": "2027-02-24",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85631"
   },
   {
    "n": "Où sont passés les animaux ? (+ 4 ans)",
@@ -3876,7 +3803,7 @@
   {
    "n": "Un pied sur scène - 7-9 ans",
    "w": "Nantes · Bibliothèque Erdre-Batignolles",
-   "d": "14:30. En partenariat avec la compagnie PaQ’la LuneÀ partir d’un album et à travers différents jeux, un atelier pour découvrir le théâtre en s’amusant.",
+   "d": "14:30. En partenariat avec l'association PaQ’la LuneÀ partir d’un album et à travers différents jeux, un atelier pour découvrir le théâtre en s’amusant.",
    "start": "2027-03-02",
    "end": "2027-03-02",
    "ages": [
@@ -3889,7 +3816,7 @@
   {
    "n": "Un pied sur scène - à partir de 10 ans",
    "w": "Nantes · Bibliothèque Erdre-Batignolles",
-   "d": "16:30. En partenariat avec la compagnie PaQ’la LuneÀ partir d’un album et à travers différents jeux, un atelier pour découvrir le théâtre en s’amusant.",
+   "d": "16:30. En partenariat avec l'association PaQ’la LuneÀ partir d’un album et à travers différents jeux, un atelier pour découvrir le théâtre en s’amusant.",
    "start": "2027-03-02",
    "end": "2027-03-02",
    "ages": [
@@ -3903,7 +3830,7 @@
   {
    "n": "Vous reprendrez bien un peu de clichés ?",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition spécifiquement pensée pour le public adolescent, invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans no",
    "start": "2027-03-02",
    "end": "2027-03-02",
    "ages": [
@@ -3915,7 +3842,7 @@
    "url": "https://metropole.nantes.fr/infonantes/agenda/85408"
   },
   {
-   "n": "Atelier",
+   "n": "Atelier sur les stéréotypes de genre",
    "w": "Nantes · Médiathèque Luce Courville",
    "d": "16:30 - 18:30. Animé par l’association DisQutonsUn temps pour échanger, réfléchir et déconstruire les stéréotypes de genre.",
    "start": "2027-03-03",
@@ -3930,20 +3857,6 @@
   },
   {
    "n": "Babilire - Lectures des albums",
-   "w": "Nantes · Médiathèque Luce Courville",
-   "d": "10:45. Lire c’est bon pour les bébés ! Tel est le slogan du festival Babilire qui met à l’honneur les albums pour les enfants de moins de 3 ans. Quatre albums sont sélectionnés pour cette édition, sur le thèmes des animaux : Là ! de Françoi",
-   "start": "2027-03-03",
-   "end": "2027-03-03",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85415"
-  },
-  {
-   "n": "Babilire - Lectures des albums",
    "w": "Nantes · Médiathèque Lisa Bresner",
    "d": "10:30. Lire c’est bon pour les bébés ! Tel est le slogan du festival Babilire qui met à l’honneur les albums pour les enfants de moins de 3 ans. Quatre albums sont sélectionnés pour cette édition, sur le thèmes des animaux : Là ! de Françoi",
    "start": "2027-03-03",
@@ -3955,6 +3868,20 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://metropole.nantes.fr/infonantes/agenda/85414"
+  },
+  {
+   "n": "Babilire - Lectures des albums",
+   "w": "Nantes · Médiathèque Luce Courville",
+   "d": "10:45. Lire c’est bon pour les bébés ! Tel est le slogan du festival Babilire qui met à l’honneur les albums pour les enfants de moins de 3 ans. Quatre albums sont sélectionnés pour cette édition, sur le thèmes des animaux : Là ! de Françoi",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "ages": [
+    "0-3",
+    "3-6"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85415"
   },
   {
    "n": "Babilire - Lectures des albums",
@@ -4037,7 +3964,7 @@
   {
    "n": "Vous reprendrez bien un peu de clichés ?",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition spécifiquement pensée pour le public adolescent, invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans no",
    "start": "2027-03-03",
    "end": "2027-03-03",
    "ages": [
@@ -4051,7 +3978,7 @@
   {
    "n": "Vous reprendrez bien un peu de clichés ?",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition spécifiquement pensée pour le public adolescent, invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans no",
    "start": "2027-03-04",
    "end": "2027-03-04",
    "ages": [
@@ -4065,7 +3992,7 @@
   {
    "n": "Vous reprendrez bien un peu de clichés ?",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition spécifiquement pensée pour le public adolescent, invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans no",
    "start": "2027-03-05",
    "end": "2027-03-05",
    "ages": [
@@ -4150,9 +4077,25 @@
    "lon": -1.542811
   },
   {
+   "n": "Visite famille et atelier - Aborder la question de l’égalité fille-garçon en famille",
+   "w": "Château des Ducs de Bretagne - 4 Place Marc Elder, Nantes",
+   "d": "6 et 7 mars 2027 Visite du musée suivie d’un atelier avec l’association IKi IKi de 1h. Visite du musée suivie d’un atelier avec l’ association IKi IKi de 1h. Au musée, en écho à la Journée internationale des droits de femmes (8 mars 2027) L",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "ages": [
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.chateaunantes.fr/a-voir-et-a-faire/toute-la-programmation/",
+   "lat": 47.216265,
+   "lon": -1.548771
+  },
+  {
    "n": "Vous reprendrez bien un peu de clichés ?",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition spécifiquement pensée pour le public adolescent, invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans no",
    "start": "2027-03-06",
    "end": "2027-03-06",
    "ages": [
@@ -4166,7 +4109,7 @@
   {
    "n": "Vous reprendrez bien un peu de clichés ?",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition spécifiquement pensée pour le public adolescent, invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans no",
    "start": "2027-03-07",
    "end": "2027-03-07",
    "ages": [
@@ -4180,7 +4123,7 @@
   {
    "n": "Vous reprendrez bien un peu de clichés ?",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition spécifiquement pensée pour le public adolescent, invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans no",
    "start": "2027-03-08",
    "end": "2027-03-08",
    "ages": [
@@ -4212,7 +4155,7 @@
   {
    "n": "Vous reprendrez bien un peu de clichés ?",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition spécifiquement pensée pour le public adolescent, invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans no",
    "start": "2027-03-09",
    "end": "2027-03-09",
    "ages": [
@@ -4222,6 +4165,22 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://metropole.nantes.fr/infonantes/agenda/85408"
+  },
+  {
+   "n": "Babilire - Chouette !",
+   "w": "Nantes · Bibliothèque Erdre-Batignolles",
+   "d": "10:30 - 11:30. Spectacle bilingue LSF / français oral par la compagnie Paroles de LutinsÉlodie Grenson et Lydwine Le Baut vous emmènent pour un voyage au pays des animaux autour des quatre albums jeunesse sélectionnés, quatre histoires à dé",
+   "start": "2027-03-10",
+   "end": "2027-03-10",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85418"
   },
   {
    "n": "Babilire - Lectures des albums",
@@ -4236,22 +4195,6 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://metropole.nantes.fr/infonantes/agenda/85410"
-  },
-  {
-   "n": "Chouette !",
-   "w": "Nantes · Bibliothèque Erdre-Batignolles",
-   "d": "10:30 - 11:30. Spectacle bilingue LSF / français oral par la compagnie Paroles de LutinsÉlodie Grenson et Lydwine Le Baut vous emmènent pour un voyage au pays des animaux autour des quatre albums jeunesse sélectionnés, quatre histoires à dé",
-   "start": "2027-03-10",
-   "end": "2027-03-10",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85418"
   },
   {
    "n": "Conte, raconte",
@@ -4285,7 +4228,7 @@
   {
    "n": "Vous reprendrez bien un peu de clichés ?",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition spécifiquement pensée pour le public adolescent, invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans no",
    "start": "2027-03-10",
    "end": "2027-03-10",
    "ages": [
@@ -4315,7 +4258,7 @@
   {
    "n": "Vous reprendrez bien un peu de clichés ?",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition spécifiquement pensée pour le public adolescent, invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans no",
    "start": "2027-03-11",
    "end": "2027-03-11",
    "ages": [
@@ -4343,7 +4286,7 @@
   {
    "n": "Vous reprendrez bien un peu de clichés ?",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition spécifiquement pensée pour le public adolescent, invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans no",
    "start": "2027-03-12",
    "end": "2027-03-12",
    "ages": [
@@ -4372,7 +4315,7 @@
   {
    "n": "Vous reprendrez bien un peu de clichés ?",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans notre société. Les jeunes sont ainsi invités à réfl",
+   "d": "09:00 - 20:00. Exposition de l’association DisQutonsÀ travers une série de panneaux, cette exposition spécifiquement pensée pour le public adolescent, invite à la réflexion et à la discussion sur les rôles de genre et leur influence dans no",
    "start": "2027-03-13",
    "end": "2027-03-13",
    "ages": [
@@ -4384,9 +4327,9 @@
    "url": "https://metropole.nantes.fr/infonantes/agenda/85408"
   },
   {
-   "n": "Chouette !",
+   "n": "Babilire - Chouette !",
    "w": "Nantes · Médiathèque Floresca Guépin",
-   "d": "10:30 - 11:15. Spectacle bilingue LSF / français oral par la compagnie Paroles de LutinsÉlodie Grenson et Lydwine Le Baut vous emmènent pour un voyage au pays des animaux autour des quatre albums jeunesse sélectionnés, quatre histoires à dé",
+   "d": "11:30 - 12:15. Spectacle bilingue LSF / français oral par la compagnie Paroles de LutinsÉlodie Grenson et Lydwine Le Baut vous emmènent pour un voyage au pays des animaux autour des quatre albums jeunesse sélectionnés, quatre histoires à dé",
    "start": "2027-03-17",
    "end": "2027-03-17",
    "ages": [
@@ -4400,7 +4343,7 @@
    "url": "https://metropole.nantes.fr/infonantes/agenda/85419"
   },
   {
-   "n": "Chouette !",
+   "n": "Babilire - Chouette !",
    "w": "Nantes · Médiathèque Luce Courville",
    "d": "16:30. Spectacle bilingue LSF / français oral par la compagnie Paroles de LutinsÉlodie Grenson et Lydwine Le Baut vous emmènent pour un voyage au pays des animaux autour des quatre albums jeunesse sélectionnés, quatre histoires à découvrir,",
    "start": "2027-03-17",
@@ -4482,9 +4425,9 @@
    "lon": -1.572656
   },
   {
-   "n": "À la rencontre du Conservatoire de Bellevue : Atelier participatif percussion",
+   "n": "À la rencontre du Conservatoire de Bellevue : Atelier participatif percussions",
    "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": "17:30. Installée au cœur du quartier, l’antenne bellevusienne du Conservatoire de Nantes sort de ses murs pour faire résonner ses multiples talents. L’occasion de (re)découvrir son offre d’activité et, pourquoi pas, de vous inscrire à l’une",
+   "d": "17:30. Installée au cœur du quartier, l’antenne bellevusienne du Conservatoire de Nantes sort de ses murs pour faire résonner ses multiples talents. L’occasion de (re)découvrir son offre d’activités et, pourquoi pas, de vous inscrire à l’un",
    "start": "2027-03-17",
    "end": "2027-03-17",
    "ages": [
@@ -4508,6 +4451,22 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://metropole.nantes.fr/infonantes/agenda/85443"
+  },
+  {
+   "n": "Babilire - Chouette !",
+   "w": "Nantes · Médiathèque Lisa Bresner",
+   "d": "16:00. Spectacle bilingue LSF / français oral par la compagnie Paroles de LutinsÉlodie Grenson et Lydwine Le Baut vous emmènent pour un voyage au pays des animaux autour des quatre albums jeunesse sélectionnés, quatre histoires à découvrir,",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85424"
   },
   {
    "n": "Babilire - Lectures des albums",
@@ -4538,9 +4497,25 @@
    "url": "https://metropole.nantes.fr/infonantes/agenda/85423"
   },
   {
+   "n": "Babilire - Raconte-moi une histoire en musique",
+   "w": "Nantes · Médiathèque Jacques Demy",
+   "d": "10:30 - 11:00. Lecture musicale en partenariat avec le Conservatoire de NantesLes élèves de la classe de harpe du Conservatoire proposent un voyage musical à travers les 4 albums sélectionnés de Babilire.",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://metropole.nantes.fr/infonantes/agenda/85421"
+  },
+  {
    "n": "Chantons en famille !",
    "w": "Nantes · Médiathèque Floresca Guépin",
-   "d": "11:30. En partenariat avec le Conservatoire de NantesPréparez-vous à écouter, reconnaître puis chanter, accompagnés par les élèves trombonistes du Conservatoire, qui viennent faire passer un blind-test au public des tout-petits, accompagnés",
+   "d": "11:30. En partenariat avec le Conservatoire de NantesUn blind test/karaoké pour les tout-petits et leurs parents pour jouer et chanter avec les élèves trombonistes du Conservatoire de Nantes. Comptines, chansons traditionnelles et canons, c",
    "start": "2027-03-20",
    "end": "2027-03-20",
    "ages": [
@@ -4552,22 +4527,6 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://metropole.nantes.fr/infonantes/agenda/85448"
-  },
-  {
-   "n": "Chouette !",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": "16:00. Spectacle bilingue LSF / français oral par la compagnie Paroles de LutinsÉlodie Grenson et Lydwine Le Baut vous emmènent pour un voyage au pays des animaux autour des quatre albums jeunesse sélectionnés, quatre histoires à découvrir,",
-   "start": "2027-03-20",
-   "end": "2027-03-20",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85424"
   },
   {
    "n": "Découverte instrumentale",
@@ -4601,22 +4560,6 @@
    "url": "https://openagenda.com/nantesmetropole/events/53506162_guillaume-fosko-daron-fragile",
    "lat": 47.206063,
    "lon": -1.542666
-  },
-  {
-   "n": "Raconte-moi une histoire en musique",
-   "w": "Nantes · Médiathèque Jacques Demy",
-   "d": "11:15 - 11:45. Lecture musicale en partenariat avec le Conservatoire de NantesLes élèves de la classe de harpe du Conservatoire vous proposent un voyage musical à travers les 4 albums sélectionnés de Babilire.",
-   "start": "2027-03-20",
-   "end": "2027-03-20",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85421"
   },
   {
    "n": "Viens, douce mort",
@@ -4653,6 +4596,24 @@
    "url": "https://openagenda.com/sports-a-nantes/events/34700012_odyssea-nantes-2027",
    "lat": 47.218135,
    "lon": -1.548884
+  },
+  {
+   "n": "AVEC OU SANS | Cies Quand j'étais petit·e x Des Buveurs d'eau",
+   "w": "Théâtre Francine Vasse - 18 rue Colbert 44000 Nantes",
+   "d": "Mardi 23 mars 2027, 20h00 En entrant dans l’intime, AVEC OU SANS met en lumière la complexité de la notion de (non) maternité, à travers une mosaïque d'histoires. Riches d’une trentaine d’entretiens de femmes, les compagnies Quand j’étais p",
+   "start": "2027-03-23",
+   "end": "2027-03-23",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/theatre-francine-vasse-les-laboratoires-vivants/events/45354393_avec-ou-sans-or-cies-quand-jetais-petite-x-des-buveurs-deau",
+   "lat": 47.215647,
+   "lon": -1.568918
   },
   {
    "n": "Greg Petras",
@@ -4703,7 +4664,7 @@
   {
    "n": "Le printemps des poètes",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "16:00 - 19:00. Atelier créatifVenez rencontrer Axel Sourisseau autour de sa démarche créative. Une exploration littéraire et graphique, à l'aide d'anciennes cartes géographiques et d'inscriptions mystérieuses. Chants et légendes imprègnent ",
+   "d": "16:00 - 19:00. Atelier créatifUne rencontre avec Axel Sourisseau autour de sa démarche créative. Une exploration littéraire et graphique, à l'aide d'anciennes cartes géographiques et d'inscriptions mystérieuses. Chants et légendes imprègnen",
    "start": "2027-03-24",
    "end": "2027-03-24",
    "ages": [
@@ -4717,7 +4678,7 @@
   {
    "n": "Les rendez-vous du jeu vidéo",
    "w": "Nantes · Médiathèque Luce Courville",
-   "d": "14:00 - 17:30. En partenariat avec Nantes EsportVenez tester des jeux vidéo et défier d’autres joueurs à travers des matchs sur consoles et tablettes.Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À par",
+   "d": "14:00 - 17:30. En partenariat avec Nantes EsportTestez des jeux vidéo et défiez d’autres joueurs à travers des matchs sur consoles et tablettes.Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À partir de",
    "start": "2027-03-24",
    "end": "2027-03-24",
    "ages": [
@@ -4823,7 +4784,7 @@
    "lon": -1.551474
   },
   {
-   "n": "Chouette !",
+   "n": "Babilire - Chouette !",
    "w": "Nantes · Médiathèque Jacques Demy",
    "d": "11:30. Spectacle bilingue LSF / français oral par la compagnie Paroles de LutinsÉlodie Grenson et Lydwine Le Baut vous emmènent pour un voyage au pays des animaux autour des quatre albums jeunesse sélectionnés, quatre histoires à découvrir,",
    "start": "2027-04-03",
@@ -4840,7 +4801,7 @@
   },
   {
    "n": "Imperceptible – Conversation partagée",
-   "w": "Nantes · Médiathèque Luce Courville",
+   "w": "Nantes · Médiathèque Jacques Demy",
    "d": "16:00. Théâtre et chimieEn partenariat avec le TU Nantes, dans le cadre du festival IDÉAL, arts vivants, sciences et essais.À travers des expériences directes et des récits historiques, Yann Pellegrin et Jean Le Peltier explorent le décalag",
    "start": "2027-04-03",
    "end": "2027-04-03",
@@ -4898,6 +4859,22 @@
    "lon": -1.547083
   },
   {
+   "n": "Babilire prend l’air",
+   "w": "Nantes · Bibliothèques de Nantes",
+   "d": "10:15 - 11:00. En partenariat avec le Muséum de NantesLes médiateurs du Muséum donnent rendez-vous aux enfants pour une valorisation de la sélection Babilire 2027. L'occasion aussi de regarder la nature toute proche.",
+   "start": "2027-04-07",
+   "end": "2027-04-07",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "int",
+   "prix": "gratuit",
+   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=babilire-prend-lair"
+  },
+  {
    "n": "Du matin au soir (2/4 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
    "d": "7 avril - 16 juin 2027, certains mercredis Visite guidée en famille Le musée propose aux enfants de 2 à 4 ans, accompagnés de leur assistante maternelle ou de leur famille, une première découverte des espaces et des collections, tout en dou",
@@ -4914,20 +4891,22 @@
    "lon": -1.547083
   },
   {
-   "n": "Babilire prend l’air",
-   "w": "Nantes · Bibliothèques de Nantes",
-   "d": "10:15 - 11:00. En partenariat avec le Muséum de NantesLes médiateurs du Muséum donnent rendez-vous aux enfants pour une valorisation du ou des livres élus Babilire 2027. L'occasion aussi de regarder la nature toute proche.",
-   "start": "2027-04-08",
-   "end": "2027-04-08",
+   "n": "Petits et Grands 2027",
+   "w": "Château des Ducs de Bretagne - 4 Place Marc Elder, Nantes",
+   "d": "7 - 11 avril 2027 Le festival de spectacles pour l’enfance et la jeunesse est de retour. Comme à chaque édition, la biennale propose une trentaine de spectacles pour les enfants, de 6 mois à 12 ans, et leurs parents. Au Château des ducs de ",
+   "start": "2027-04-07",
+   "end": "2027-04-11",
    "ages": [
     "0-3",
     "3-6",
     "6-12",
     "12+"
    ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85428"
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.petitsetgrands.net/",
+   "lat": 47.216265,
+   "lon": -1.548771
   },
   {
    "n": "Virginie Capizzi & Thomas Cassis - Même pas mal",
