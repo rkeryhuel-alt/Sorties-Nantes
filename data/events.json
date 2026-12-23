@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:24:03+00:00",
+ "generated_at": "2026-12-23T11:58:46+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -656,24 +656,6 @@
    "lon": -1.563575
   },
   {
-   "n": "Un cadeau porte-bonheur",
-   "w": "La Compagnie du Café-Théâtre - 6 rue des Carmélites, 44000 Nantes",
-   "d": "19 - 23 décembre Un cadeau porte-bonheur, spectacle jeune public de Noël du 19 au 23 décembre 2026 à Nantes, à La Compagnie du Café-Théâtre. Un cadeau porte-bonheur, spectacle jeune public de Noël du 19 au 23 décembre 2026 à Nantes, à La Co",
-   "start": "2026-12-19",
-   "end": "2026-12-23",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/la-compagnie-du-cafe-theatre/events/50232257_un-cadeau-porte-bonheur",
-   "lat": 47.216581,
-   "lon": -1.551474
-  },
-  {
    "n": "Atelier \"Imagine et construis ta cité\" par Marie Aerts à Bonus",
    "w": "Collectif Bonus - 39 Rue Félix Thomas 44000 Nantes",
    "d": "21 et 23 décembre L'artiste Marie Aerts vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des ateliers de pratique artist",
@@ -706,74 +688,6 @@
    "url": "https://www.atelieropigmentee.com/stages-vacances",
    "lat": 47.218886,
    "lon": -1.56271
-  },
-  {
-   "n": "Atelier \"Ton monument\" par Marie Aerts à Bonus",
-   "w": "Collectif Bonus - 39 Rue Félix Thomas 44000 Nantes",
-   "d": "Mardi 22 décembre, 14h00 L'artiste Marie Aerts vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des ateliers de pratique",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/hauts-paves-saint-felix/events/23222044_atelier-ton-monument-par-marie-aerts-a-bonus-6075192",
-   "lat": 47.231355,
-   "lon": -1.552667
-  },
-  {
-   "n": "Le MiMu",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
-  },
-  {
-   "n": "Atelier \"Créatures de l'encre\" par Joel Janse van Vuuren à Bonus",
-   "w": "Collectif Bonus - 39 Rue Félix Thomas 44000 Nantes",
-   "d": "Mercredi 23 décembre, 09h00 L'artiste Joel Janse van Vuuren vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des atelier",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/hauts-paves-saint-felix/events/14834886_atelier-creatures-de-lencre-par-joel-janse-van-vuuren-a-bonus-1625671",
-   "lat": 47.231355,
-   "lon": -1.552667
-  },
-  {
-   "n": "Atelier parent-enfant : lectures bilingues anglais / français avec Of Course Montessori à Nantes Sud chez Chouquette et ",
-   "w": "Chouquette et bicyclette - 138 route de Vertou 44200 Nantes",
-   "d": "Mercredi 23 décembre, 10h30 Atelier parent-enfant : lectures bilingues anglais / français avec Of Course Montessori à Nantes Sud chez Chouquette et Bicyclette Juste avant de fêter Noël, je vous donne rendez-vous pour une dernière séance de ",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://ofcoursemontessori.fr",
-   "lat": 47.186377,
-   "lon": -1.527789
   },
   {
    "n": "Conte, raconte",
@@ -3107,6 +3021,24 @@
    "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
+   "n": "Débat – Le Congo dévasté par la révolution numérique",
+   "w": "Le Lieu Unique Nantes - Quai Ferdinand Favre, Nantes",
+   "d": "Vendredi 12 février 2027, 18h00 Avec Fabien Lebrun, chercheur en sciences sociales Après avoir subi des siècles de traite négrière puis un colonialisme féroce la République du Congo connaît, depuis les années 1990, une nouvelle phase de bar",
+   "start": "2027-02-12",
+   "end": "2027-02-12",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://lelieuunique.com/evenement/le-congo-devaste-par-la-revolution-numerique-debat-nantes",
+   "lat": 47.215266,
+   "lon": -1.545666
+  },
+  {
    "n": "Juliette Barry - Biiip sa mère",
    "w": "La Compagnie du Café-Théâtre - 6 rue des Carmélites, 44000 Nantes",
    "d": "12 et 13 février 2027 Juliette Barry écrit, joue et met en scène son premier seul en scène : la vie de famille, ce qu’on attend d’une mère et ses propres contradictions. Juliette Barry écrit, joue et met en scène son premier seul en scène. ",
@@ -4841,6 +4773,24 @@
    "lieu": "int",
    "prix": "payant",
    "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=lumieres"
+  },
+  {
+   "n": "Carnaval de Nantes 2027",
+   "w": "Nantes Centre et Quartiers - ., Nantes",
+   "d": "4 - 17 avril 2027 Le Carnaval de Nantes vous donne rendez-vous en 2027 pour trois défilés hauts en couleurs ! Rendez-vous pour trois jours de festivités ! Cette année, place aux séries TV ! 4 avril : Carnaval de Jour 10 avril : Carnaval des",
+   "start": "2027-04-04",
+   "end": "2027-04-17",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://carnaval-nantes.fr/",
+   "lat": 47.218371,
+   "lon": -1.553621
   },
   {
    "n": "En mode paysage (5/7 ans)",
