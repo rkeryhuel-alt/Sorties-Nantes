@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:58:46+00:00",
+ "generated_at": "2026-12-24T12:06:59+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -249,40 +249,6 @@
    "lon": -1.586583
   },
   {
-   "n": "Attention Dragons",
-   "w": "Théâtre Rue de Belleville - 19 Rue de Belleville , Nantes",
-   "d": "21 octobre - 23 décembre Le professeur Peter Drake, diplômé de la Royal Dragon’s Academy, s’est constitué une collection de traces et d’indices qui attestent de la présence passée des dragons, mais aussi…présente. Diplômé de la Royal Dragon",
-   "start": "2026-10-21",
-   "end": "2026-10-21",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/dervallieres-zola/events/33488924_attention-dragons-9703039",
-   "lat": 47.211704,
-   "lon": -1.574857
-  },
-  {
-   "n": "Stages de danse Escales danses fusion",
-   "w": "Pôle associatif Désiré Colombe - 8 rue Arsène Leloup 44100 Nantes",
-   "d": "21 octobre - 23 décembre, certains mercredis Trois mercredis pour découvrir, pratiquer et partager la danse pendant les vacances. Stages de danse les mercredis 21 octobre, 28 octobre et 23 décembre. 3 mercredis pour découvrir, pratiquer et ",
-   "start": "2026-10-21",
-   "end": "2026-10-21",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/vie-associative-nantes-ville-et-metropole/events/6164070_escales-danses-fusion",
-   "lat": 47.211898,
-   "lon": -1.569014
-  },
-  {
    "n": "À la recherche des arcs-en-ciel (2/4 ans)",
    "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
    "d": "21 octobre - 30 décembre Visite guidée en famille Une balade contée et sensorielle où les tout-petits suivent Petit Nuage à travers les œuvres du musée à la recherche des arcs-en-ciel. Une première rencontre douce et imaginaire avec l'art a",
@@ -480,24 +446,6 @@
    "lon": -1.549313
   },
   {
-   "n": "Le Voyage en Hiver 2026 – Pop-up de créateurs",
-   "w": "Passage Châtelaine - Accès par rue Crébillon ou rue Scribe, Nantes",
-   "d": "1 - 23 décembre Le Passage de la Châtelaine accueille de nouveau le marché des artisans et créateurs de la région nantaise avec une boutique éphémère ouverte pendant un mois. Venez découvrir une trentaine d’univers réunis en un seul lieu : ",
-   "start": "2026-12-01",
-   "end": "2026-12-23",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantesmetropole/events/17952939_le-voyage-en-hiver-2026-pop-up-de-createurs",
-   "lat": 47.213814,
-   "lon": -1.561213
-  },
-  {
    "n": "Antoine et les étoiles",
    "w": "Théâtre La Cachette - 86 boulevard de La Prairie au Duc, Nantes",
    "d": "5 décembre 2026 - 31 janvier 2027 Par la compagnie 3 Chardons, des spectacles pour les enfants de 2 à 8 ans. Antoine et les étoiles Devant chez Antoine, les gens de la grande ville sont venus construire leurs maisons grises, chassant au loi",
@@ -656,24 +604,6 @@
    "lon": -1.563575
   },
   {
-   "n": "Atelier \"Imagine et construis ta cité\" par Marie Aerts à Bonus",
-   "w": "Collectif Bonus - 39 Rue Félix Thomas 44000 Nantes",
-   "d": "21 et 23 décembre L'artiste Marie Aerts vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des ateliers de pratique artist",
-   "start": "2026-12-21",
-   "end": "2026-12-23",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/hauts-paves-saint-felix/events/61785292_atelier-imagine-et-construis-ta-cite-par-marie-aerts-a-bonus",
-   "lat": 47.231355,
-   "lon": -1.552667
-  },
-  {
    "n": "Stages artistiques des vacances de Noël 2026 à l'atelier O Pigmentée",
    "w": "Atelier d'Arts Plastiques O Pigmentée - 18 rue Capitaine Corhumel, Nantes",
    "d": "21 - 30 décembre Ateliers d'arts plastiques et d'éveil musical à la carte pour les 4-11 ans 📅 Du 21 au 23 et du 28 au 30 décembre 2026 Offrez à vos enfants une parenthèse créative pendant les vacances ! Au programme : arts plastiques (dessi",
@@ -688,49 +618,6 @@
    "url": "https://www.atelieropigmentee.com/stages-vacances",
    "lat": 47.218886,
    "lon": -1.56271
-  },
-  {
-   "n": "Conte, raconte",
-   "w": "Nantes · Médiathèque Jacques Demy",
-   "d": "16:30. Lectures d'albums à partir de 4 ans",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/82386"
-  },
-  {
-   "n": "Le MiMu",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
-  },
-  {
-   "n": "Les rendez-vous du jeu vidéo",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": "16:00 - 17:00. Découverte de jeux vidéo sur grand écran.Pour les enfants et adolescents, habitués ou curieux, dans une ambiance décontractée.À partir de 9 ans",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "ages": [
-    "6-12",
-    "12+"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://formulaires.eservices-metropole.nantes.fr/bibliotheque/s-inscrire-a-une-animation-ma-bibliotheque/?activite=les-rendez-vous-du-jeu-video-a-lisa-bresner"
   },
   {
    "n": "CHERS PARENTS",
@@ -2060,6 +1947,23 @@
    "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
+   "n": "Après-midi lecture pour les enfants",
+   "w": "Passage Sainte-Croix - 9 rue de la Baclerie, Nantes",
+   "d": "Mercredi 20 janvier 2027, 15h00 Dans le cadre des Nuits de la lecture Pour la IIème édition des Nuits de la lecture sur le thème de l’enfance, le Passage Sainte-Croix invite les plus jeunes à venir partager un moment de rêve et de poésie. D",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "ages": [
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://www.passagesaintecroix.fr/evenements/apres-midi-lecture-pour-les-enfants/",
+   "lat": 47.215306,
+   "lon": -1.553488
+  },
+  {
    "n": "La Bibliothèque joue le jeu !",
    "w": "Nantes · Médiathèque Luce Courville",
    "d": "14:00 - 16:00. Jeux de société en partenariat avec la ludo-biblio Accoord BoissièreEn famille, venez découvrir les jeux coups de cœur des ludothécaires.",
@@ -2557,6 +2461,22 @@
    "lieu": "int",
    "prix": "gratuit",
    "url": "https://metropole.nantes.fr/infonantes/agenda/85436"
+  },
+  {
+   "n": "Samedi, on danse - Atelier famille",
+   "w": "Centre Chorégraphique National de Nantes - 23 Rue Noire , Nantes",
+   "d": "30 janvier - 19 juin 2027, certains samedis Parents et enfants se retrouvent pour un moment de danse à partager, en duo ou en trio. Jeux, improvisations et expériences sensibles invitent petit·es et grand·es à bouger, imaginer et inventer e",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "ages": [
+    "3-6",
+    "6-12"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://ccnnantes.fr/agenda/",
+   "lat": 47.226507,
+   "lon": -1.562101
   },
   {
    "n": "Le MiMu",
@@ -4759,6 +4679,23 @@
    "url": "https://www.chateaunantes.fr/a-voir-et-a-faire/toute-la-programmation/",
    "lat": 47.216265,
    "lon": -1.548771
+  },
+  {
+   "n": "Le Petit Bois de Pitou",
+   "w": "Théâtre La Cachette - 86 boulevard de La Prairie au Duc, Nantes",
+   "d": "3 avril - 30 mai 2027 Par la compagnie 3 Chardons, des spectacles pour les enfants de 2 à 8 ans. Pitou veut entrer dans Le petit bois. C’est le plus bel endroit de toute la nature. Mais sur son chemin, se dresse Bêtatête. Quiconque veut ent",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://openagenda.com/nantesmetropole/events/65307525_le-petit-bois-de-pitou",
+   "lat": 47.204114,
+   "lon": -1.567638
   },
   {
    "n": "Lumière(s)",
