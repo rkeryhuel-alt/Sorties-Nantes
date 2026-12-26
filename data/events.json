@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:55:33+00:00",
+ "generated_at": "2026-12-26T11:26:00+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -622,8 +622,8 @@
   {
    "n": "CHERS PARENTS",
    "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
-   "d": "25 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
-   "start": "2026-12-25",
+   "d": "26 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
+   "start": "2026-12-26",
    "end": "2027-01-30",
    "ages": [
     "0-3",
@@ -636,20 +636,6 @@
    "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
    "lat": 47.202277,
    "lon": -1.572656
-  },
-  {
-   "n": "Le MiMu",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
    "n": "Le MiMu",
