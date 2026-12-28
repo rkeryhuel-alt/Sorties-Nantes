@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:35:33+00:00",
+ "generated_at": "2026-12-28T13:53:31+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -587,23 +587,6 @@
    "lon": -1.5757
   },
   {
-   "n": "Le Voyage en Hiver 2026 – Noël aux Nefs",
-   "w": "Les Nefs des Machines de l'Île - 4 Boulevard Léon Bureau, Nantes",
-   "d": "19 - 27 décembre Chaque année, des Nefs au Carrousel des Mondes Marins, en passant par la Galerie, ce sont toutes les Machines de l’île qui scintillent de mille lumières. Cette année encore des spectacles et animations accueillent petits et",
-   "start": "2026-12-19",
-   "end": "2026-12-27",
-   "ages": [
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "gratuit",
-   "url": "https://www.levoyageanantes.fr/evenements/le-voyage-en-hiver/",
-   "lat": 47.205488,
-   "lon": -1.563575
-  },
-  {
    "n": "Stages artistiques des vacances de Noël 2026 à l'atelier O Pigmentée",
    "w": "Atelier d'Arts Plastiques O Pigmentée - 18 rue Capitaine Corhumel, Nantes",
    "d": "21 - 30 décembre Ateliers d'arts plastiques et d'éveil musical à la carte pour les 4-11 ans 📅 Du 21 au 23 et du 28 au 30 décembre 2026 Offrez à vos enfants une parenthèse créative pendant les vacances ! Au programme : arts plastiques (dessi",
@@ -618,38 +601,6 @@
    "url": "https://www.atelieropigmentee.com/stages-vacances",
    "lat": 47.218886,
    "lon": -1.56271
-  },
-  {
-   "n": "CHERS PARENTS",
-   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
-   "d": "27 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
-   "start": "2026-12-27",
-   "end": "2027-01-30",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
-   "lat": 47.202277,
-   "lon": -1.572656
-  },
-  {
-   "n": "Le MiMu",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
    "n": "L'aventure sur un plateau - jeux de société",
@@ -908,6 +859,24 @@
    "url": "https://openagenda.com/hauts-paves-saint-felix/events/11757480_atelier-portraits-et-emotions-par-joel-janse-van-vuuren-a-bonus-3558050",
    "lat": 47.231355,
    "lon": -1.552667
+  },
+  {
+   "n": "CHERS PARENTS",
+   "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
+   "d": "31 décembre 2026 - 30 janvier 2027 Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une ",
+   "start": "2026-12-31",
+   "end": "2027-01-30",
+   "ages": [
+    "0-3",
+    "3-6",
+    "6-12",
+    "12+"
+   ],
+   "lieu": "mixte",
+   "prix": "inconnu",
+   "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
+   "lat": 47.202277,
+   "lon": -1.572656
   },
   {
    "n": "L'humour sur son 31",
