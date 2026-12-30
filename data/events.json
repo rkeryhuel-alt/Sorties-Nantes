@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:17:35+00:00",
+ "generated_at": "2026-12-30T12:32:09+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -247,22 +247,6 @@
    "url": "https://openagenda.com/maison-de-quartier-du-breil-malville/events/22504033_atelier-patisserie-2637392",
    "lat": 47.229825,
    "lon": -1.586583
-  },
-  {
-   "n": "À la recherche des arcs-en-ciel (2/4 ans)",
-   "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
-   "d": "21 octobre - 30 décembre Visite guidée en famille Une balade contée et sensorielle où les tout-petits suivent Petit Nuage à travers les œuvres du musée à la recherche des arcs-en-ciel. Une première rencontre douce et imaginaire avec l'art a",
-   "start": "2026-10-21",
-   "end": "2026-10-21",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/musees-arts-nantes/events/56017959_eveil-a-lart-a-la-recherche-des-arcs-en-ciel-2829427",
-   "lat": 47.219278,
-   "lon": -1.547083
   },
   {
    "n": "À vos souhaits, atelier ex-voto",
@@ -620,42 +604,6 @@
    "lon": -1.577351
   },
   {
-   "n": "Pas si sages !",
-   "w": "Cinéma Bonne Garde - 20 Rue Frère Louis, Nantes",
-   "d": "28 et 29 décembre Un spectacle drôle, tendre et pétillant, où l’imaginaire devient un refuge, un terrain de jeu, un super-pouvoir. L’HISTOIRE : Il était trop de fois, une petite fille sage comme une image. Il était une fois de trop, un peti",
-   "start": "2026-12-28",
-   "end": "2026-12-29",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/nantes-sud/events/93181480_pas-si-sages-5683797",
-   "lat": 47.195328,
-   "lon": -1.538437
-  },
-  {
-   "n": "Pas si sages ! – spectacle jeune public",
-   "w": "Théâtre des Variétés - 2 rue Paul Théry, 44200 Nantes",
-   "d": "28 et 29 décembre Un spectacle poétique, drôle et plein d'énergie sur l'imaginaire des enfants, par l'Atelier du livre qui rêve. Une forêt où les peurs prennent la forme de loups, un grenier plein de souvenirs, une télé qui déforme la réali",
-   "start": "2026-12-28",
-   "end": "2026-12-29",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://www.ascbg.fr/pas-si-sages-28-et-29-decembre/",
-   "lat": 47.195042,
-   "lon": -1.538752
-  },
-  {
    "n": "Semaine Five de Noël : stage pour les 6-10 ans",
    "w": "Gymnase Jean-Yves Leroy - ASC Bonne Garde - 15 Rue Gabriel Goudy, Nantes",
    "d": "28 - 30 décembre Trois jours de stage pendant les vacances de Noël pour les enfants de 6 à 10 ans : sport, arts, bricolage, jeux, cuisine et une sortie. Pendant les vacances de Noël, Bonne Garde accueille les enfants de 6 à 10 ans pour la S",
@@ -689,24 +637,6 @@
    "lon": -1.552138
   },
   {
-   "n": "Atelier \"Porte-vœux\" par Loona Sire à Bonus",
-   "w": "Collectif Bonus - 39 Rue Félix Thomas 44000 Nantes",
-   "d": "Mardi 29 décembre, 14h00 L'artiste Loona Sire vous invite à participer à son atelier de pratique artistique à Bonus, site de Félix Thomas. Pendant les vacances de décembre, les artistes du Collectif Bonus proposent des ateliers de pratique ",
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/hauts-paves-saint-felix/events/92494278_atelier-porte-voeux-par-loona-sire-a-bonus",
-   "lat": 47.231355,
-   "lon": -1.552667
-  },
-  {
    "n": "Et moi je vole",
    "w": "TNT - Terrain Neutre Théâtre - 11 Allée de la Maison Rouge, Nantes",
    "d": "29 - 31 décembre Accordéon, pomme, petit piano, ballon et guitare viennent faire valser ce monde épuré vers de nouvelles sensations. Une quête de passion et de liberté. La compagnie nantaise Comptoirs du rêve propose des spectacles musicaux",
@@ -721,20 +651,6 @@
    "url": "https://openagenda.com/nantes-centre-ville/events/45946654_et-moi-je-vole-1504112",
    "lat": 47.212444,
    "lon": -1.552138
-  },
-  {
-   "n": "Le MiMu",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
    "n": "Harry Potter et le prince de sang-mêlé - Ciné-concert",
