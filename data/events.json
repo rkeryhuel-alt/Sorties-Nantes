@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:23:48+00:00",
+ "generated_at": "2027-01-02T11:56:50+00:00",
  "events": [
   {
    "n": "Les mercredis street art !",
@@ -147,22 +147,6 @@
    "url": "https://openagenda.com/contributions-evenements-culturels-nantes-et-metropole-nantaise/events/21489549_comedie-familiale-les-parents-viennent-de-mars-les-enfants-du-mcdochez-papa",
    "lat": 47.204696,
    "lon": -1.5757
-  },
-  {
-   "n": "Curiosité naturelle (5/7 ans)",
-   "w": "Musée d'arts de Nantes - 10 Rue Georges Clemenceau, Nantes",
-   "d": "17 octobre 2026 - 2 janvier 2027 Un atelier pour les enfants de 5 à 7 ans Observe les plantes, fleurs, arbres et animaux à travers les collections, puis expérimente des pochoirs colorés en atelier. Durée : 1h",
-   "start": "2026-10-17",
-   "end": "2026-10-17",
-   "ages": [
-    "3-6",
-    "6-12"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/musees-arts-nantes/events/31258367_curiosite-naturelle-16980",
-   "lat": 47.219278,
-   "lon": -1.547083
   },
   {
    "n": "La fabrique des dieux (8/11 ans)",
@@ -345,24 +329,6 @@
    "lon": -1.549313
   },
   {
-   "n": "Animation enfants – Ça sent bon ici !",
-   "w": "Château des ducs de bretagne - musée d'histoire de Nantes - 4, place Marc Elder 44 000 — N",
-   "d": "21 novembre 2026 - 2 janvier 2027 Au Château des ducs de Bretagne, les enfants profitent d’une visite sensorielle de Noël pour découvrir le musée autrement. Pendant les fêtes de Noël, le Château des ducs de Bretagne propose aux enfants une ",
-   "start": "2026-11-21",
-   "end": "2027-01-02",
-   "ages": [
-    "0-3",
-    "3-6",
-    "6-12",
-    "12+"
-   ],
-   "lieu": "mixte",
-   "prix": "inconnu",
-   "url": "https://openagenda.com/chateau-des-ducs-de-bretagne/events/97712295_animation-enfants-chateau-des-ducs-de-bretagne",
-   "lat": 47.216117,
-   "lon": -1.549313
-  },
-  {
    "n": "Noël au Château – Grandir comme la rivière",
    "w": "Château des Ducs de Bretagne - 4 Place Marc Elder, Nantes",
    "d": "21 novembre 2026 - 3 janvier 2027 En fin d’année, le musée se pare des couleurs de Noël et célèbre l’arrivée de l’hiver en proposant aux familles un parcours joyeux à travers ses salles. Une histoire pour Noël, par Charlotte des Ligneris Un",
@@ -522,8 +488,8 @@
   {
    "n": "CHERS PARENTS",
    "w": "Théâtre 100 Noms - 21 Quai des Antilles, 44200 Nantes",
-   "d": "1 - 30 janvier Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une comédie satirique et",
-   "start": "2027-01-01",
+   "d": "2 - 30 janvier Une comédie satirique et grinçante de Emmanuel Patron & Armelle Patron\\ Après cinq années de succès retentissant à Paris et en tournée, la comédie confirme son statut d'incontournable et s’installe à… Une comédie satirique et",
+   "start": "2027-01-02",
    "end": "2027-01-30",
    "ages": [
     "0-3",
@@ -536,20 +502,6 @@
    "url": "https://billetterie-theatre100noms.mapado.com/event/721088-chers-parents",
    "lat": 47.202277,
    "lon": -1.572656
-  },
-  {
-   "n": "Le MiMu",
-   "w": "Nantes · Médiathèque Lisa Bresner",
-   "d": ":. En partenariat avec l’École des Beaux-Arts de Nantes – Saint-NazaireLe MiMu, le mini-musée des bébés, s'installe à la médiathèque Lisa Bresner. Il semblerait qu'à l'intérieur de ce cocon de bois se cachent les illustrations de l'artiste ",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "ages": [
-    "0-3",
-    "3-6"
-   ],
-   "lieu": "int",
-   "prix": "gratuit",
-   "url": "https://metropole.nantes.fr/infonantes/agenda/85616"
   },
   {
    "n": "Le MiMu",
